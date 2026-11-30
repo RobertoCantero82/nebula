@@ -110,8 +110,9 @@ const seccionesActualidad = [
     </div>
     <div class="actualidad-cuadricula" hidden={esFinDeSemana}>
       {seccionesActualidad.map(({ clave, nombre, numero, pieza }) => pieza ? (
-        <article data-casilla={clave} data-noticia={pieza.id} class:list={['actualidad-casilla', `actualidad-${clave}`, 'tiene-pieza', { 'actualidad-con-sticker': pieza.id === '2026-11-30/claude_sabotaje' }]}>
+        <article data-casilla={clave} data-noticia={pieza.id} class:list={['actualidad-casilla', `actualidad-${clave}`, 'tiene-pieza', { 'actualidad-con-portada': Boolean(pieza.data.imagenPortada) }]}>
           <div class="actualidad-meta"><span>{numero} · {nombre}</span></div>
+          {pieza.data.imagenPortada && <img class="actualidad-fondo" src={pieza.data.imagenPortada} alt="" aria-hidden="true" loading="lazy" decoding="async" />}
           <div class="actualidad-contenido">
             <h2>{(() => { const { antes, palabra, despues } = fragmentarTitular(pieza.data.titulo, pieza.data.palabraDestacada); return <>{antes}<span class="actualidad-palabra">{palabra}</span>{despues}</>; })()}</h2>
           </div>
@@ -128,8 +129,9 @@ const seccionesActualidad = [
     {todasLasNoticias.map(pieza => {
       const seccion = seccionesActualidad.find(s => s.clave === temaPrincipal(pieza.data));
       return seccion && <template data-noticia-plantilla data-dia={pieza.data.fecha.toISOString().slice(0, 10)} data-categoria={seccion.clave} data-instante={fechaPublicacion(pieza.data).getTime()} data-id={pieza.id}>
-        <article data-casilla={seccion.clave} data-noticia={pieza.id} class:list={['actualidad-casilla', `actualidad-${seccion.clave}`, 'tiene-pieza', { 'actualidad-con-sticker': pieza.id === '2026-11-30/claude_sabotaje' }]}>
+        <article data-casilla={seccion.clave} data-noticia={pieza.id} class:list={['actualidad-casilla', `actualidad-${seccion.clave}`, 'tiene-pieza', { 'actualidad-con-portada': Boolean(pieza.data.imagenPortada) }]}>
           <div class="actualidad-meta"><span>{seccion.numero} · {seccion.nombre}</span></div>
+          {pieza.data.imagenPortada && <img class="actualidad-fondo" src={pieza.data.imagenPortada} alt="" aria-hidden="true" loading="lazy" decoding="async" />}
           <div class="actualidad-contenido">
             <h2>{(() => { const { antes, palabra, despues } = fragmentarTitular(pieza.data.titulo, pieza.data.palabraDestacada); return <>{antes}<span class="actualidad-palabra">{palabra}</span>{despues}</>; })()}</h2>
           </div>
@@ -515,9 +517,18 @@ control && escuchar(control, 'click', () => {
 </style>
 
 <style is:global>
-.actualidad-casilla.actualidad-con-sticker::before {
-  background: url('/imagenes/claude_sabotaje_sticker.png') center 55% / contain no-repeat;
-  content: ''; inset: 0; opacity: .24; pointer-events: none; position: absolute; z-index: 0;
+.actualidad-casilla.actualidad-con-portada { isolation: isolate; overflow: hidden; background: #f8f5ee; }
+.actualidad-casilla.actualidad-con-portada > .actualidad-fondo {
+  position: absolute; inset: -6px; width: calc(100% + 12px); height: calc(100% + 12px);
+  object-fit: cover; object-position: center 58%; filter: blur(2px); z-index: -2; pointer-events: none;
 }
-.actualidad-casilla.actualidad-con-sticker > * { position: relative; z-index: 1; }
+.actualidad-casilla.actualidad-con-portada::after {
+  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: rgb(248 245 238 / 78%);
+}
+.actualidad-casilla.actualidad-con-portada > .actualidad-leer {
+  background: #f8f5ee; border: 1px solid rgb(27 24 54 / 16%);
+  border-radius: 4px; padding: .55rem .85rem; min-height: 44px;
+  display: inline-flex; align-items: center; gap: .5rem; color: #3558bd;
+}
 </style>
