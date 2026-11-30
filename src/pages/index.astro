@@ -512,9 +512,11 @@ control && escuchar(control, 'click', () => {
 </style>
 
 <style is:global>
+.actualidad-portada > .actualidad-cabecera { border-bottom: 0; }
 .actualidad-casilla.actualidad-con-portada { isolation: isolate; overflow: hidden; background: #f8f5ee; }
 .actualidad-casilla.actualidad-con-portada > .actualidad-fondo {
   position: absolute; inset: -6px; width: calc(100% + 12px); height: calc(100% + 12px);
+  max-width: none; display: block;
   object-fit: cover; object-position: center 58%; filter: blur(1px); z-index: -2; pointer-events: none;
 }
 .actualidad-casilla.actualidad-con-portada > .actualidad-leer {
