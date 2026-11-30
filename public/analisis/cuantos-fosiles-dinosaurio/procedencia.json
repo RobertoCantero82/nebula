@@ -1,0 +1,23 @@
+{
+  "fuente": "Cashmore y Butler (2019), Dryad",
+  "doi_datos": "https://doi.org/10.5061/dryad.37c840g",
+  "doi_estudio": "https://doi.org/10.1111/pala.12436",
+  "corte_datos": "2018-12",
+  "consulta": "2026-11-30",
+  "archivo": "Theropod_Completeness_Datasheet.xlsx",
+  "sha256": "b0c8f1d4269b01247ad03bd6e2938ac1757e069f0d13d4d0e04ce7991fd17c31",
+  "tamano_bytes": 4913375,
+  "hojas": [
+    "Contents",
+    "Summary",
+    "Specimen scores",
+    "SCM2",
+    "Taxon information",
+    "Cont. element references",
+    "Skeletal body propotions",
+    "T. rex 3D body proportions"
+  ],
+  "formulas": "Leo los valores almacenados por los autores; no recalculo fórmulas ni sustituyo resultados ausentes por cero.",
+  "recuento": "Uso AD de Summary; no sumo filas de ejemplares. Algunas filas agrupan restos y el estudio deja de incorporar ejemplares al alcanzar SCM2=100. El número no es un censo exhaustivo de individuos actuales.",
+  "clasificacion": "Conservo v (especie válida), vg (género válido) e i (indeterminado) según el archivo de 2019. No actualizo su taxonomía."
+}

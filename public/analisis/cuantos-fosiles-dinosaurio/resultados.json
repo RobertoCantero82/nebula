@@ -1,0 +1,136 @@
+{
+  "todos": {
+    "n": 455,
+    "un_ejemplar": 270,
+    "pct_un_ejemplar": 59.34065934065934,
+    "mediana_scm2": 17.246329268292683,
+    "menos_10": 181,
+    "menos_25": 273,
+    "menos_50": 353
+  },
+  "solo_v": {
+    "n": 401,
+    "un_ejemplar": 225,
+    "pct_un_ejemplar": 56.109725685785534,
+    "mediana_scm2": 20.291,
+    "menos_10": 140,
+    "menos_25": 224,
+    "menos_50": 302
+  },
+  "grupos": [
+    {
+      "grupo": "1",
+      "n": 270,
+      "un_ejemplar": 270,
+      "pct_un_ejemplar": 100.0,
+      "mediana_scm2": 11.657562500000001,
+      "menos_10": 128,
+      "menos_25": 184,
+      "menos_50": 227
+    },
+    {
+      "grupo": "2–5",
+      "n": 103,
+      "un_ejemplar": 0,
+      "pct_un_ejemplar": 0.0,
+      "mediana_scm2": 29.122115853658542,
+      "menos_10": 29,
+      "menos_25": 49,
+      "menos_50": 71
+    },
+    {
+      "grupo": "6–10",
+      "n": 34,
+      "un_ejemplar": 0,
+      "pct_un_ejemplar": 0.0,
+      "mediana_scm2": 17.358820630081297,
+      "menos_10": 13,
+      "menos_25": 21,
+      "menos_50": 26
+    },
+    {
+      "grupo": "11 o más",
+      "n": 48,
+      "un_ejemplar": 0,
+      "pct_un_ejemplar": 0.0,
+      "mediana_scm2": 35.756718750000005,
+      "menos_10": 11,
+      "menos_25": 19,
+      "menos_50": 29
+    }
+  ],
+  "seleccion": [
+    {
+      "taxon": "Spinosaurus aegyptiacus",
+      "genero": "Spinosaurus",
+      "especie": "aegyptiacus",
+      "estado_original": "v",
+      "ejemplares_registrados": 37,
+      "scm2": 45.312468749999994,
+      "mejor_individual": 35.58864583333333,
+      "ejemplar_mejor": "FSAC-KK 11888",
+      "partes_mejor_original": "SKULL: nasal, lacrimal(?), prefrontal, squamosal, quadratojugal, incomplete quadrates; Mandible: dentary fragments; AXIAL SKELETON: complete axis; 1xcomplete post-axial cervical vertebra; 1x50% cervical rib; ~4xcomplete dorsal centra; 2x25%, 3x50%, 1x75% dorsal neural arch; several partial dorsal ribs: 2x25%, 1x50%, 2x75% left dorsal ribs; ~25% gastralium; 3xcomplete sacral centra; 2xcomplete caudal centra; 1x25% and 2xcomplete neural arch; 5x50% chevrons; APPENDICULAR SKELETON: 10% left MtC II; complete left? phalanx II-1, 25% phalanx II-2 = 40% left manual digit 2; complete ilia, pubes, ischia; 25% left and ?complete? right femora; complete both tibiae; fibulae; complete right MtT I and 90% II; 66% right pedal digit 2, complete right pedal digit 3 and 80% right pedal digit 4; complete left MtT I; complete left pedal digits 1, 2, 3 and 4",
+      "fila_summary": "130"
+    },
+    {
+      "taxon": "Tyrannosaurus rex",
+      "genero": "Tyrannosaurus",
+      "especie": "rex",
+      "estado_original": "v",
+      "ejemplares_registrados": 40,
+      "scm2": 97.95583333333335,
+      "mejor_individual": 83.96868750000002,
+      "ejemplar_mejor": "FMNH PR2081; =BHI 2033; Sue; material of Tyrannosaurus \"gigantus\"; material of Tyrannosaurus \"stanwinstonorum\"",
+      "partes_mejor_original": "SKULL: complete rostrum, palate, braincase, and mandibles. Complete right premaxillary dentition, no left teeth; 9xcomplete right maxillary teeth (out of 12), no left teeth; complete left and right dentary dentition; complete stapes; AXIAL SKELETON: complete atlas centra; complete axis; complete right and left proatlus; complete post-axial cervical vertebrae; complete axial ribs; 7xcomplete right and 4xcomplete left post-axial cervical ribs; 10xcomplete dorsal vertebrae (apparently missing 1-3); 8xcomplete right and 10xcomplete dorsal ribs; 80% gastralia on both sides (or 1x50%, 5x75% and 6xcomplete left and 2x50%, 5x75% and 6xcomplete right gastralia); complete sacral vertebrae and ribs; 36xcomplete caudal vertebrae; 25xcomplete chevrons; APPENDICULAR SKELETON: complete left and 90% right scapulocoracoids; complete furcula; complete right humerus, radius and ulna; [no carpals - 8 overall]; complete right MtC I and II [only 2 MtCs in T. rex manus]; complete right manual digit 1 and 33% 2; both complete ilia; both complete pubes; both complete ischia; complete left and right femora, tibiae, fibulae, astragali and calcanea; complete right lateral distal tarsal IV = 50% right distal tarsals; complete right MtT II, III, IV and V; 50% right pedal digit 1, complete 2, 3 and 60% 4; 33% left pedal digit 2",
+      "fila_summary": "238"
+    },
+    {
+      "taxon": "Compsognathus longipes",
+      "genero": "Compsognathus",
+      "especie": "longipes",
+      "estado_original": "v",
+      "ejemplares_registrados": 2,
+      "scm2": 90.918125,
+      "mejor_individual": 76.22506249999999,
+      "ejemplar_mejor": "MNHN CNJ 79",
+      "partes_mejor_original": "SKULL: complete premaxillae with 2 right and 1 left in situ teeth; complete maxillae with 6 right and 9 left in situ teeth;  75% left and complete right lacrimal; 50% nasals; 75% left and right frontals; complete right and ~25% left parietal; 50% left and right postorbital; 75% right and 50% left jugal; 75% right and complete left quadratojugal; complete right quadrate; complete left? squamosal; complete left prefrontal; Palate: complete right pterygoid; 25% left pterygoid; complete ectopterygoids; complete left palatine; 25% left vomer; Braincase: 50%? supraoccipital; Mandible: complete right and left dentary (different orientations) with 19 right and 16 left in situ teeth; 50% right coranoid; complete left and right splenial; complete left and right angulars (mostly covered); complete right and left (mostly covered) surangular; complete left and right prearticulars; complete left and right articulars; 75% hyoids; AXIAL SKELETON: 25% atlantal intercentrum, complete axis centra; 8xcomplete post-axial cervical centra; 2x75% and 6xcomplete cervical neural arches; 2x50%, 3xcomplete left and right cervical ribs; 13xcomplete dorsal centra, 13xcomplete dorsal neural arches; complete sacral centra; complete sacral neural arches; 1x25%,1x40%, 1x50% 2x75%, 4xcomplete left, 3x25%, 1x50%, 3xcomplete right dorsal ribs; complete gastralia; 29xcomplete caudal centra, 3x75%, 23xcomplete caudal neural arches (/45); 2x25%, 5x50%, 1x75% 19xcomplete chevrons (/30); APPENDICULAR SKELETON: complete furcula; 50% left and complete right scapula; complete right and left coracoids complete humeri; complete right ulna and radius; 75% left ulna and radius; 3xcomplete right carpals; complete right MtC I, II and III; complete left MtC I, II and III; 50% right manual digit 1, 33% right digit 2; 33% left manual digit 2, 25% left manual digit 3; 75% left and 50% right ilia; complete right and 75% left pubis; complete right and left ischium; complete femora; complete tibiae; complete right and 40% left fibulae; complete astragali and calcanea; complete right and left distal tarsals; complete right MtT I-V; complete left MtT II-IV, 25% V; 50% right digit 1 and 3, complete right pes digit 2, and 4; complete left oes digit 2, 65% left digit 3, 80% left digit 4; [2D impressions are scored the same as 3D skeletal material]",
+      "fila_summary": "246"
+    },
+    {
+      "taxon": "Deinocheirus mirificus",
+      "genero": "Deinocheirus",
+      "especie": "mirificus",
+      "estado_original": "v",
+      "ejemplares_registrados": 3,
+      "scm2": 67.07731097560975,
+      "mejor_individual": 47.227227642276425,
+      "ejemplar_mejor": "MPC-D 100/127",
+      "partes_mejor_original": "SKULL: complete left and right premaxillae; complete left and right maxillae; 75% left and 95% right nasal; complete left and right lacrimals; complete left and right frontals; complete left and right parietals; complete left and right prefrontals; complete left and right jugals; complete left and 75% right postorbital; complete left and right quadratojugal; complete left quadrate; complete left squamosal; complete right sclerotic ring; Palate: complete left and 75% right palatine; complete left and 50% right ectopterygoid; Braincase: 25% otoccipitals; supraoccipital? (can assign 25%); prootic?; basioccipital? (50%?); 75% parasphenoid?; Mandible: 75% left dentary; complete left splenial; complete left surangular, prearticular and angular, and complete left articular?; complete right dentary, suangular, angular, articular, prearticular, splenial; AXIAL SKELETON: ~50% atlas intercentrum; complete axis; complete post axial cervical centra and neural arches; 75% right and ~50% left cervical ribs; 4xcomplete dorsal centra; 2x25% and 2xcomplete dorsal neural arches; 3x25%, 2x75%, 1xcomplete left and 1x75% right dorsal ribs; complete sacral centra, 2x25%, 2x50%, 1xcomplete sacral neural arches; 12xcomplete caudal centra, 1x25%, 1x50%, 3x75%, 7xcomplete caudal neural arches... also complete pygostyle: 2xcomplete vertebrae [caudal centras assigned as 50% caudals because of the size of proximal caudals]; 4x25%, 1xcomplete chevrons; APPENDICULAR SKELETON: 50% furcula; 50% left scapula; complete left coracoid; complete left humerus; complete left radius and ulna; complete left carpals?; 25% left MtC I-III; 50% left ilium, right? unknown; complete left and 25% right pubis; 90% left ischium; 80% left and complete right femora; 80% left and complete right tibiae; 75% left and right astagalus and calcaneum; compete distal tarsals?; complete MtTs II-IV for both sides (maybe complete MtTs); complete right digits 2-4; complete left digit 4, possibly complete left digits as well - hard to tell",
+      "fila_summary": "261"
+    },
+    {
+      "taxon": "Velociraptor mongoliensis",
+      "genero": "Velociraptor",
+      "especie": "mongoliensis",
+      "estado_original": "v",
+      "ejemplares_registrados": 10,
+      "scm2": 98.25699999999999,
+      "mejor_individual": 90.79199999999999,
+      "ejemplar_mejor": "IGM 100/25 (fighting dinosaur specimen)",
+      "partes_mejor_original": "SKULL: complete rostrum, palate, braincase and mandible (complete left and 1 right premaxillary in situ tooth; 4 left and 6 right maxillary in situ teeth; complete dentary dentition); AXIAL SKELETON: complete atlas and axis; complete post axial cervical vertebrae; complete cervical ribs; complete dorsal vertebrae (1-13), complete left dorsal ribs (right side are covered - assign 50%, like to be complete though); (complete uncinate processes - apart of dorsal ribs); complete gastralia; complete sacral vertebrae; ~complete caudal vertebrae (1-43); complete chevrons; APPENDICULAR SKELETON: complete left and right scapula and coracoid; complete sternal plates; complete furcula?; complete humeri, radii and ulnae; 50% left carpals; complete left MtCs I, II and III; complete right MtCs I, II and III; complete left and right manual digit 1, 2 and 3; complete left ilium (the right is likely there but is covered); complete pubes and ischia; complete left femur (right is covered); complete left and right tibia and fibula, complete right and left MtT I, II, III, IV; complete right and left pes digits 1-4 (missing MtT V?);",
+      "fila_summary": "414"
+    },
+    {
+      "taxon": "Velociraptor osmolskae",
+      "genero": "Velociraptor",
+      "especie": "osmolskae",
+      "estado_original": "v",
+      "ejemplares_registrados": 1,
+      "scm2": 0.5664999999999999,
+      "mejor_individual": 0.5664999999999999,
+      "ejemplar_mejor": "IMM 99NM-BYM-3/3",
+      "partes_mejor_original": "SKULL: 90% left and 50% right maxillae with 5 left and 6 right in situ teeth; 90% left lacrimal",
+      "fila_summary": "415"
+    }
+  ]
+}
