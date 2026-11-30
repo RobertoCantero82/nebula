@@ -24,6 +24,10 @@ function textoPlano(valor: unknown): string {
 
 const { pieza } = Astro.props;
 const { titulo, descripcion, fecha, pasos, antesDeEmpezar, resultado, consejo, fuentes } = pieza.data;
+const tituloAntesDeEmpezar = pieza.data.tituloAntesDeEmpezar?.trim() || 'Antes de empezar';
+const tituloPasos = pieza.data.tituloPasos?.trim() || 'Paso a paso';
+const tituloResultado = pieza.data.tituloResultado?.trim() || 'Ya lo tienes';
+const tituloConsejo = pieza.data.tituloConsejo?.trim() || 'Un detalle útil';
 const instante = fechaPublicacion(pieza.data).getTime();
 ---
 <!doctype html>
@@ -54,8 +58,8 @@ const instante = fechaPublicacion(pieza.data).getTime();
           </div>
           <p class="guia-descripcion"><Fragment set:html={formatoTexto(descripcion)} /></p>
         </header>
-        {antesDeEmpezar.length > 0 && <section class="guia-antes" aria-labelledby="antes"><h2 id="antes">Antes de empezar</h2><ul>{antesDeEmpezar.map(texto => <li><Fragment set:html={formatoTexto(texto)} /></li>)}</ul></section>}
-        <h2 class="guia-pasos-titulo" id="paso-a-paso">Paso a paso</h2>
+        {antesDeEmpezar.length > 0 && <section class="guia-antes" aria-labelledby="antes"><h2 id="antes">{tituloAntesDeEmpezar}</h2><ul>{antesDeEmpezar.map(texto => <li><Fragment set:html={formatoTexto(texto)} /></li>)}</ul></section>}
+        <h2 class="guia-pasos-titulo" id="paso-a-paso">{tituloPasos}</h2>
         <ol class="guia-pasos" aria-labelledby="paso-a-paso">
           {pasos.map((paso, indice) => <li id={`paso-${indice + 1}`}>
             <span class="guia-numero" aria-hidden="true">{String(indice + 1).padStart(2, '0')}</span>
@@ -65,8 +69,8 @@ const instante = fechaPublicacion(pieza.data).getTime();
           </li>)}
         </ol>
         <div class="guia-ampliacion"><slot /></div>
-        <section class="guia-resultado" aria-labelledby="resultado"><h2 id="resultado">Ya lo tienes</h2><p><Fragment set:html={formatoTexto(resultado)} /></p></section>
-        {consejo && <aside class="guia-consejo"><h2>Un detalle útil</h2><p><Fragment set:html={formatoTexto(consejo)} /></p></aside>}
+        <section class="guia-resultado" aria-labelledby="resultado"><h2 id="resultado">{tituloResultado}</h2><p><Fragment set:html={formatoTexto(resultado)} /></p></section>
+        {consejo && <aside class="guia-consejo"><h2>{tituloConsejo}</h2><p><Fragment set:html={formatoTexto(consejo)} /></p></aside>}
         <section class="guia-fuentes" aria-labelledby="fuentes"><h2 id="fuentes">Fuentes y ayuda</h2><ul>{fuentes.map(fuente => <li><a href={fuente.url} target="_blank" rel="noopener noreferrer">{fuente.nombre}<span class="solo-lectores"> (se abre en una nueva pestaña)</span></a>{fuente.detalle && <p><Fragment set:html={formatoTexto(fuente.detalle)} /></p>}</li>)}</ul></section>
       </article>
     </main>
