@@ -513,10 +513,10 @@ control && escuchar(control, 'click', () => {
 
 <style is:global>
 .actualidad-portada > .actualidad-cabecera { border-bottom: 0; }
-.actualidad-cuadricula { gap: 16px; border: 0; align-items: stretch; }
+.actualidad-cuadricula { column-gap: 16px; row-gap: 48px; padding-top: 32px; border: 0; align-items: stretch; }
 .actualidad-cuadricula .actualidad-casilla {
   border: 1px solid var(--color-border); border-radius: 7px;
-  overflow: hidden; position: relative; min-height: 444px;
+  overflow: visible; position: relative; min-height: 444px;
   padding: 0; background-color: #f8f5ee;
 }
 .actualidad-cuadricula .actualidad-casilla.tiene-pieza {
@@ -524,14 +524,14 @@ control && escuchar(control, 'click', () => {
   background: #f8f5ee;
 }
 .actualidad-casilla > .actualidad-meta {
-  position: absolute; z-index: 1; top: 16px; left: 0; width: 100%;
+  position: absolute; z-index: 1; top: -28px; left: 0; width: 100%;
   justify-content: center; text-align: center; padding: 0 12px; border: 0;
   border-radius: 0; background: transparent; color: #1b1836;
   font-size: 10px; line-height: 1.3; letter-spacing: .07em;
 }
 .actualidad-casilla > .actualidad-arte {
   grid-row: 1; width: 100%; min-width: 0; overflow: hidden;
-  border-bottom: 1px solid var(--color-border); background: #f3eee4;
+  border-bottom: 1px solid var(--color-border); border-radius: 6px 6px 0 0; background: #f3eee4;
 }
 .actualidad-arte > img {
   display: block; width: 100%; height: 100%; max-width: none;
