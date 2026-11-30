@@ -111,8 +111,8 @@ const seccionesActualidad = [
     <div class="actualidad-cuadricula" hidden={esFinDeSemana}>
       {seccionesActualidad.map(({ clave, nombre, numero, pieza }) => pieza ? (
         <article data-casilla={clave} data-noticia={pieza.id} class:list={['actualidad-casilla', `actualidad-${clave}`, 'tiene-pieza', { 'actualidad-con-portada': Boolean(pieza.data.imagenPortada) }]}>
-          <div class="actualidad-meta"><span>{numero} · {nombre}</span></div>
-          {pieza.data.imagenPortada && <img class="actualidad-fondo" src={pieza.data.imagenPortada} alt="" aria-hidden="true" loading="lazy" decoding="async" />}
+          <div class="actualidad-meta"><span>{nombre}</span></div>
+          <div class="actualidad-arte" aria-hidden="true">{pieza.data.imagenPortada && <img src={pieza.data.imagenPortada} alt="" loading="lazy" decoding="async" />}</div>
           <div class="actualidad-contenido">
             <h2>{(() => { const { antes, palabra, despues } = fragmentarTitular(pieza.data.titulo, pieza.data.palabraDestacada); return <>{antes}<span class="actualidad-palabra">{palabra}</span>{despues}</>; })()}</h2>
           </div>
@@ -120,7 +120,7 @@ const seccionesActualidad = [
         </article>
       ) : (
         <article data-casilla={clave} data-noticia="" class:list={['actualidad-casilla', `actualidad-${clave}`, 'esta-vacia']}>
-          <div class="actualidad-meta"><span>{numero} · {nombre}</span></div>
+          <div class="actualidad-meta"><span>{nombre}</span></div>
           <div class="actualidad-espera" set:html={contenidoEspera} />
         </article>
       ))}
@@ -130,8 +130,8 @@ const seccionesActualidad = [
       const seccion = seccionesActualidad.find(s => s.clave === temaPrincipal(pieza.data));
       return seccion && <template data-noticia-plantilla data-dia={pieza.data.fecha.toISOString().slice(0, 10)} data-categoria={seccion.clave} data-instante={fechaPublicacion(pieza.data).getTime()} data-id={pieza.id}>
         <article data-casilla={seccion.clave} data-noticia={pieza.id} class:list={['actualidad-casilla', `actualidad-${seccion.clave}`, 'tiene-pieza', { 'actualidad-con-portada': Boolean(pieza.data.imagenPortada) }]}>
-          <div class="actualidad-meta"><span>{seccion.numero} · {seccion.nombre}</span></div>
-          {pieza.data.imagenPortada && <img class="actualidad-fondo" src={pieza.data.imagenPortada} alt="" aria-hidden="true" loading="lazy" decoding="async" />}
+          <div class="actualidad-meta"><span>{seccion.nombre}</span></div>
+          <div class="actualidad-arte" aria-hidden="true">{pieza.data.imagenPortada && <img src={pieza.data.imagenPortada} alt="" loading="lazy" decoding="async" />}</div>
           <div class="actualidad-contenido">
             <h2>{(() => { const { antes, palabra, despues } = fragmentarTitular(pieza.data.titulo, pieza.data.palabraDestacada); return <>{antes}<span class="actualidad-palabra">{palabra}</span>{despues}</>; })()}</h2>
           </div>
@@ -513,15 +513,49 @@ control && escuchar(control, 'click', () => {
 
 <style is:global>
 .actualidad-portada > .actualidad-cabecera { border-bottom: 0; }
-.actualidad-casilla.actualidad-con-portada { isolation: isolate; overflow: hidden; background: #f8f5ee; }
-.actualidad-casilla.actualidad-con-portada > .actualidad-fondo {
-  position: absolute; inset: -6px; width: calc(100% + 12px); height: calc(100% + 12px);
-  max-width: none; display: block;
-  object-fit: cover; object-position: center 58%; filter: blur(1px); z-index: -2; pointer-events: none;
+.actualidad-cuadricula { gap: 16px; border: 0; align-items: stretch; }
+.actualidad-cuadricula .actualidad-casilla {
+  border: 1px solid var(--color-border); border-radius: 7px;
+  overflow: hidden; position: relative; min-height: 444px;
+  padding: 0; background-color: #f8f5ee;
 }
-.actualidad-casilla.actualidad-con-portada > .actualidad-leer {
-  background: #f8f5ee; border: 1px solid rgb(27 24 54 / 16%);
+.actualidad-cuadricula .actualidad-casilla.tiene-pieza {
+  display: grid; grid-template-rows: 148px minmax(224px, 1fr) 72px;
+  background: #f8f5ee;
+}
+.actualidad-casilla > .actualidad-meta {
+  position: absolute; z-index: 1; top: 12px; left: 12px; width: auto;
+  padding: 7px 10px; border: 1px solid rgb(27 24 54 / 15%);
+  border-radius: 3px; background: #f8f5ee; color: #1b1836;
+  font-size: 10px; line-height: 1.3; letter-spacing: .07em;
+}
+.actualidad-casilla > .actualidad-arte {
+  grid-row: 1; width: 100%; min-width: 0; overflow: hidden;
+  border-bottom: 1px solid var(--color-border); background: #f3eee4;
+}
+.actualidad-arte > img {
+  display: block; width: 100%; height: 100%; max-width: none;
+  object-fit: cover; object-position: center 58%;
+}
+.actualidad-casilla.tiene-pieza > .actualidad-contenido {
+  grid-row: 2; min-width: 0; padding: 22px 18px 10px; background: #f8f5ee;
+  display: flex; align-items: center; justify-content: center;
+}
+.actualidad-casilla.tiene-pieza .actualidad-contenido > h2 {
+  align-self: auto; margin: 0; color: #1b1836;
+  font-size: clamp(1.15rem, 1.65vw, 1.4rem); line-height: 1.3;
+  max-width: 22ch; text-align: center; text-wrap: balance; overflow-wrap: anywhere;
+}
+.actualidad-casilla.tiene-pieza > .actualidad-leer {
+  grid-row: 3; justify-self: center; align-self: center; margin: 0 12px 10px;
+  background: #f8f5ee; border: 1px solid rgb(27 24 54 / 20%);
   border-radius: 4px; padding: .55rem .85rem; min-height: 44px;
   display: inline-flex; align-items: center; gap: .5rem; color: #3558bd;
+}
+.actualidad-casilla.esta-vacia > .actualidad-espera { padding: 64px 18px 24px; }
+@media (max-width: 700px) {
+  .actualidad-cuadricula .actualidad-casilla.tiene-pieza {
+    grid-template-rows: 148px minmax(224px, 1fr) 72px;
+  }
 }
 </style>
