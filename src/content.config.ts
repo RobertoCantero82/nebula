@@ -32,6 +32,7 @@ const actualidad = defineCollection({
     cifraDestacada: z.string().optional(),
     etiquetaCifra: z.string().optional(),
     fondoPortada: z.string().optional(),
+    imagenPortada: z.string().optional(),
     mostrarCifraInterior: z.boolean().optional(),
     formato: z.enum(['base', 'visual']).optional(),
     antesDeEmpezar: z.array(z.string()).default([]),
