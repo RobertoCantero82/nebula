@@ -5,6 +5,7 @@ descripcion: "Un nuevo mapa gravitatorio señala cuatro posibles tubos de lava. 
 categoria: ciencia
 fecha: 2026-12-01
 hora: "10:00"
+imagenPortada: "/imagenes/actualidad/tuneles_luna_portada.png"
 fondoPortada: "túneles"
 mostrarCifraInterior: false
 formato: visual
