@@ -6,6 +6,7 @@ descripcion: "Descubre qué aplicaciones tienes vinculadas a tu cuenta de Google
 categoria: hazlo-facil
 fecha: 2026-12-01
 hora: "12:00"
+imagenPortada: "/imagenes/actualidad/google_aplicaciones_vinculadas_portada.png"
 antesDeEmpezar:
   - "Con tu **cuenta de Google** puedes entrar en aplicaciones y páginas de otras empresas sin crear una contraseña para cada una. También puedes darles permiso para acceder a algunos datos, como archivos de Drive o eventos del calendario. Son conexiones diferentes."
   - "Si algún día no pudieras entrar en tu cuenta de Google, podrías tener problemas para usar el botón **Iniciar sesión con Google** en esos servicios. La lista te ayuda a identificar conexiones, pero revisarla no evita por sí sola el bloqueo o el robo de una cuenta."
