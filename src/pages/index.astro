@@ -554,8 +554,22 @@ control && escuchar(control, 'click', () => {
 }
 .actualidad-casilla.esta-vacia > .actualidad-espera { padding: 64px 18px 24px; }
 @media (max-width: 700px) {
+  .actualidad-cuadricula { row-gap: 56px; }
+  .actualidad-cuadricula .actualidad-casilla { min-height: 0; }
   .actualidad-cuadricula .actualidad-casilla.tiene-pieza {
-    grid-template-rows: 148px minmax(224px, 1fr) 72px;
+    grid-template-rows: 132px auto auto;
+  }
+  .actualidad-casilla.tiene-pieza > .actualidad-contenido {
+    padding: 22px 18px 8px;
+  }
+  .actualidad-casilla.tiene-pieza > .actualidad-leer {
+    margin-bottom: 12px;
+  }
+  .actualidad-cuadricula .actualidad-casilla.esta-vacia {
+    min-height: 190px;
+  }
+  .actualidad-casilla.esta-vacia > .actualidad-espera {
+    padding: 20px 18px;
   }
 }
 </style>
