@@ -1,0 +1,8 @@
+# Fuentes y alcance
+
+- XPeng, resultados trimestrales, cifras no auditadas y redondeadas: [primer trimestre 2026](https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-reports-first-quarter-2026-unaudited-financial-results), [tercer trimestre 2026](https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-reports-third-quarter-2026-unaudited-financial-results), [cuarto trimestre 2025](https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-reports-fourth-quarter-and-fiscal-year-2025-unaudited), [segundo trimestre 2025](https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-reports-second-quarter-2025-unaudited-financial-results).
+- [XPeng, planes para IRON](https://www.xpeng.com/news/01a22a694384a1e838d68a02a211027c): producción prevista, no constatada.
+- [Bloomberg, reproducido por The Straits Times](https://www.straitstimes.com/business/chinese-ev-maker-xpeng-says-robots-could-overtake-cars-in-profits-by-decades-end): declaración y precio superior a 300.000 yuanes. El original de Bloomberg no estuvo accesible para esta consulta.
+- [IFR, ventas de robots de servicio en 2025](https://ifr.org/ifr-press-releases/news/record-4-million-robots-work-in-factories-around-the-globe): humanoides de más de 140 cm para aplicaciones comerciales y profesionales; no es el conjunto de todos los humanoides.
+
+El beneficio bruto de coches es ingreso por venta multiplicado por margen declarado. Las cifras publicadas están redondeadas. El escenario de 300.000 yuanes es un valor de referencia inferior al precio anunciado, no un precio confirmado; el margen del 20 % es hipotético. Los cálculos comparan periodos trimestrales iguales y excluyen gastos indirectos y servicios de ambos negocios. No predicen ventas ni beneficio neto.
