@@ -5,6 +5,7 @@ descripcion: "Anthropic presenta un método matemático relacionado con dos herr
 categoria: tecnologia
 fecha: 2026-12-01
 hora: "09:00"
+imagenPortada: "/imagenes/actualidad/claude_cifrado_poscuantico_portada.png"
 fondoPortada: "secreto"
 mostrarCifraInterior: false
 formato: visual
