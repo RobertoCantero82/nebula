@@ -133,7 +133,7 @@ const otros = [
                 {proyecto.id === 'lofi' ? (
                   <div class="reproductor" data-lofi>
                     <button type="button" class="portada-lofi" data-cargar-lofi aria-label="Cargar el reproductor de Nebula LoFi" aria-describedby="aviso-lofi">
-                      <img src="https://i.ytimg.com/vi/MXaqhtwawNs/hqdefault.jpg" alt={proyecto.alt} width={proyecto.ancho} height={proyecto.alto} loading="lazy" />
+                      <img src="https://i.ytimg.com/vi/zzVD3EXLkRs/hqdefault.jpg" alt={proyecto.alt} width={proyecto.ancho} height={proyecto.alto} loading="lazy" />
                       <span class="lofi-sombra" aria-hidden="true"></span>
                       <span class="lofi-etiqueta" aria-hidden="true">NEBULA LOFI · DALE UN RESPIRO AL DÍA</span>
                       <span class="lofi-play"><span aria-hidden="true">▶</span> Cargar reproductor</span>
@@ -237,7 +237,7 @@ const otros = [
         const musica = (window as Window & { __nebulaMusica?: { audio: HTMLAudioElement } }).__nebulaMusica;
         musica?.audio.pause();
         const iframe = document.createElement('iframe');
-        iframe.src = 'https://www.youtube-nocookie.com/embed/MXaqhtwawNs?rel=0';
+        iframe.src = 'https://www.youtube-nocookie.com/embed/zzVD3EXLkRs?rel=0';
         iframe.title = 'Nebula LoFi: música para estudiar, trabajar y relajarte';
         iframe.allow = 'encrypted-media; picture-in-picture; fullscreen';
         iframe.allowFullscreen = true;
