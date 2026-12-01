@@ -64,5 +64,16 @@
       "La tablet se enciende con una cara sonriente en la pantalla. Cosme levanta los brazos para celebrar su éxito.",
       "La tablet ocupa un sillón como una reina y señala una mancha en su pantalla. Cosme, agotado, le sirve café mientras sostiene un plumero."
     ]
+  },
+  {
+    "fecha": "2026-12-01",
+    "imagen": "/imagenes/cosme/2026-12-01.png",
+    "ancho": 2172,
+    "alto": 724,
+    "vinetas": [
+      "Cosme, con auriculares, mira agobiado su móvil, que muestra una interminable selección de pódcast.",
+      "Cosme descansa en el campo mirando al horizonte, mientras una piedra cercana empieza a vibrar.",
+      "Cosme levanta la piedra y descubre, sorprendido, a dos diminutas hormigas grabando un pódcast con auriculares y micrófonos."
+    ]
   }
 ]
