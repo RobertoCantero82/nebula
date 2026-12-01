@@ -5,6 +5,7 @@ descripcion: "Spotify, Apple Podcasts e iVoox no coronan al mismo programa. Comp
 categoria: extra
 fecha: 2026-12-01
 hora: "11:00"
+imagenPortada: "/imagenes/actualidad/podcasts_2026_portada.png"
 fondoPortada: "audio"
 mostrarCifraInterior: false
 formato: visual
