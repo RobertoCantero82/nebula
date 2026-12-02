@@ -4,7 +4,7 @@ palabraDestacada: "Muere Michael Caine"
 descripcion: "El actor británico ha fallecido a los 93 años. Repasamos sus películas, sus dos Oscar y algunas curiosidades de una trayectoria que conquistó a varias generaciones."
 categoria: extra
 fecha: 2026-12-02
-hora: "01:00"
+hora: "11:00"
 imagenPortada: "/imagenes/actualidad/michael_caine_legado_portada.png"
 fondoPortada: "luto"
 mostrarCifraInterior: false
