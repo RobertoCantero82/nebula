@@ -5,8 +5,8 @@ descripcion: "Una aventura en busca de un tesoro y una serie criminal esconden u
 tema: "CINE"
 serie: "trama"
 fecha: 2026-12-02T15:00:00+01:00
-cifraDestacada: "2 años"
-etiquetaCifra: "entre 'La búsqueda' y el estreno de 'Dexter'"
+cifraDestacada: "29 puntos"
+etiquetaCifra: "de diferencia entre crítica y público para 'La búsqueda'"
 metodologia: "Comparación documental de los créditos y fechas de estreno de La búsqueda (National Treasure, 2004) y Dexter (2006). Disney+ y Paramount+ sirven para contextualizar ambas obras; los créditos de IMDb identifican al agente Colfax y al sargento Doakes."
 ---
 
