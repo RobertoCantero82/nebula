@@ -108,3 +108,49 @@ jobs:
               except Exception as e:
                   print(json.dumps({'fuente':nombre,'error':str(e)},ensure_ascii=False))
           PY
+      - name: Localizar notas y examinar paginación
+        shell: bash
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.robotparser, urllib.parse, json, re
+          from html.parser import HTMLParser
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          ua='NebulaRadar/0.1 (+https://diarionebula.es/)'
+          def leer(url):
+              req=urllib.request.Request(url,headers={'User-Agent':ua})
+              with urllib.request.urlopen(req,timeout=20) as r: return r.read(3000000).decode('utf-8',errors='replace')
+          def permitido(base,url):
+              r=urllib.robotparser.RobotFileParser(); r.parse(leer(base+'/robots.txt').splitlines())
+              if not r.can_fetch(ua,url): raise ValueError('Restringido en robots.txt')
+          class Enlaces(HTMLParser):
+              def __init__(self): super().__init__(); self.href=None; self.texto=''; self.enlaces=[]
+              def handle_starttag(self,tag,attrs):
+                  if tag=='a': self.href=dict(attrs).get('href'); self.texto=''
+              def handle_data(self,d):
+                  if self.href: self.texto+=d
+              def handle_endtag(self,tag):
+                  if tag=='a' and self.href:
+                      self.enlaces.append((self.texto.strip(),self.href)); self.href=None
+          base='https://www.movistarplus.es'
+          url=base+'/comunicacion/notas-de-prensa/'
+          try:
+              permitido(base,url)
+              p=Enlaces(); p.feed(leer(url))
+              meses=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre']
+              ahora=datetime.now(ZoneInfo('Europe/Madrid')); mes=meses[ahora.month-1]
+              candidatos=[]
+              for texto,href in p.enlaces:
+                  t=texto.casefold()
+                  if mes in t and 'estrenos' in t and ('cine' in t or 'series' in t or 'documental' in t):
+                      destino=urllib.parse.urljoin(base,href)
+                      if urllib.parse.urlsplit(destino).hostname=='www.movistarplus.es' and '/comunicacion/notas-de-prensa/' in destino:
+                          candidatos.append({'titulo':texto,'url':destino})
+              print(json.dumps({'fuente':'Movistar','mes':mes,'notas':candidatos,'aviso':'candidatos que requieren validación'},ensure_ascii=False))
+          except Exception as e: print(json.dumps({'fuente':'Movistar','error':str(e)},ensure_ascii=False))
+          base='https://about.netflix.com'; url=base+'/es_es/new-to-watch'
+          try:
+              permitido(base,url); h=leer(url)
+              print(json.dumps({'fuente':'Netflix','atributos_paginas':len(re.findall(r'page|pagination',h,re.I)), 'siguiente_mencionado':'siguiente' in h.casefold(), 'aviso':'marcadores aproximados; no demuestra paginación completa'},ensure_ascii=False))
+          except Exception as e: print(json.dumps({'fuente':'Netflix','error':str(e)},ensure_ascii=False))
+          PY
