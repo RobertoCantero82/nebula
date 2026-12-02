@@ -336,3 +336,27 @@ jobs:
       - name: Ejecutar pruebas del generador semanal
         working-directory: herramientas/radar
         run: python -m unittest -v test_radar
+
+      - name: Comprobar recogida y semana con fuentes reales
+        working-directory: herramientas/radar
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import date
+          from recoger_prueba import recoger
+          from preparar_semana import preparar
+          config = {
+            'Apple TV+': [{'url':'https://www.apple.com/es/tv-pr/originals/bad-monkey/','tipo':'serie'}],
+            'Movistar Plus+': [
+              {'url':'https://www.movistarplus.es/comunicacion/notas-de-prensa/estrenos-de-cine-en-diciembre-en-movistar-plus/','tipo':'pelicula','mes':12,'anio':2026},
+              {'url':'https://www.movistarplus.es/comunicacion/notas-de-prensa/diciembre-2026-estrenos-de-series-internacionales-en-movistar-plus/','tipo':'serie','mes':12,'anio':2026}
+            ]
+          }
+          estado, informe = recoger({'fuentes':{}}, config)
+          print(json.dumps(informe, ensure_ascii=False))
+          resultado = preparar(estado, date(2026,12,2))
+          resumen = [{'plataforma':x['plataforma'], 'serie':x['serie'], 'pelicula':x['pelicula'], 'numero':len(x['estrenos'])} for x in resultado['plataformas'] if x['plataforma'] in config]
+          print(json.dumps(resumen,ensure_ascii=False))
+          if any(x['estado']=='error' for x in informe.values()):
+              raise SystemExit('Una fuente no se pudo integrar')
+          PY
