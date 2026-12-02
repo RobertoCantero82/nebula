@@ -150,7 +150,7 @@ const seccionesActualidad = [
       <h2 id="radar-titulo">Radar de estrenos <span>de la semana</span></h2>
       <p class="radar-semana" data-radar-semana>Semana actual</p>
       <p class="radar-intro">Series y películas que llegan estos días a las plataformas en España.</p>
-    </div><span class="radar-aviso">Vista de prueba · títulos ficticios</span></div>
+    </div><span class="radar-aviso">Sección en pruebas · títulos ficticios</span></div>
     <div class="radar-lista">
       {[
         { plataforma: 'Netflix', serie: 'Más allá de la señal', pelicula: 'Un plan cualquiera', extra: 'La última estación' },
@@ -613,7 +613,7 @@ control && escuchar(control, 'click', () => {
 .radar-estrenos{margin-top:0;margin-bottom:3.5rem;color:#171943}
 .radar-encabezado{display:flex;justify-content:space-between;align-items:end;gap:1.5rem;margin-bottom:1.5rem}
 .radar-encabezado h2{font-size:clamp(2rem,4vw,3rem);line-height:1.07;letter-spacing:-.04em;margin:0 0 .45rem}.radar-encabezado h2 span{color:#446ddf}
-.radar-semana{font-size:1.05rem;font-weight:700;color:#446ddf;margin:.4rem 0}.radar-intro{margin:.65rem 0 0;max-width:38rem;line-height:1.5}.radar-aviso{font-size:.75rem;font-weight:700;color:#51566b;white-space:nowrap}
+.radar-semana{font-size:1.05rem;font-weight:700;color:#446ddf;margin:.4rem 0}.radar-intro{margin:.65rem 0 0;max-width:38rem;line-height:1.5}.radar-aviso{display:inline-block;font-size:.75rem;font-weight:700;color:#214cbd;background:#e8efff;border:1px solid #b8c9f8;border-radius:999px;padding:.45rem .8rem;white-space:nowrap}
 .radar-lista{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
 .radar-ficha{border:1px solid #d5d9e8;border-radius:16px;background:#fffdf8;padding:1.35rem;min-width:0;box-shadow:0 6px 24px rgba(23,25,67,.04)}
 .radar-ficha h3{margin:0 0 1.15rem;font-size:1.4rem;line-height:1.2}.radar-destacado{border-top:1px solid #e4e6ee;padding:.9rem 0}.radar-destacado p{font-size:.68rem;letter-spacing:.09em;font-weight:800;color:#446ddf;margin:0 0 .35rem}.radar-destacado h4{font-size:1.05rem;margin:0;line-height:1.3}
