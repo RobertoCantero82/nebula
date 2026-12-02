@@ -79,11 +79,6 @@ const proyectos = [
   },
 ];
 
-const otros = [
-  { nombre: 'La NBA dibujada', tema: 'Datos y arte', imagen: 'la-nba-dibujada.png', alt: 'Un gráfico de partidos NBA se transforma en un cuadro de un perro viendo baloncesto.', descripcion: 'Convierto los datos de una jornada NBA en un gráfico y busco una figura en sus puntos. Con ayuda de la IA, esa figura se transforma en un cuadro.', enlace: 'https://x.com/lanbadibujada', accion: 'Ver los cuadros en X' },
-  { nombre: 'Radar de empleo editorial', tema: 'Herramienta local', imagen: 'radar-empleo.png', alt: 'Búsquedas organizadas de empleo editorial en distintas redes sociales.', descripcion: 'Organizo búsquedas para encontrar ofertas de periodismo, redacción y edición en redes sociales desde un mismo lugar.', enlace: undefined, accion: undefined },
-  { nombre: 'Agente de empleo editorial', tema: 'Automatización de uso personal', imagen: 'empleo-email.png', alt: 'Ejemplo de un boletín de ofertas de empleo seleccionadas por afinidad.', descripcion: 'Un agente que busca oportunidades, filtra su encaje con mi perfil y me envía una selección por correo, evitando repetir las ofertas.', enlace: undefined, accion: undefined },
-];
 ---
 
 <html lang="es">
@@ -166,58 +161,6 @@ const otros = [
           </article>
         ))}
       </section>
-
-      <details class="otros">
-        <summary><span>Otros experimentos</span><span class="indice">03 PROYECTOS <span aria-hidden="true">+</span></span></summary>
-        <p class="otros-intro">También construyo herramientas para buscar trabajo y explorar otras formas de contar historias con datos.</p>
-        <div class="otros-grid">
-          {otros.map(proyecto => (
-            <article class="otro-proyecto">
-              <p class="indice">{proyecto.tema}</p>
-              <img src={`/imagenes/laboratorio/${proyecto.imagen}`} alt={proyecto.alt} loading="lazy" width="640" height="400" />
-              <h3>{proyecto.nombre}</h3>
-              <p>{proyecto.descripcion}</p>
-              {proyecto.enlace ? <a class="accion" href={proyecto.enlace} target="_blank" rel="noopener noreferrer">{proyecto.accion} ↗<span class="solo-lectores"> (se abre en otra pestaña)</span></a> : <p class="indice">Uso personal · Sin acceso público</p>}
-            </article>
-          ))}
-        </div>
-        <section class="demostracion" aria-labelledby="titulo-demostracion">
-        <div class="cabecera-proyectos">
-          <div>
-            <p class="indice">LA NBA DIBUJADA · UN EJEMPLO REAL</p>
-            <h2 id="titulo-demostracion">Tres partidos. ¿Qué ves tú?</h2>
-          </div>
-        </div>
-        <p class="explicacion">Cada punto es un partido de la jornada del 20 de octubre de 2026. De izquierda a derecha cambia la diferencia final entre los equipos; de abajo arriba, los puntos que sumaron entre los dos. A partir de esas posiciones busco una figura.</p>
-        <div class="muestra">
-          <figure>
-            <svg viewBox="0 0 540 400" role="img" aria-labelledby="grafico-titulo grafico-descripcion">
-              <title id="grafico-titulo">Tres partidos convertidos en puntos</title>
-              <desc id="grafico-descripcion">Diferencia final y anotación conjunta, respectivamente: 8 y 234 puntos, 6 y 206, 12 y 220. Eje horizontal de 0 a 50; vertical de 150 a 280.</desc>
-              <g fill="none" stroke="#D9D5C8">
-                <path d="M70 50V310H490 M70 210H490 M70 110H490" />
-              </g>
-              <g fill="#6A6658" font-size="12" font-family="sans-serif">
-                <text x="55" y="314" text-anchor="end">150</text><text x="55" y="214" text-anchor="end">200</text><text x="55" y="114" text-anchor="end">250</text><text x="55" y="54" text-anchor="end">280</text>
-                <text x="70" y="335" text-anchor="middle">0</text><text x="154" y="335" text-anchor="middle">10</text><text x="238" y="335" text-anchor="middle">20</text><text x="322" y="335" text-anchor="middle">30</text><text x="406" y="335" text-anchor="middle">40</text><text x="490" y="335" text-anchor="middle">50</text>
-                <text x="280" y="375" text-anchor="middle">Diferencia final (puntos)</text><text x="70" y="25">Puntos entre los dos equipos</text>
-              </g>
-              <g fill="#446ddf" stroke="#F7F5F0" stroke-width="2">
-                <circle cx="137.2" cy="142" r="6" /><circle cx="120.4" cy="198" r="6" /><circle cx="170.8" cy="170" r="6" />
-              </g>
-            </svg>
-            <figcaption>Primero, los datos. Sin mover los puntos para encajar la figura.</figcaption>
-          </figure>
-          <details>
-            <summary>Descubrir el cuadro <span aria-hidden="true">↓</span></summary>
-            <figure>
-              <img src="/imagenes/laboratorio/velero-nba.png" width="1536" height="1024" loading="lazy" alt="Un velero con una pista de baloncesto en la cubierta navega por un pabellón imaginario inundado, con pinceladas azules y luces anaranjadas." />
-              <figcaption>Yo vi un velero. Con ayuda de la IA, lo convertí en este cuadro. La escena es imaginaria.</figcaption>
-            </figure>
-          </details>
-        </div>
-      </section>
-      </details>
 
       <aside class="autor" aria-labelledby="titulo-autor">
         <div><p class="indice">DETRÁS DEL LABORATORIO</p><h2 id="titulo-autor">Periodismo, datos y ganas de construir.</h2><p>Soy Roberto Cantero. Estas herramientas nacen de mis aficiones y de preguntas del día a día. Cada una es una forma de convertir lo que aprendo en algo que puedo utilizar y compartir.</p></div>
