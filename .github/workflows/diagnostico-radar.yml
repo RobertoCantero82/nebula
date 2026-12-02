@@ -50,3 +50,61 @@ jobs:
                   resultado = {'fuente': nombre, 'estado': 'error', 'detalle': str(error)[:200]}
               print(json.dumps(resultado, ensure_ascii=False))
           PY
+      - name: Probar extracción de Netflix y Movistar
+        shell: bash
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.robotparser, re, json
+          from html.parser import HTMLParser
+          agent = 'NebulaRadar/0.1 (+https://diarionebula.es/)'
+          def obtener(base, url):
+              def leer(u):
+                  req = urllib.request.Request(u, headers={'User-Agent': agent})
+                  with urllib.request.urlopen(req, timeout=20) as r:
+                      return r.read(3000000).decode('utf-8', errors='replace')
+              rp = urllib.robotparser.RobotFileParser()
+              rp.parse(leer(base + '/robots.txt').splitlines())
+              if not rp.can_fetch(agent, url):
+                  raise ValueError('Acceso restringido en robots.txt')
+              return leer(url)
+          class Analizador(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.fragmentos=[]
+                  self.ancla=None
+                  self.campo=None
+                  self.netflix=[]
+              def handle_starttag(self, tag, attrs):
+                  a=dict(attrs)
+                  if tag == 'br': self.fragmentos.append('\n')
+                  if tag == 'a' and 'netflix.com/watch/' in a.get('href',''):
+                      self.ancla={'titulo':'','fecha':''}
+                  if tag == 'p' and self.ancla is not None:
+                      clase=a.get('class','')
+                      if '__TitleText' in clase: self.campo='titulo'
+                      if '__DateText' in clase: self.campo='fecha'
+              def handle_data(self, datos):
+                  self.fragmentos.append(datos)
+                  if self.ancla is not None and self.campo: self.ancla[self.campo]+=datos
+              def handle_endtag(self, tag):
+                  if tag == 'p': self.campo=None
+                  if tag == 'a' and self.ancla is not None:
+                      self.netflix.append(self.ancla); self.ancla=None
+          for nombre, base, url in [
+              ('Netflix', 'https://about.netflix.com', 'https://about.netflix.com/es_es/new-to-watch'),
+              ('Movistar', 'https://www.movistarplus.es', 'https://www.movistarplus.es/comunicacion/notas-de-prensa/estrenos-de-cine-en-diciembre-en-movistar-plus/')]:
+              try:
+                  p=Analizador(); p.feed(obtener(base,url))
+                  if nombre == 'Netflix':
+                      datos=[x for x in p.netflix if x['titulo'].strip() and re.fullmatch(r'\d{1,2}/\d{1,2}/\d{4}',x['fecha'].strip())]
+                  else:
+                      lineas=''.join(p.fragmentos).replace('\xa0',' ').splitlines()
+                      datos=[]
+                      for linea in lineas:
+                          m=re.fullmatch(r'\s*(.+?)\.\s*Disponible a partir del\s+(\d{1,2})(?:\s+de\s+diciembre)?\.\s*',linea,re.I)
+                          if m: datos.append({'titulo':m.group(1).strip(),'dia':m.group(2)})
+                  print(json.dumps({'fuente':nombre,'registros':len(datos),'ejemplos':datos[:3], 'cobertura':'parcial, sin verificar'},ensure_ascii=False))
+                  if not datos: raise ValueError('No se han extraído datos')
+              except Exception as e:
+                  print(json.dumps({'fuente':nombre,'error':str(e)},ensure_ascii=False))
+          PY
