@@ -206,3 +206,37 @@ jobs:
                   print(json.dumps({'tipo':tipo,'fuente':url,'registros':len(datos),'ejemplos':datos[:3], 'estado':'candidatos; falta comprobar cobertura'},ensure_ascii=False))
               except Exception as e: print(json.dumps({'tipo':tipo,'error':str(e)},ensure_ascii=False))
           PY
+      - name: Comprobar documentales y fechas contradictorias
+        shell: bash
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.robotparser, re, json
+          from html.parser import HTMLParser
+          from datetime import date
+          base='https://www.movistarplus.es'
+          url=base+'/comunicacion/notas-de-prensa/la-fascinante-serie-documental-planeta-azul-iii-y-cecilia-una-luz-de-manana-protagonizan-los-estrenos-documentales-de-diciembre-en-movistar-plus/'
+          ua='NebulaRadar/0.1 (+https://diarionebula.es/)'
+          def leer(u):
+              with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':ua}),timeout=20) as r: return r.read(3000000).decode('utf-8',errors='replace')
+          robots=urllib.robotparser.RobotFileParser(); robots.parse(leer(base+'/robots.txt').splitlines())
+          if not robots.can_fetch(ua,url): raise SystemExit('Acceso restringido en robots.txt')
+          class Texto(HTMLParser):
+              def __init__(self): super().__init__(convert_charrefs=True); self.x=[]
+              def handle_starttag(self,t,a):
+                  if t=='br': self.x.append('\n')
+              def handle_endtag(self,t):
+                  if t=='p': self.x.append('\n')
+              def handle_data(self,d): self.x.append(d)
+          parser=Texto(); parser.feed(leer(url))
+          lineas=[' '.join(x.split()) for x in ''.join(parser.x).splitlines() if x.strip()]
+          dias={'lunes':0,'martes':1,'miércoles':2,'jueves':3,'viernes':4,'sábado':5,'domingo':6}
+          registros=[]
+          for anterior,linea in zip(lineas,lineas[1:]):
+              titulo=re.fullmatch(r"'([^']{2,150})'",anterior)
+              fecha=re.match(r'^(?:Desde|Estreno) el (lunes|martes|miércoles|jueves|viernes|sábado|domingo) (\d{1,2}) de diciembre\b',linea,re.I)
+              if titulo and fecha:
+                  real=date(2026,12,int(fecha[2]))
+                  registros.append({'titulo':titulo[1],'fecha':real.isoformat(),'revision':real.weekday()!=dias[fecha[1].lower()]})
+          print(json.dumps({'tipo':'documental','registros':len(registros),'revision':[r for r in registros if r['revision']],'ejemplos':registros[:3]},ensure_ascii=False))
+          if not registros: raise SystemExit('No se han extraído documentales')
+          PY
