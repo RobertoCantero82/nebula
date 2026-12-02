@@ -1,3 +1,4 @@
+# Comprobación aislada: no despliega la web.
 name: Diagnóstico de fuentes del Radar
 on:
   push:
