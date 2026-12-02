@@ -145,6 +145,18 @@ const seccionesActualidad = [
     <div class="grid-articulos">{destacados.map((articulo) => <a class="tarjeta-articulo" href={`/articulos/${articulo.id}/`}><div class="tarjeta-imagen">{articulo.data.imagenPortada&&<img src={articulo.data.imagenPortada} alt=""/>}</div><article><div class="tarjeta-meta"><span>{articulo.data.tema}</span><time datetime={articulo.data.fecha.toISOString()}>{formatearFecha(articulo.data.fecha)}</time></div><h3>{articulo.data.titulo}</h3>{articulo.data.cifraDestacada&&<div class="tarjeta-dato"><strong>{articulo.data.cifraDestacada}</strong><span>{articulo.data.etiquetaCifra}</span></div>}</article></a>)}</div>
   </section>
   {ultimasTramas.length>0&&<section class="trama-portada contenedor" aria-labelledby="titulo-trama"><div class="cabecera-portada trama-cabecera"><h2 id="titulo-trama">Trama</h2><a href="/trama/">Ver todos los artículos <span aria-hidden="true">→</span></a></div><div class="trama-grid">{ultimasTramas.map((articulo)=><a class="tarjeta-articulo" href={`/articulos/${articulo.id}/`}><div class="tarjeta-imagen">{articulo.data.imagenPortada&&<img src={articulo.data.imagenPortada} alt="" loading="lazy"/>}</div><article><div class="tarjeta-meta"><span>TRAMA</span><time datetime={articulo.data.fecha.toISOString()}>{formatearFecha(articulo.data.fecha)}</time></div><h3>{articulo.data.titulo}</h3><p>{articulo.data.descripcion}</p></article></a>)}</div></section>}
+  <section class="radar-estrenos contenedor" aria-labelledby="radar-titulo">
+    <div class="radar-encabezado">
+      <div><p class="radar-ceja">PARA TENER EN EL RADAR</p><h2 id="radar-titulo">Radar de estrenos <span>de la semana</span></h2><p class="radar-intro">Series, películas y documentales que llegan a las plataformas en España.</p></div>
+      <span class="radar-aviso">Vista de prueba · títulos ficticios</span>
+    </div>
+    <div class="radar-lista">
+      <article class="radar-ficha"><div class="radar-meta"><span>MIÉRCOLES</span><span>PLATAFORMA A</span></div><p class="radar-tipo">SERIE · CIENCIA FICCIÓN</p><h3>Más allá de la señal</h3><p>Una señal inesperada pone en marcha una búsqueda entre las estrellas.</p></article>
+      <article class="radar-ficha"><div class="radar-meta"><span>VIERNES</span><span>PLATAFORMA B</span></div><p class="radar-tipo">PELÍCULA · COMEDIA</p><h3>Un plan cualquiera</h3><p>Una reunión de amigos toma un rumbo que nadie había previsto.</p></article>
+      <article class="radar-ficha"><div class="radar-meta"><span>DOMINGO</span><span>PLATAFORMA C</span></div><p class="radar-tipo">DOCUMENTAL · NATURALEZA</p><h3>El mundo que no vemos</h3><p>Un viaje para descubrir la vida que se esconde a nuestro alrededor.</p></article>
+    </div>
+    <p class="radar-nota">Esta maqueta utiliza contenido inventado y todavía no muestra estrenos reales ni se actualiza automáticamente.</p>
+  </section>
   <TrabajaConmigoBanner/>
 </main>
 <footer class="pie-pagina contenedor"><p>© {new Date().getFullYear()} Nebula | Roberto Cantero</p><p>Periodismo y ciencia de datos | <a href="/privacidad/">Privacidad</a></p></footer><CloudflareAnalytics/><RelojActualidad/>
@@ -572,4 +584,16 @@ control && escuchar(control, 'click', () => {
     padding: 20px 18px;
   }
 }
+</style>
+
+<style>
+.radar-estrenos{margin-top:5rem;margin-bottom:5rem;color:#171943}
+.radar-encabezado{display:flex;justify-content:space-between;align-items:end;gap:1.5rem;margin-bottom:1.5rem}
+.radar-ceja,.radar-tipo{font-size:.72rem;letter-spacing:.1em;font-weight:800;color:#446ddf}
+.radar-encabezado h2{font-size:clamp(2rem,4vw,3rem);line-height:1.07;letter-spacing:-.04em;margin:.4rem 0}.radar-encabezado h2 span{color:#446ddf}
+.radar-intro{margin:.65rem 0 0;max-width:38rem;line-height:1.5}.radar-aviso{font-size:.75rem;font-weight:700;color:#51566b;white-space:nowrap}
+.radar-lista{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.radar-ficha{border:1px solid #d5d9e8;border-radius:16px;background:#fffdf8;padding:1.35rem;min-width:0;box-shadow:0 6px 24px rgba(23,25,67,.04)}
+.radar-meta{display:flex;justify-content:space-between;gap:.5rem;color:#555b71;font-size:.67rem;font-weight:800;letter-spacing:.06em}.radar-tipo{margin:2rem 0 .55rem}.radar-ficha h3{margin:0 0 .65rem;font-size:1.3rem;line-height:1.2}.radar-ficha>p:last-child{line-height:1.5;margin:0;color:#4b4d60}.radar-nota{font-size:.78rem;color:#555b71;line-height:1.5;margin:1rem 0 0}
+@media(max-width:700px){.radar-estrenos{margin-top:3rem;margin-bottom:3rem}.radar-encabezado{display:block}.radar-aviso{display:inline-block;margin-top:1rem}.radar-lista{grid-template-columns:1fr}.radar-tipo{margin-top:1.2rem}}
 </style>
