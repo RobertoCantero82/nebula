@@ -240,3 +240,29 @@ jobs:
           print(json.dumps({'tipo':'documental','registros':len(registros),'revision':[r for r in registros if r['revision']],'ejemplos':registros[:3]},ensure_ascii=False))
           if not registros: raise SystemExit('No se han extraído documentales')
           PY
+
+      - name: Descargar código de la rama de pruebas
+        uses: actions/checkout@v4
+      - name: Probar extractor de Movistar con nota real
+        shell: bash
+        run: |
+          python - <<'PY'
+          import sys, json, urllib.request, urllib.robotparser
+          sys.path.insert(0, 'herramientas/radar')
+          from movistar import extraer
+          base = 'https://www.movistarplus.es'
+          url = base + '/comunicacion/notas-de-prensa/la-fascinante-serie-documental-planeta-azul-iii-y-cecilia-una-luz-de-manana-protagonizan-los-estrenos-documentales-de-diciembre-en-movistar-plus/'
+          agente = 'NebulaRadar/0.1 (+https://diarionebula.es/)'
+          def leer(u):
+              with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': agente}), timeout=20) as r:
+                  return r.read(3000000).decode('utf-8', errors='strict')
+          robots = urllib.robotparser.RobotFileParser()
+          robots.parse(leer(base + '/robots.txt').splitlines())
+          if not robots.can_fetch(agente, url):
+              raise SystemExit('Acceso restringido en robots.txt')
+          registros = extraer(leer(url), url, 'documental', 12, 2026)
+          conflictivos = [x for x in registros if 'día de la semana no coincide' in x['motivo_revision']]
+          assert registros and all(x['requiere_revision'] for x in registros)
+          assert any('Sucia' in x['titulo'] for x in conflictivos)
+          print(json.dumps({'candidatos_para_revision': len(registros), 'fechas_contradictorias': conflictivos}, ensure_ascii=False))
+          PY
