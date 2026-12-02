@@ -1,0 +1,52 @@
+name: Diagnóstico de fuentes del Radar
+on:
+  push:
+    branches: [pruebas-radar-estrenos]
+    paths: [.github/workflows/diagnostico-radar.yml]
+permissions:
+  contents: read
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Comprobar fuentes públicas
+        shell: bash
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.parse, urllib.robotparser, json
+          fuentes = {
+            'Netflix': 'https://about.netflix.com/es_es/new-to-watch',
+            'Filmin': 'https://prensa.filmin.es/',
+            'Movistar Plus+': 'https://www.movistarplus.es/comunicacion/notas-de-prensa/',
+            'Disney+': 'https://prensa.disney.es/disney-plus/estrenos',
+            'HBO Max': 'https://press-spain.max.com/',
+            'Apple TV+': 'https://www.apple.com/tv-pr/originals/',
+            'Prime Video': 'https://www.aboutamazon.es/noticias/entretenimiento',
+            'SkyShowtime': 'https://corporate.skyshowtime.com/releases/',
+            'Crunchyroll': 'https://www.crunchyroll.com/es-es/releasecalendar'
+          }
+          agente = 'NebulaRadar/0.1 (+https://diarionebula.es/)'
+          def leer(url):
+              peticion = urllib.request.Request(url, headers={'User-Agent': agente})
+              with urllib.request.urlopen(peticion, timeout=15) as respuesta:
+                  texto = respuesta.read(2000001)
+                  if len(texto) > 2000000:
+                      raise ValueError('Respuesta demasiado grande')
+                  return respuesta.status, respuesta.geturl(), texto.decode('utf-8', errors='replace')
+          for nombre, url in fuentes.items():
+              try:
+                  partes = urllib.parse.urlsplit(url)
+                  robots_url = urllib.parse.urlunsplit((partes.scheme, partes.netloc, '/robots.txt', '', ''))
+                  _, _, robots = leer(robots_url)
+                  parser = urllib.robotparser.RobotFileParser()
+                  parser.parse(robots.splitlines())
+                  if not parser.can_fetch(agente, url):
+                      resultado = {'fuente': nombre, 'estado': 'restringido por robots.txt'}
+                  else:
+                      estado, final, html = leer(url)
+                      resultado = {'fuente': nombre, 'estado': 'respuesta', 'http': estado, 'caracteres': len(html), 'marcadores_filmin': html.count('c-card__title'), 'marcadores_netflix': html.count('__DateText'), 'dominio_final': urllib.parse.urlsplit(final).hostname}
+              except Exception as error:
+                  resultado = {'fuente': nombre, 'estado': 'error', 'detalle': str(error)[:200]}
+              print(json.dumps(resultado, ensure_ascii=False))
+          PY
