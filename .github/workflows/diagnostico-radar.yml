@@ -361,3 +361,19 @@ jobs:
           if any(x['estado']=='error' for x in informe.values()):
               raise SystemExit('Una fuente no se pudo integrar')
           PY
+
+
+      - name: Probar el ejecutor del informe
+        working-directory: herramientas/radar
+        run: python -m unittest -v test_ejecutar_prueba
+
+      - name: Generar informe experimental con fuentes configuradas
+        working-directory: herramientas/radar
+        run: python ejecutar_prueba.py --config fuentes_prueba.json --salida "$RUNNER_TEMP/radar-informe.json"
+
+      - name: Guardar informe de prueba
+        uses: actions/upload-artifact@v4
+        with:
+          name: radar-informe-prueba
+          path: ${{ runner.temp }}/radar-informe.json
+          retention-days: 7
