@@ -146,18 +146,38 @@ const seccionesActualidad = [
   </section>
   {ultimasTramas.length>0&&<section class="trama-portada contenedor" aria-labelledby="titulo-trama"><div class="cabecera-portada trama-cabecera"><h2 id="titulo-trama">Trama</h2><a href="/trama/">Ver todos los artículos <span aria-hidden="true">→</span></a></div><div class="trama-grid">{ultimasTramas.map((articulo)=><a class="tarjeta-articulo" href={`/articulos/${articulo.id}/`}><div class="tarjeta-imagen">{articulo.data.imagenPortada&&<img src={articulo.data.imagenPortada} alt="" loading="lazy"/>}</div><article><div class="tarjeta-meta"><span>TRAMA</span><time datetime={articulo.data.fecha.toISOString()}>{formatearFecha(articulo.data.fecha)}</time></div><h3>{articulo.data.titulo}</h3><p>{articulo.data.descripcion}</p></article></a>)}</div></section>}
   <section class="radar-estrenos contenedor" aria-labelledby="radar-titulo">
-    <div class="radar-encabezado">
-      <div><p class="radar-ceja">PARA TENER EN EL RADAR</p><h2 id="radar-titulo">Radar de estrenos <span>de la semana</span></h2><p class="radar-intro">Series, películas y documentales que llegan a las plataformas en España.</p></div>
-      <span class="radar-aviso">Vista de prueba · títulos ficticios</span>
-    </div>
+    <div class="radar-encabezado"><div>
+      <h2 id="radar-titulo">Radar de estrenos <span>de la semana</span></h2>
+      <p class="radar-semana" data-radar-semana>Semana actual</p>
+      <p class="radar-intro">Series y películas que llegan estos días a las plataformas en España.</p>
+    </div><span class="radar-aviso">Vista de prueba · títulos ficticios</span></div>
     <div class="radar-lista">
-      <article class="radar-ficha"><div class="radar-meta"><span>MIÉRCOLES</span><span>PLATAFORMA A</span></div><p class="radar-tipo">SERIE · CIENCIA FICCIÓN</p><h3>Más allá de la señal</h3><p>Una señal inesperada pone en marcha una búsqueda entre las estrellas.</p></article>
-      <article class="radar-ficha"><div class="radar-meta"><span>VIERNES</span><span>PLATAFORMA B</span></div><p class="radar-tipo">PELÍCULA · COMEDIA</p><h3>Un plan cualquiera</h3><p>Una reunión de amigos toma un rumbo que nadie había previsto.</p></article>
-      <article class="radar-ficha"><div class="radar-meta"><span>DOMINGO</span><span>PLATAFORMA C</span></div><p class="radar-tipo">DOCUMENTAL · NATURALEZA</p><h3>El mundo que no vemos</h3><p>Un viaje para descubrir la vida que se esconde a nuestro alrededor.</p></article>
+      {[
+        { plataforma: 'Netflix', serie: 'Más allá de la señal', pelicula: 'Un plan cualquiera', extra: 'La última estación' },
+        { plataforma: 'Prime Video', serie: 'La ciudad despierta', pelicula: 'Una noche de verano', extra: 'A contrarreloj' },
+        { plataforma: 'Disney+', serie: 'El mapa perdido', pelicula: 'La aventura empieza aquí', extra: 'El secreto del bosque' },
+      ].map(({ plataforma, serie, pelicula, extra }) => (
+        <article class="radar-ficha">
+          <h3>{plataforma}</h3>
+          <div class="radar-destacado"><p>SERIE DESTACADA</p><h4>{serie}</h4></div>
+          <div class="radar-destacado"><p>PELÍCULA DESTACADA</p><h4>{pelicula}</h4></div>
+          <details class="radar-mas"><summary>Ver todos los estrenos de la semana</summary><ul><li>{serie} <span>· Serie</span></li><li>{pelicula} <span>· Película</span></li><li>{extra} <span>· Ejemplo</span></li></ul></details>
+        </article>
+      ))}
     </div>
-    <p class="radar-nota">Esta maqueta utiliza contenido inventado y todavía no muestra estrenos reales ni se actualiza automáticamente.</p>
+    <p class="radar-nota">Maqueta con títulos ficticios. Todavía no muestra estrenos reales ni se actualiza automáticamente.</p>
   </section>
-  <TrabajaConmigoBanner/>
+  <script is:inline>
+    (() => {
+      const hoy = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+      const lunes = new Date(hoy + 'T12:00:00Z');
+      lunes.setUTCDate(lunes.getUTCDate() - ((lunes.getUTCDay() + 6) % 7));
+      const domingo = new Date(lunes); domingo.setUTCDate(lunes.getUTCDate() + 6);
+      const diaMes = fecha => new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(fecha);
+      document.querySelectorAll('[data-radar-semana]').forEach(nodo => { nodo.textContent = `Del ${diaMes(lunes)} al ${diaMes(domingo)}`; });
+    })();
+  </script>
+<TrabajaConmigoBanner/>
 </main>
 <footer class="pie-pagina contenedor"><p>© {new Date().getFullYear()} Nebula | Roberto Cantero</p><p>Periodismo y ciencia de datos | <a href="/privacidad/">Privacidad</a></p></footer><CloudflareAnalytics/><RelojActualidad/>
 <script>
@@ -586,14 +606,17 @@ control && escuchar(control, 'click', () => {
 }
 </style>
 
+
+
 <style>
-.radar-estrenos{margin-top:5rem;margin-bottom:5rem;color:#171943}
+.trama-portada:has(+ .radar-estrenos){padding-bottom:1.5rem}
+.radar-estrenos{margin-top:0;margin-bottom:3.5rem;color:#171943}
 .radar-encabezado{display:flex;justify-content:space-between;align-items:end;gap:1.5rem;margin-bottom:1.5rem}
-.radar-ceja,.radar-tipo{font-size:.72rem;letter-spacing:.1em;font-weight:800;color:#446ddf}
-.radar-encabezado h2{font-size:clamp(2rem,4vw,3rem);line-height:1.07;letter-spacing:-.04em;margin:.4rem 0}.radar-encabezado h2 span{color:#446ddf}
-.radar-intro{margin:.65rem 0 0;max-width:38rem;line-height:1.5}.radar-aviso{font-size:.75rem;font-weight:700;color:#51566b;white-space:nowrap}
+.radar-encabezado h2{font-size:clamp(2rem,4vw,3rem);line-height:1.07;letter-spacing:-.04em;margin:0 0 .45rem}.radar-encabezado h2 span{color:#446ddf}
+.radar-semana{font-size:1.05rem;font-weight:700;color:#446ddf;margin:.4rem 0}.radar-intro{margin:.65rem 0 0;max-width:38rem;line-height:1.5}.radar-aviso{font-size:.75rem;font-weight:700;color:#51566b;white-space:nowrap}
 .radar-lista{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
 .radar-ficha{border:1px solid #d5d9e8;border-radius:16px;background:#fffdf8;padding:1.35rem;min-width:0;box-shadow:0 6px 24px rgba(23,25,67,.04)}
-.radar-meta{display:flex;justify-content:space-between;gap:.5rem;color:#555b71;font-size:.67rem;font-weight:800;letter-spacing:.06em}.radar-tipo{margin:2rem 0 .55rem}.radar-ficha h3{margin:0 0 .65rem;font-size:1.3rem;line-height:1.2}.radar-ficha>p:last-child{line-height:1.5;margin:0;color:#4b4d60}.radar-nota{font-size:.78rem;color:#555b71;line-height:1.5;margin:1rem 0 0}
-@media(max-width:700px){.radar-estrenos{margin-top:3rem;margin-bottom:3rem}.radar-encabezado{display:block}.radar-aviso{display:inline-block;margin-top:1rem}.radar-lista{grid-template-columns:1fr}.radar-tipo{margin-top:1.2rem}}
+.radar-ficha h3{margin:0 0 1.15rem;font-size:1.4rem;line-height:1.2}.radar-destacado{border-top:1px solid #e4e6ee;padding:.9rem 0}.radar-destacado p{font-size:.68rem;letter-spacing:.09em;font-weight:800;color:#446ddf;margin:0 0 .35rem}.radar-destacado h4{font-size:1.05rem;margin:0;line-height:1.3}
+.radar-mas{margin-top:.7rem}.radar-mas summary{cursor:pointer;list-style:none;display:inline-block;color:#214cbd;font-weight:700;font-size:.88rem;text-decoration:underline;text-underline-offset:.2em}.radar-mas summary::-webkit-details-marker{display:none}.radar-mas summary:focus-visible{outline:3px solid #446ddf;outline-offset:4px}.radar-mas ul{padding-left:1.2rem;line-height:1.65;font-size:.9rem}.radar-mas li span{color:#555b71}.radar-nota{font-size:.78rem;color:#555b71;line-height:1.5;margin:1rem 0 0}
+@media(max-width:700px){.radar-estrenos{margin-bottom:3rem}.radar-encabezado{display:block}.radar-aviso{display:inline-block;margin-top:1rem}.radar-lista{grid-template-columns:1fr}}
 </style>
