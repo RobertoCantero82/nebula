@@ -154,3 +154,55 @@ jobs:
               print(json.dumps({'fuente':'Netflix','atributos_paginas':len(re.findall(r'page|pagination',h,re.I)), 'siguiente_mencionado':'siguiente' in h.casefold(), 'aviso':'marcadores aproximados; no demuestra paginación completa'},ensure_ascii=False))
           except Exception as e: print(json.dumps({'fuente':'Netflix','error':str(e)},ensure_ascii=False))
           PY
+      - name: Probar recogida mensual de Movistar
+        shell: bash
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.robotparser, urllib.parse, json, re
+          from datetime import datetime, date
+          from zoneinfo import ZoneInfo
+          from html.parser import HTMLParser
+          base='https://www.movistarplus.es'
+          ua='NebulaRadar/0.1 (+https://diarionebula.es/)'
+          meses=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre']
+          hoy=datetime.now(ZoneInfo('Europe/Madrid')).date(); mes=meses[hoy.month-1]
+          def leer(url):
+              req=urllib.request.Request(url,headers={'User-Agent':ua})
+              with urllib.request.urlopen(req,timeout=20) as r:
+                  if urllib.parse.urlsplit(r.geturl()).hostname!='www.movistarplus.es': raise ValueError('Redirección inesperada')
+                  return r.read(3000000).decode('utf-8',errors='replace')
+          robots=urllib.robotparser.RobotFileParser(); robots.parse(leer(base+'/robots.txt').splitlines())
+          def get(url):
+              if not robots.can_fetch(ua,url): raise ValueError('Acceso restringido en robots.txt')
+              return leer(url)
+          class Pagina(HTMLParser):
+              def __init__(self): super().__init__(convert_charrefs=True); self.href=None; self.titulo=''; self.enlaces=[]; self.texto=[]
+              def handle_starttag(self,t,attrs):
+                  if t=='a': self.href=dict(attrs).get('href'); self.titulo=''
+                  if t=='br': self.texto.append('\n')
+              def handle_data(self,d):
+                  self.texto.append(d)
+                  if self.href: self.titulo+=d
+              def handle_endtag(self,t):
+                  if t=='p': self.texto.append('\n')
+                  if t=='a' and self.href: self.enlaces.append((self.titulo.strip(),self.href)); self.href=None
+          p=Pagina(); p.feed(get(base+'/comunicacion/notas-de-prensa/'))
+          notas={}
+          for titulo,href in p.enlaces:
+              t=titulo.casefold(); destino=urllib.parse.urljoin(base,href)
+              if mes not in t or 'estrenos' not in t or urllib.parse.urlsplit(destino).hostname!='www.movistarplus.es' or '/comunicacion/notas-de-prensa/' not in destino: continue
+              tipo='pelicula' if 'cine' in t else 'serie' if 'series internacionales' in t else 'documental' if 'documental' in t else None
+              if tipo and tipo not in notas: notas[tipo]=destino
+          for tipo,url in notas.items():
+              try:
+                  doc=Pagina(); doc.feed(get(url)); lineas=''.join(doc.texto).replace('\xa0',' ').splitlines(); datos=[]
+                  for linea in lineas:
+                      if tipo=='pelicula':
+                          m=re.fullmatch(r'\s*(.+?)\.\s*Disponible a partir del\s+(\d{1,2})(?:\s+de\s+'+mes+r')?\.\s*',linea,re.I)
+                          if m: datos.append({'titulo':m[1].strip(),'fecha':date(hoy.year,hoy.month,int(m[2])).isoformat()})
+                      elif tipo=='serie':
+                          m=re.match(r"^\s*'([^']+)'\s*(?:T(\d+))?[^\n]*?Estreno:\s*(\d{1,2})\s+de\s+"+mes+r'\.',linea,re.I)
+                          if m: datos.append({'titulo':m[1], 'temporada':int(m[2]) if m[2] else None, 'fecha':date(hoy.year,hoy.month,int(m[3])).isoformat()})
+                  print(json.dumps({'tipo':tipo,'fuente':url,'registros':len(datos),'ejemplos':datos[:3], 'estado':'candidatos; falta comprobar cobertura'},ensure_ascii=False))
+              except Exception as e: print(json.dumps({'tipo':tipo,'error':str(e)},ensure_ascii=False))
+          PY
