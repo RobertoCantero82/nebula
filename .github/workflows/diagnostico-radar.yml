@@ -298,3 +298,37 @@ jobs:
               else:
                   assert resultado['fecha'] == '2026-12-04' and resultado['requiere_revision']
           PY
+
+      - name: Examinar catálogo automático de Apple
+        shell: bash
+        run: |
+          python - <<'PY'
+          from html.parser import HTMLParser
+          import urllib.request, urllib.robotparser, urllib.parse, json, re
+          base = 'https://www.apple.com'
+          url = base + '/es/tv-pr/originals/'
+          ua = 'NebulaRadar/0.1 (+https://diarionebula.es/)'
+          def leer(u):
+              with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent':ua}),timeout=20) as r:
+                  if urllib.parse.urlsplit(r.geturl()).hostname != 'www.apple.com':
+                      raise ValueError('Redirección inesperada')
+                  datos = r.read(3000001)
+                  if len(datos)>3000000: raise ValueError('Respuesta demasiado grande')
+                  return datos.decode('utf-8',errors='strict')
+          robots=urllib.robotparser.RobotFileParser(); robots.parse(leer(base+'/robots.txt').splitlines())
+          if not robots.can_fetch(ua,url): raise SystemExit('Acceso restringido en robots.txt')
+          html=leer(url)
+          class Scripts(HTMLParser):
+              def __init__(self): super().__init__(); self.js=[]; self.enlaces=[]
+              def handle_starttag(self,t,a):
+                  x=dict(a)
+                  if t=='script' and x.get('src'): self.js.append(x['src'])
+                  if t=='a' and '/es/tv-pr/originals/' in x.get('href',''): self.enlaces.append(x['href'])
+          p=Scripts(); p.feed(html)
+          agujas=['bad-monkey','Mono malo','originals','api']
+          muestras={}
+          for palabra in agujas:
+              posiciones=[m.start() for m in re.finditer(re.escape(palabra),html,re.I)]
+              muestras[palabra]={'cantidad':len(posiciones),'contexto':html[max(0,posiciones[0]-140):posiciones[0]+260] if posiciones else ''}
+          print(json.dumps({'enlaces_ficha':len(p.enlaces),'ejemplos':p.enlaces[:3],'scripts':p.js[-12:],'muestras':muestras},ensure_ascii=False))
+          PY
