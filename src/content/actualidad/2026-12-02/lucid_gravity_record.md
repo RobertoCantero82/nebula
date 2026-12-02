@@ -6,6 +6,7 @@ categoria: tecnologia
 fecha: 2026-12-02
 hora: "09:00"
 fondoPortada: "autonomía"
+imagenPortada: "/imagenes/actualidad/lucid_gravity_record_portada.png"
 mostrarCifraInterior: false
 formato: visual
 pantallas:
