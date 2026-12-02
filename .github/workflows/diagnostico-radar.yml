@@ -266,3 +266,35 @@ jobs:
           assert any('Sucia' in x['titulo'] for x in conflictivos)
           print(json.dumps({'candidatos_para_revision': len(registros), 'fechas_contradictorias': conflictivos}, ensure_ascii=False))
           PY
+
+      - name: Probar Apple TV Press España
+        shell: bash
+        run: |
+          python - <<'PY'
+          import sys, json, urllib.request, urllib.robotparser
+          sys.path.insert(0, 'herramientas/radar')
+          from apple import extraer_ficha
+          base = 'https://www.apple.com'
+          ua = 'NebulaRadar/0.1 (+https://diarionebula.es/)'
+          def leer(url):
+              with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': ua}), timeout=20) as r:
+                  if r.geturl().split('/')[2] != 'www.apple.com':
+                      raise ValueError('Redirección inesperada')
+                  contenido = r.read(3000001)
+                  if len(contenido) > 3000000:
+                      raise ValueError('Respuesta demasiado grande')
+                  return contenido.decode('utf-8', errors='strict')
+          robots = urllib.robotparser.RobotFileParser()
+          robots.parse(leer(base + '/robots.txt').splitlines())
+          fichas = [('bad-monkey', 'serie'), ('fraggle-rock-a-holiday-gift', 'pelicula')]
+          for ruta, tipo in fichas:
+              url = base + '/es/tv-pr/originals/' + ruta + '/'
+              if not robots.can_fetch(ua, url):
+                  raise SystemExit('Acceso restringido en robots.txt: ' + url)
+              resultado = extraer_ficha(leer(url), url, tipo)
+              print(json.dumps(resultado, ensure_ascii=False))
+              if ruta == 'bad-monkey':
+                  assert resultado['fecha'] == '2026-12-02' and resultado['temporada'] == 2
+              else:
+                  assert resultado['fecha'] == '2026-12-04' and resultado['requiere_revision']
+          PY
