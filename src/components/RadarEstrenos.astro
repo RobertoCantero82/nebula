@@ -1,0 +1,54 @@
+---
+import datos from '../data/radar-semana.json';
+type Estreno = { titulo: string; fecha: string; tipo: string; fuente: string; temporada?: number };
+type Plataforma = { plataforma: string; estado: string; serie: Estreno | null; pelicula: Estreno | null; estrenos: Estreno[] };
+type Radar = { inicio: string; fin: string; titulo_semana: string; plataformas: Plataforma[] };
+const radar = datos as Radar;
+const nombres = ['Netflix', 'Prime Video', 'Disney+', 'HBO Max', 'Movistar Plus+', 'Apple TV+', 'SkyShowtime', 'Filmin', 'Crunchyroll'];
+const hoy = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+const vigente = Boolean(radar.inicio && radar.fin && radar.inicio <= hoy && hoy <= radar.fin);
+const tarjetas = nombres.map(nombre => vigente ? radar.plataformas.find(p => p.plataforma === nombre) : undefined);
+const fecha = (s: string) => new Intl.DateTimeFormat('es-ES', {day:'numeric', month:'long', timeZone:'UTC'}).format(new Date(s + 'T12:00:00Z'));
+---
+<section class="radar-estrenos contenedor" aria-labelledby="radar-titulo" data-radar-inicio={vigente ? radar.inicio : ''} data-radar-fin={vigente ? radar.fin : ''}>
+  <div class="radar-encabezado"><div>
+    <h2 id="radar-titulo">Radar de estrenos <span>de la semana</span></h2>
+    <p class="radar-semana" data-radar-semana>{vigente ? radar.titulo_semana : 'Semana actual'}</p>
+    <p class="radar-intro">Series y películas que llegan estos días a las plataformas en España.</p>
+  </div><span class="radar-aviso">Sección en pruebas</span></div>
+  <div class="radar-lista">
+    {nombres.map((nombre, i) => {
+      const tarjeta = tarjetas[i];
+      const estrenos = tarjeta?.estrenos || [];
+      return <article class="radar-ficha">
+        <h3>{nombre}</h3>
+        <div class="radar-destacado"><p>SERIE DESTACADA</p><h4>{tarjeta?.serie?.titulo || 'Sin información confirmada'}</h4></div>
+        <div class="radar-destacado"><p>PELÍCULA DESTACADA</p><h4>{tarjeta?.pelicula?.titulo || 'Sin información confirmada'}</h4></div>
+        {estrenos.length > 0 ? <details class="radar-mas"><summary>Ver estrenos encontrados esta semana</summary><ul>
+          {estrenos.map(item => <li><a href={item.fuente} target="_blank" rel="noopener noreferrer">{item.titulo}</a> <span>· {fecha(item.fecha)} · {item.tipo === 'pelicula' ? 'Película' : item.tipo === 'serie' ? 'Serie' : 'Otro'}</span></li>)}
+        </ul></details> : <p class="radar-nota">No hay estrenos confirmados en las fuentes consultadas.</p>}
+        {tarjeta && <p class="radar-nota">Cobertura parcial</p>}
+      </article>;
+    })}
+  </div>
+  <p class="radar-nota">Información en pruebas. La cobertura puede ser parcial y las fechas pueden cambiar.</p>
+</section>
+<script is:inline>
+  (() => {
+    const hoy = new Intl.DateTimeFormat('sv-SE', {timeZone:'Europe/Madrid', year:'numeric', month:'2-digit', day:'2-digit'}).format(new Date());
+    const seccion = document.querySelector('.radar-estrenos');
+    if (!seccion) return;
+    if (seccion.dataset.radarInicio && (hoy < seccion.dataset.radarInicio || hoy > seccion.dataset.radarFin)) {
+      seccion.querySelectorAll('.radar-ficha').forEach(tarjeta => {
+        tarjeta.querySelectorAll('h4').forEach(titulo => { titulo.textContent = 'Sin información confirmada'; });
+        tarjeta.querySelectorAll('details').forEach(detalle => detalle.remove());
+      });
+      seccion.querySelector('.radar-nota').textContent = 'Los datos de la semana anterior ya no se muestran. Pendiente de actualización.';
+    }
+    const lunes = new Date(hoy + 'T12:00:00Z');
+    lunes.setUTCDate(lunes.getUTCDate() - ((lunes.getUTCDay() + 6) % 7));
+    const domingo = new Date(lunes); domingo.setUTCDate(lunes.getUTCDate() + 6);
+    const formato = d => new Intl.DateTimeFormat('es-ES', {day:'numeric', month:'long', ...(lunes.getUTCFullYear() !== domingo.getUTCFullYear() ? {year:'numeric'} : {}), timeZone:'UTC'}).format(d);
+    seccion.querySelector('[data-radar-semana]').textContent = 'Del ' + formato(lunes) + ' al ' + formato(domingo);
+  })();
+</script>
