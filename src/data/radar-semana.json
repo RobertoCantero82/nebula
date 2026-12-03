@@ -89,17 +89,62 @@
     },
     {
       "plataforma": "Movistar Plus+",
-      "estado": "sin_datos",
-      "serie": null,
-      "pelicula": null,
-      "estrenos": []
+      "estado": "parcial",
+      "serie": {
+        "titulo": "Elsbeth",
+        "temporada": 4,
+        "fecha": "2026-12-02",
+        "tipo": "serie",
+        "plataforma": "Movistar Plus+",
+        "fuente": "https://www.movistarplus.es/comunicacion/notas-de-prensa/diciembre-2026-estrenos-de-series-internacionales-en-movistar-plus/"
+      },
+      "pelicula": {
+        "titulo": "Cartas de amor de mi abuela",
+        "fecha": "2026-12-01",
+        "tipo": "pelicula",
+        "plataforma": "Movistar Plus+",
+        "fuente": "https://www.movistarplus.es/comunicacion/notas-de-prensa/estrenos-de-cine-en-diciembre-en-movistar-plus/"
+      },
+      "estrenos": [
+        {
+          "titulo": "Cartas de amor de mi abuela",
+          "fecha": "2026-12-01",
+          "tipo": "pelicula",
+          "plataforma": "Movistar Plus+",
+          "fuente": "https://www.movistarplus.es/comunicacion/notas-de-prensa/estrenos-de-cine-en-diciembre-en-movistar-plus/"
+        },
+        {
+          "titulo": "Elsbeth",
+          "temporada": 4,
+          "fecha": "2026-12-02",
+          "tipo": "serie",
+          "plataforma": "Movistar Plus+",
+          "fuente": "https://www.movistarplus.es/comunicacion/notas-de-prensa/diciembre-2026-estrenos-de-series-internacionales-en-movistar-plus/"
+        }
+      ]
     },
     {
       "plataforma": "Apple TV+",
-      "estado": "sin_datos",
-      "serie": null,
+      "estado": "parcial",
+      "serie": {
+        "titulo": "Mono malo",
+        "temporada": 2,
+        "fecha": "2026-12-02",
+        "tipo": "serie",
+        "plataforma": "Apple TV+",
+        "fuente": "https://www.apple.com/es/tv-pr/originals/bad-monkey/"
+      },
       "pelicula": null,
-      "estrenos": []
+      "estrenos": [
+        {
+          "titulo": "Mono malo",
+          "temporada": 2,
+          "fecha": "2026-12-02",
+          "tipo": "serie",
+          "plataforma": "Apple TV+",
+          "fuente": "https://www.apple.com/es/tv-pr/originals/bad-monkey/"
+        }
+      ]
     },
     {
       "plataforma": "SkyShowtime",
