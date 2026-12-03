@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/previsualizacion-radar.yml'
       - 'herramientas/radar/**'
+      - 'src/pages/index.astro'
       - 'src/components/RadarEstrenos.astro'
       - 'src/data/radar-semana.json'
 permissions:
