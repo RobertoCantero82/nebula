@@ -1,15 +1,17 @@
 name: Deploy Nebula
 
-
 on:
   push:
     branches: [main]
   schedule:
-    # horarios UTC, equivalentes al invierno español
+    # Programación existente en UTC: se conserva para el resto del día.
     - cron: "0,15,30 8,9,10,11,12,13,14,15,16 * * *"
     - cron: "5 23 * * *"
+    # La programación anterior ya incluye las 15:00 en invierno y verano.
+    # Añado dos intentos a las 15:05 y 15:10 de Madrid durante todo el año.
+    - cron: "5,10 15 * * *"
+      timezone: "Europe/Madrid"
   workflow_dispatch:
-
 
 permissions:
   contents: read
