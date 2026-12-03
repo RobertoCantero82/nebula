@@ -24,12 +24,15 @@ jobs:
           cache: npm
       - name: Comprobar el generador
         working-directory: herramientas/radar
-        run: python -m unittest -v test_radar test_ejecutar_prueba test_max
+        run: python -m unittest -v test_radar test_ejecutar_prueba test_max test_editorial
       - name: Recoger datos parciales
         working-directory: herramientas/radar
         run: python ejecutar_prueba.py --config fuentes_prueba.json --salida "$RUNNER_TEMP/radar-informe.json"
+      - name: Incorporar selección editorial
+        working-directory: herramientas/radar
+        run: python editorial.py "$RUNNER_TEMP/radar-informe.json" editorial_prueba.json "$RUNNER_TEMP/radar-con-editorial.json"
       - name: Preparar portada temporal
-        run: python herramientas/radar/previsualizar_portada.py --informe "$RUNNER_TEMP/radar-informe.json"
+        run: python herramientas/radar/previsualizar_portada.py --informe "$RUNNER_TEMP/radar-con-editorial.json"
       - name: Instalar dependencias
         run: npm ci --no-audit --no-fund
       - name: Compilar web sin publicar
