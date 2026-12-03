@@ -8,14 +8,15 @@ from urllib.error import URLError
 from apple import extraer_ficha
 from movistar import extraer
 from netflix import extraer as extraer_netflix
+from max import extraer as extraer_max
 from radar_validacion import validar_registros
 
 UA = 'NebulaRadar/0.1 (+https://diarionebula.es/)'
-BASES = {'Apple TV+': 'https://www.apple.com', 'Movistar Plus+': 'https://www.movistarplus.es', 'Netflix': 'https://about.netflix.com'}
+BASES = {'Apple TV+': 'https://www.apple.com', 'Movistar Plus+': 'https://www.movistarplus.es', 'Netflix': 'https://about.netflix.com', 'HBO Max': 'https://press-spain.max.com'}
 
 def descargar(url):
     origen = urlparse(url)
-    if origen.scheme != 'https' or origen.hostname not in ('www.apple.com', 'www.movistarplus.es', 'about.netflix.com'):
+    if origen.scheme != 'https' or origen.hostname not in ('www.apple.com', 'www.movistarplus.es', 'about.netflix.com', 'press-spain.max.com'):
         raise ValueError('Origen no permitido')
     with urlopen(Request(url, headers={'User-Agent': UA}), timeout=20) as respuesta:
         final = urlparse(respuesta.geturl())
@@ -55,6 +56,10 @@ def recoger(previo, config, fetch=descargar, permiso=permitido):
                     if tipo != 'desconocido':
                         raise ValueError('Tipo de Netflix pendiente de comprobar')
                     encontrados.extend(extraer_netflix(html, tipo))
+                elif plataforma == 'HBO Max':
+                    if tipo != 'agenda':
+                        raise ValueError('Tipo de agenda de Max inválido')
+                    encontrados.extend(extraer_max(html, url, ficha['mes'], ficha['anio']))
                 else:
                     encontrados.extend(extraer(html, url, tipo, ficha['mes'], ficha['anio']))
             validar_registros(encontrados)
