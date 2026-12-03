@@ -22,11 +22,11 @@ const fecha = (s: string) => new Intl.DateTimeFormat('es-ES', {day:'numeric', mo
       const estrenos = tarjeta?.estrenos || [];
       return <article class="radar-ficha">
         <h3>{nombre}</h3>
-        <div class="radar-destacado"><p>SERIE DESTACADA</p><h4>{tarjeta?.serie?.titulo || 'Sin información confirmada'}</h4></div>
+        <div class="radar-destacado"><p>SERIE DESTACADA</p><h4>{tarjeta?.serie ? tarjeta.serie.titulo + (tarjeta.serie.temporada ? ' · Temporada ' + tarjeta.serie.temporada : '') : 'Sin información confirmada'}</h4></div>
         <div class="radar-destacado"><p>PELÍCULA DESTACADA</p><h4>{tarjeta?.pelicula?.titulo || 'Sin información confirmada'}</h4></div>
         {estrenos.length > 0 ? <details class="radar-mas"><summary>Ver estrenos encontrados esta semana</summary><ul>
           {estrenos.map(item => <li><a href={item.fuente} target="_blank" rel="noopener noreferrer">{item.titulo}</a> <span>· {fecha(item.fecha)} · {item.tipo === 'pelicula' ? 'Película' : item.tipo === 'serie' ? 'Serie' : 'Otro'}</span></li>)}
-        </ul></details> : <p class="radar-nota">No hay estrenos confirmados en las fuentes consultadas.</p>}
+        </ul></details> : <p class="radar-nota">Aún no tenemos títulos verificados para mostrar esta semana.</p>}
         {tarjeta && <p class="radar-nota">Cobertura parcial</p>}
       </article>;
     })}
