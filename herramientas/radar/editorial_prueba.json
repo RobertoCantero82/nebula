@@ -1,8 +1,69 @@
 [
-  {"titulo": "Caldas. El último barco", "fecha": "2026-12-02", "tipo": "serie", "plataforma": "Disney+", "fuente": "https://prensa.disney.es/noticias/caldas.-el-ultimo-barco-el-nuevo-thriller-policiaco-llega-en-exclusiva-a-disney%2B-el-2-de-diciembre"},
-  {"titulo": "La constelación del Perro", "fecha": "2026-12-03", "tipo": "pelicula", "plataforma": "Disney+", "fuente": "https://prensa.disney.es/noticias/la-constelacion-del-perro-%28the-dog-stars%29-el-thriller-de-ridley-scott-llega-en-exclusiva-a-disney%2B-el-3-de-diciembre"},
-  {"titulo": "Todas las criaturas grandes y pequeñas", "temporada": 7, "fecha": "2026-12-01", "tipo": "serie", "plataforma": "Filmin", "fuente": "https://prensa.filmin.es/estrenos/todas-las-criaturas-grandes-y-pequenas-temporada-7"},
-  {"titulo": "La decisión del pianista", "fecha": "2026-12-03", "tipo": "pelicula", "plataforma": "Filmin", "fuente": "https://prensa.filmin.es/estrenos/la-decision-del-pianista"},
-  {"titulo": "Perdidos", "temporada": 1, "fecha": "2026-12-01", "tipo": "serie", "plataforma": "Prime Video", "fuente": "https://www.createprimevideo.amazon/es_es/showDetails/B07WMMPKWQ"},
-  {"titulo": "En busca del saco mágico", "fecha": "2026-12-02", "tipo": "pelicula", "plataforma": "Prime Video", "fuente": "https://www.createprimevideo.amazon/es_es/showDetails/B0HKV4RBW9"}
+  {
+    "titulo": "Caldas. El último barco",
+    "fecha": "2026-12-02",
+    "tipo": "serie",
+    "plataforma": "Disney+",
+    "fuente": "https://prensa.disney.es/noticias/caldas.-el-ultimo-barco-el-nuevo-thriller-policiaco-llega-en-exclusiva-a-disney%2B-el-2-de-diciembre"
+  },
+  {
+    "titulo": "La constelación del Perro",
+    "fecha": "2026-12-03",
+    "tipo": "pelicula",
+    "plataforma": "Disney+",
+    "fuente": "https://prensa.disney.es/noticias/la-constelacion-del-perro-%28the-dog-stars%29-el-thriller-de-ridley-scott-llega-en-exclusiva-a-disney%2B-el-3-de-diciembre"
+  },
+  {
+    "titulo": "Todas las criaturas grandes y pequeñas",
+    "temporada": 7,
+    "fecha": "2026-12-01",
+    "tipo": "serie",
+    "plataforma": "Filmin",
+    "fuente": "https://prensa.filmin.es/estrenos/todas-las-criaturas-grandes-y-pequenas-temporada-7"
+  },
+  {
+    "titulo": "La decisión del pianista",
+    "fecha": "2026-12-03",
+    "tipo": "pelicula",
+    "plataforma": "Filmin",
+    "fuente": "https://prensa.filmin.es/estrenos/la-decision-del-pianista"
+  },
+  {
+    "titulo": "Perdidos",
+    "temporada": 1,
+    "fecha": "2026-12-01",
+    "tipo": "serie",
+    "plataforma": "Prime Video",
+    "fuente": "https://www.createprimevideo.amazon/es_es/showDetails/B07WMMPKWQ"
+  },
+  {
+    "titulo": "En busca del saco mágico",
+    "fecha": "2026-12-02",
+    "tipo": "pelicula",
+    "plataforma": "Prime Video",
+    "fuente": "https://www.createprimevideo.amazon/es_es/showDetails/B0HKV4RBW9"
+  },
+  {
+    "titulo": "Elsbeth",
+    "temporada": 4,
+    "fecha": "2026-12-02",
+    "tipo": "serie",
+    "plataforma": "Movistar Plus+",
+    "fuente": "https://www.movistarplus.es/comunicacion/notas-de-prensa/diciembre-2026-estrenos-de-series-internacionales-en-movistar-plus/"
+  },
+  {
+    "titulo": "Cartas de amor de mi abuela",
+    "fecha": "2026-12-01",
+    "tipo": "pelicula",
+    "plataforma": "Movistar Plus+",
+    "fuente": "https://www.movistarplus.es/comunicacion/notas-de-prensa/estrenos-de-cine-en-diciembre-en-movistar-plus/"
+  },
+  {
+    "titulo": "Mono malo",
+    "temporada": 2,
+    "fecha": "2026-12-02",
+    "tipo": "serie",
+    "plataforma": "Apple TV+",
+    "fuente": "https://www.apple.com/es/tv-pr/originals/bad-monkey/"
+  }
 ]
