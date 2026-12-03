@@ -45,4 +45,6 @@ jobs:
           path: |
             dist/index.html
             dist/_astro/*.css
+            src/data/radar-semana.json
+            ${{ runner.temp }}/radar-con-editorial.json
           retention-days: 7
