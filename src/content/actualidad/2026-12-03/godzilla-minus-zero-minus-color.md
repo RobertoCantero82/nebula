@@ -6,7 +6,7 @@ categoria: extra
 fecha: 2026-12-03
 hora: "11:00"
 fondoPortada: "B/N"
-imagenPortada: "/imagenes/actualidad/energia-oscura-fuerza-fuerte-portada.png"
+imagenPortada: "/imagenes/actualidad/godzilla-minus-zero-minus-color-portada.png"
 mostrarCifraInterior: false
 formato: visual
 pantallas:
