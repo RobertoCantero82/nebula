@@ -10,6 +10,7 @@ import Seo from '../components/Seo.astro';
 import Cabecera from '../components/Cabecera.astro';
 import TrabajaConmigoBanner from '../components/TrabajaConmigoBanner.astro';
 import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
+import RadarEstrenos from '../components/RadarEstrenos.astro';
 
 const contenidoEspera = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" class="actualidad-radar" aria-hidden="true" focusable="false" width="64" height="64">
   <g fill="none" stroke="#171943" stroke-linecap="round">
@@ -145,44 +146,7 @@ const seccionesActualidad = [
     <div class="grid-articulos">{destacados.map((articulo) => <a class="tarjeta-articulo" href={`/articulos/${articulo.id}/`}><div class="tarjeta-imagen">{articulo.data.imagenPortada&&<img src={articulo.data.imagenPortada} alt=""/>}</div><article><div class="tarjeta-meta"><span>{articulo.data.tema}</span><time datetime={articulo.data.fecha.toISOString()}>{formatearFecha(articulo.data.fecha)}</time></div><h3>{articulo.data.titulo}</h3>{articulo.data.cifraDestacada&&<div class="tarjeta-dato"><strong>{articulo.data.cifraDestacada}</strong><span>{articulo.data.etiquetaCifra}</span></div>}</article></a>)}</div>
   </section>
   {ultimasTramas.length>0&&<section class="trama-portada contenedor" aria-labelledby="titulo-trama"><div class="cabecera-portada trama-cabecera"><h2 id="titulo-trama">Trama</h2><a href="/trama/">Ver todos los artículos <span aria-hidden="true">→</span></a></div><div class="trama-grid">{ultimasTramas.map((articulo)=><a class="tarjeta-articulo" href={`/articulos/${articulo.id}/`}><div class="tarjeta-imagen">{articulo.data.imagenPortada&&<img src={articulo.data.imagenPortada} alt="" loading="lazy"/>}</div><article><div class="tarjeta-meta"><span>TRAMA</span><time datetime={articulo.data.fecha.toISOString()}>{formatearFecha(articulo.data.fecha)}</time></div><h3>{articulo.data.titulo}</h3><p>{articulo.data.descripcion}</p></article></a>)}</div></section>}
-  <section class="radar-estrenos contenedor" aria-labelledby="radar-titulo">
-    <div class="radar-encabezado"><div>
-      <h2 id="radar-titulo">Radar de estrenos <span>de la semana</span></h2>
-      <p class="radar-semana" data-radar-semana>Semana actual</p>
-      <p class="radar-intro">Series y películas que llegan estos días a las plataformas en España.</p>
-    </div><span class="radar-aviso">Sección en pruebas · títulos ficticios</span></div>
-    <div class="radar-lista">
-      {[
-        { plataforma: 'Netflix', serie: 'Más allá de la señal', pelicula: 'Un plan cualquiera', extra: 'La última estación' },
-        { plataforma: 'Prime Video', serie: 'La ciudad despierta', pelicula: 'Una noche de verano', extra: 'A contrarreloj' },
-        { plataforma: 'Disney+', serie: 'El mapa perdido', pelicula: 'La aventura empieza aquí', extra: 'El secreto del bosque' },
-        { plataforma: 'HBO Max', serie: 'El último testigo', pelicula: 'La habitación azul', extra: 'La otra orilla' },
-        { plataforma: 'Movistar Plus+', serie: 'Una ciudad en silencio', pelicula: 'Después del invierno', extra: 'La visita' },
-        { plataforma: 'Apple TV+', serie: 'La distancia exacta', pelicula: 'Un lugar al que volver', extra: 'Días de luz' },
-        { plataforma: 'SkyShowtime', serie: 'Nadie conoce el final', pelicula: 'La última misión', extra: 'El encuentro' },
-        { plataforma: 'Filmin', serie: 'Las horas pequeñas', pelicula: 'Retrato de un verano', extra: 'La casa junto al mar' },
-        { plataforma: 'Crunchyroll', serie: 'El guardián de las estrellas', pelicula: 'Viaje al cielo azul', extra: 'La ciudad de papel' },
-      ].map(({ plataforma, serie, pelicula, extra }) => (
-        <article class="radar-ficha">
-          <h3>{plataforma}</h3>
-          <div class="radar-destacado"><p>SERIE DESTACADA</p><h4>{serie}</h4></div>
-          <div class="radar-destacado"><p>PELÍCULA DESTACADA</p><h4>{pelicula}</h4></div>
-          <details class="radar-mas"><summary>Ver todos los estrenos de la semana</summary><ul><li>{serie} <span>· Serie</span></li><li>{pelicula} <span>· Película</span></li><li>{extra} <span>· Ejemplo</span></li></ul></details>
-        </article>
-      ))}
-    </div>
-    <p class="radar-nota">Maqueta con títulos ficticios. Todavía no muestra estrenos reales ni se actualiza automáticamente.</p>
-  </section>
-  <script is:inline>
-    (() => {
-      const hoy = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
-      const lunes = new Date(hoy + 'T12:00:00Z');
-      lunes.setUTCDate(lunes.getUTCDate() - ((lunes.getUTCDay() + 6) % 7));
-      const domingo = new Date(lunes); domingo.setUTCDate(lunes.getUTCDate() + 6);
-      const diaMes = fecha => new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(fecha);
-      document.querySelectorAll('[data-radar-semana]').forEach(nodo => { nodo.textContent = `Del ${diaMes(lunes)} al ${diaMes(domingo)}`; });
-    })();
-  </script>
+  <RadarEstrenos />
 <TrabajaConmigoBanner/>
 </main>
 <footer class="pie-pagina contenedor"><p>© {new Date().getFullYear()} Nebula | Roberto Cantero</p><p>Periodismo y ciencia de datos | <a href="/privacidad/">Privacidad</a></p></footer><CloudflareAnalytics/><RelojActualidad/>
