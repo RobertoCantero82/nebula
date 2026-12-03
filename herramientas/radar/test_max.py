@@ -10,7 +10,6 @@ HTML = '''<h1>Avance de estrenos de DICIEMBRE</h1><div class="padding-top-10">
 <p>Sinopsis de la película.</p><p>15 de diciembre</p><p>Los juegos del hambre</p>
 <p>Los juegos del hambre: En llamas</p></div><h2>Últimas noticias</h2>'''
 
-
 class TestMax(unittest.TestCase):
     def test_tipos_fechas_y_revision(self):
         registros = extraer(HTML, URL, 12, 2026)
@@ -18,7 +17,8 @@ class TestMax(unittest.TestCase):
             ('ASÍ ES FLORIDA, TÍO', '2026-12-05', 'serie'),
             ('BAJO ASEDIO', '2026-12-02', 'documental'),
             ('MOTHER MARY', '2026-12-04', 'pelicula'),
-            ('Los juegos del hambre', '2026-12-15', 'pelicula')])
+            ('Los juegos del hambre', '2026-12-15', 'pelicula'),
+            ('Los juegos del hambre: En llamas', '2026-12-15', 'pelicula')])
         self.assertTrue(all(r['requiere_revision'] for r in registros))
 
     def test_rechaza_mes_y_dominio(self):
@@ -30,7 +30,6 @@ class TestMax(unittest.TestCase):
     def test_rechaza_fecha_invalida(self):
         with self.assertRaises(ValueError):
             extraer(HTML.replace('5 de diciembre', '35 de diciembre'), URL, 12, 2026)
-
 
 if __name__ == '__main__':
     unittest.main()
