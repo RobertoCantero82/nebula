@@ -4,7 +4,7 @@ palabraDestacada: "Godzilla"
 descripcion: "Godzilla Minus Zero prepara una edición con las escenas ajustadas para verse en blanco y negro. Llegará el 11 de diciembre a cines de Norteamérica, pero aún no hay fecha confirmada para España."
 categoria: extra
 fecha: 2026-12-03
-hora: "01:00"
+hora: "11:00"
 fondoPortada: "B/N"
 imagenPortada: "/imagenes/actualidad/energia-oscura-fuerza-fuerte-portada.png"
 mostrarCifraInterior: false
