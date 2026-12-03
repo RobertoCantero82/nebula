@@ -8,7 +8,6 @@ MESES = ('enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio',
          'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre')
 SECCIONES = {'series': 'serie', 'películas': 'pelicula', 'documentales': 'documental'}
 
-
 class Agenda(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -50,7 +49,6 @@ class Agenda(HTMLParser):
                 self.root_depth = None
             self.div_depth -= 1
 
-
 def extraer(html, url, mes, anio):
     origen = urlparse(url)
     if origen.scheme != 'https' or origen.hostname != 'press-spain.max.com' or not origen.path.startswith('/post/'):
@@ -64,12 +62,14 @@ def extraer(html, url, mes, anio):
         raise ValueError('La cabecera no confirma el mes de estrenos')
     tipo = fecha = None
     esperando = False
+    lista_peliculas = False
     encontrados = []
     for tag, texto in doc.elementos:
         if tag == 'h2':
             tipo = SECCIONES.get(texto.casefold())
             fecha = None
             esperando = False
+            lista_peliculas = False
             continue
         if not tipo:
             continue
@@ -79,17 +79,23 @@ def extraer(html, url, mes, anio):
                 raise ValueError('La fecha no coincide con el mes configurado')
             fecha = date(anio, mes, int(coincidencia[1])).isoformat()
             esperando = True
+            lista_peliculas = False
             continue
-        if esperando:
-            # Solo el primer párrafo tras la fecha es inequívoco; los demás
-            # necesitan otro criterio para distinguir títulos de sinopsis.
+        posible_titulo = (lista_peliculas and len(texto) <= 100
+                          and len(texto.split()) <= 12
+                          and not re.search(r'[.!?;]$', texto))
+        if esperando or posible_titulo:
             if len(texto) > 160:
                 raise ValueError('Título inesperadamente largo')
             titulo = re.sub(r'\.\s+(?:Nueva?|Nuevo)\s+(?:serie|temporada|documental)\b.*$', '', texto, flags=re.I).strip()
             encontrados.append({'titulo': titulo, 'fecha': fecha, 'tipo': tipo,
                 'plataforma': 'HBO Max', 'fuente': url, 'requiere_revision': True,
-                'motivo_revision': 'Año configurado y título pendientes de comprobación editorial'})
+                'motivo_revision': 'Año, título y posible agrupación pendientes de revisión editorial'})
+            lista_peliculas = tipo == 'pelicula'
             esperando = False
+        else:
+            # Una sinopsis interrumpe la lista hasta encontrar otra fecha.
+            lista_peliculas = False
     if not encontrados:
         raise ValueError('Sin estrenos reconocidos; nota o formato no verificado')
     return encontrados
