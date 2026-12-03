@@ -10,6 +10,8 @@ from movistar import extraer
 from netflix import extraer as extraer_netflix
 from max import extraer as extraer_max
 from radar_validacion import validar_registros
+from descubrir_movistar import descubrir as descubrir_movistar
+from zoneinfo import ZoneInfo
 
 UA = 'NebulaRadar/0.1 (+https://diarionebula.es/)'
 BASES = {'Apple TV+': 'https://www.apple.com', 'Movistar Plus+': 'https://www.movistarplus.es', 'Netflix': 'https://about.netflix.com', 'HBO Max': 'https://press-spain.max.com'}
@@ -42,7 +44,8 @@ def recoger(previo, config, fetch=descargar, permiso=permitido):
             if plataforma not in BASES or not isinstance(fichas, list) or not fichas:
                 raise ValueError('Configuración de fuente inválida')
             encontrados = []
-            for ficha in fichas:
+            pendientes = list(fichas)
+            for ficha in pendientes:
                 url, tipo = ficha['url'], ficha['tipo']
                 origen, base = urlparse(url), urlparse(BASES[plataforma])
                 if origen.scheme != 'https' or origen.hostname != base.hostname:
@@ -50,6 +53,12 @@ def recoger(previo, config, fetch=descargar, permiso=permitido):
                 if not permiso(BASES[plataforma], url, fetch):
                     raise ValueError('Acceso restringido en robots.txt')
                 html = fetch(url)
+                if plataforma == 'Movistar Plus+' and tipo == 'indice':
+                    notas = descubrir_movistar(html, datetime.now(ZoneInfo('Europe/Madrid')).date())
+                    if not notas:
+                        raise ValueError('No se han encontrado notas mensuales de Movistar')
+                    pendientes.extend(notas)
+                    continue
                 if plataforma == 'Apple TV+':
                     encontrados.append(extraer_ficha(html, url, tipo))
                 elif plataforma == 'Netflix':
