@@ -7,14 +7,15 @@ from urllib.robotparser import RobotFileParser
 from urllib.error import URLError
 from apple import extraer_ficha
 from movistar import extraer
+from netflix import extraer as extraer_netflix
 from radar_validacion import validar_registros
 
 UA = 'NebulaRadar/0.1 (+https://diarionebula.es/)'
-BASES = {'Apple TV+': 'https://www.apple.com', 'Movistar Plus+': 'https://www.movistarplus.es'}
+BASES = {'Apple TV+': 'https://www.apple.com', 'Movistar Plus+': 'https://www.movistarplus.es', 'Netflix': 'https://about.netflix.com'}
 
 def descargar(url):
     origen = urlparse(url)
-    if origen.scheme != 'https' or origen.hostname not in ('www.apple.com', 'www.movistarplus.es'):
+    if origen.scheme != 'https' or origen.hostname not in ('www.apple.com', 'www.movistarplus.es', 'about.netflix.com'):
         raise ValueError('Origen no permitido')
     with urlopen(Request(url, headers={'User-Agent': UA}), timeout=20) as respuesta:
         final = urlparse(respuesta.geturl())
@@ -42,11 +43,18 @@ def recoger(previo, config, fetch=descargar, permiso=permitido):
             encontrados = []
             for ficha in fichas:
                 url, tipo = ficha['url'], ficha['tipo']
+                origen, base = urlparse(url), urlparse(BASES[plataforma])
+                if origen.scheme != 'https' or origen.hostname != base.hostname:
+                    raise ValueError('Fuente ajena a la plataforma')
                 if not permiso(BASES[plataforma], url, fetch):
                     raise ValueError('Acceso restringido en robots.txt')
                 html = fetch(url)
                 if plataforma == 'Apple TV+':
                     encontrados.append(extraer_ficha(html, url, tipo))
+                elif plataforma == 'Netflix':
+                    if tipo != 'desconocido':
+                        raise ValueError('Tipo de Netflix pendiente de comprobar')
+                    encontrados.extend(extraer_netflix(html, tipo))
                 else:
                     encontrados.extend(extraer(html, url, tipo, ficha['mes'], ficha['anio']))
             validar_registros(encontrados)
