@@ -9,6 +9,9 @@ on:
       - 'src/data/radar-semana.json'
 permissions:
   contents: read
+concurrency:
+  group: vista-radar-pruebas
+  cancel-in-progress: true
 jobs:
   vista:
     runs-on: ubuntu-latest
@@ -31,9 +34,11 @@ jobs:
         run: npm ci --no-audit --no-fund
       - name: Compilar web sin publicar
         run: npm run build
-      - name: Guardar vista temporal
+      - name: Guardar HTML y estilos de prueba
         uses: actions/upload-artifact@v4
         with:
-          name: nebula-radar-vista-prueba
-          path: dist/
+          name: radar-html-prueba
+          path: |
+            dist/index.html
+            dist/_astro/*.css
           retention-days: 7
