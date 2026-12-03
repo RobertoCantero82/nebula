@@ -1,0 +1,82 @@
+name: Preparar radar semanal
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [pruebas-radar-estrenos]
+    paths: ['.github/workflows/actualizacion-radar.yml']
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: preparar-radar-semanal
+  cancel-in-progress: false
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprobar el generador
+        working-directory: herramientas/radar
+        run: python -m unittest -v test_radar test_ejecutar_prueba test_max test_editorial test_descubrir_movistar
+      - name: Recoger fuentes
+        working-directory: herramientas/radar
+        run: python ejecutar_prueba.py --config fuentes_prueba.json --salida "$RUNNER_TEMP/radar-informe.json"
+      - name: Incorporar títulos revisados
+        working-directory: herramientas/radar
+        run: python editorial.py "$RUNNER_TEMP/radar-informe.json" editorial_prueba.json "$RUNNER_TEMP/radar-revisado.json"
+      - name: Preparar datos semanales
+        run: python herramientas/radar/previsualizar_portada.py --informe "$RUNNER_TEMP/radar-revisado.json"
+      - name: Guardar datos y diagnóstico
+        uses: actions/upload-artifact@v4
+        with:
+          name: radar-semanal-revision
+          path: |
+            src/data/radar-semana.json
+            ${{ runner.temp }}/radar-revisado.json
+          retention-days: 14
+      - name: Proponer actualización para revisión
+        if: github.ref == 'refs/heads/main' && github.event_name != 'push'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const path = 'src/data/radar-semana.json';
+            const contenido = fs.readFileSync(path, 'utf8');
+            const semana = JSON.parse(contenido);
+            if (!/^\d{4}-\d{2}-\d{2}$/.test(semana.inicio) || !Array.isArray(semana.plataformas)) {
+              throw new Error('Los datos semanales no son válidos');
+            }
+            const total = semana.plataformas.reduce((s, p) => s + (Array.isArray(p.estrenos) ? p.estrenos.length : 0), 0);
+            if (!total) throw new Error('No hay estrenos verificados: no se crea una propuesta vacía');
+            const {owner, repo} = context.repo;
+            const rama = 'radar/semana-' + semana.inicio;
+            try {
+              await github.rest.git.getRef({owner, repo, ref: 'heads/' + rama});
+            } catch (e) {
+              if (e.status !== 404) throw e;
+              await github.rest.git.createRef({owner, repo, ref: 'refs/heads/' + rama, sha: context.sha});
+            }
+            let sha;
+            try {
+              const actual = await github.rest.repos.getContent({owner, repo, path, ref: rama});
+              sha = actual.data.sha;
+              if (Buffer.from(actual.data.content, 'base64').toString('utf8') === contenido) {
+                core.info('Los datos de esta propuesta no han cambiado');
+              } else {
+                await github.rest.repos.createOrUpdateFileContents({owner, repo, path, branch: rama, sha, message: 'Actualizar radar para ' + semana.inicio, content: Buffer.from(contenido).toString('base64')});
+              }
+            } catch (e) {
+              if (e.status !== 404) throw e;
+              await github.rest.repos.createOrUpdateFileContents({owner, repo, path, branch: rama, message: 'Actualizar radar para ' + semana.inicio, content: Buffer.from(contenido).toString('base64')});
+            }
+            const abiertas = await github.rest.pulls.list({owner, repo, state: 'open', head: owner + ':' + rama, base: 'main'});
+            if (!abiertas.data.length) {
+              await github.rest.pulls.create({owner, repo, head: rama, base: 'main', title: 'Radar de estrenos: ' + semana.titulo_semana, body: 'Propuesta automática con cobertura parcial. Revisar fechas, tipos, territorio y fuentes antes de integrar. La publicación requiere tu aprobación.'});
+            }
