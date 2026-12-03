@@ -1,0 +1,39 @@
+name: Previsualización aislada del radar
+on:
+  push:
+    branches: [pruebas-radar-estrenos]
+    paths:
+      - '.github/workflows/previsualizacion-radar.yml'
+      - 'herramientas/radar/**'
+      - 'src/components/RadarEstrenos.astro'
+      - 'src/data/radar-semana.json'
+permissions:
+  contents: read
+jobs:
+  vista:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Comprobar el generador
+        working-directory: herramientas/radar
+        run: python -m unittest -v test_radar test_ejecutar_prueba
+      - name: Recoger datos parciales
+        working-directory: herramientas/radar
+        run: python ejecutar_prueba.py --config fuentes_prueba.json --salida "$RUNNER_TEMP/radar-informe.json"
+      - name: Preparar portada temporal
+        run: python herramientas/radar/previsualizar_portada.py --informe "$RUNNER_TEMP/radar-informe.json"
+      - name: Instalar dependencias
+        run: npm ci --no-audit --no-fund
+      - name: Compilar web sin publicar
+        run: npm run build
+      - name: Guardar vista temporal
+        uses: actions/upload-artifact@v4
+        with:
+          name: nebula-radar-vista-prueba
+          path: dist/
+          retention-days: 7
