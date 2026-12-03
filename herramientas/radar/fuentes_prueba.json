@@ -1,7 +1,6 @@
 {
-  "Apple TV+": [
-    {"url": "https://www.apple.com/es/tv-pr/originals/bad-monkey/", "tipo": "serie"}
-  ],
+  "Netflix": [{"url": "https://about.netflix.com/es_es/new-to-watch", "tipo": "desconocido"}],
+  "Apple TV+": [{"url": "https://www.apple.com/es/tv-pr/originals/bad-monkey/", "tipo": "serie"}],
   "Movistar Plus+": [
     {"url": "https://www.movistarplus.es/comunicacion/notas-de-prensa/estrenos-de-cine-en-diciembre-en-movistar-plus/", "tipo": "pelicula", "mes": 12, "anio": 2026},
     {"url": "https://www.movistarplus.es/comunicacion/notas-de-prensa/diciembre-2026-estrenos-de-series-internacionales-en-movistar-plus/", "tipo": "serie", "mes": 12, "anio": 2026}
