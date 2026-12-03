@@ -1,4 +1,6 @@
 [
   {"titulo": "Caldas. El último barco", "fecha": "2026-12-02", "tipo": "serie", "plataforma": "Disney+", "fuente": "https://prensa.disney.es/noticias/caldas.-el-ultimo-barco-el-nuevo-thriller-policiaco-llega-en-exclusiva-a-disney%2B-el-2-de-diciembre"},
-  {"titulo": "La constelación del Perro", "fecha": "2026-12-03", "tipo": "pelicula", "plataforma": "Disney+", "fuente": "https://prensa.disney.es/noticias/la-constelacion-del-perro-%28the-dog-stars%29-el-thriller-de-ridley-scott-llega-en-exclusiva-a-disney%2B-el-3-de-diciembre"}
+  {"titulo": "La constelación del Perro", "fecha": "2026-12-03", "tipo": "pelicula", "plataforma": "Disney+", "fuente": "https://prensa.disney.es/noticias/la-constelacion-del-perro-%28the-dog-stars%29-el-thriller-de-ridley-scott-llega-en-exclusiva-a-disney%2B-el-3-de-diciembre"},
+  {"titulo": "Todas las criaturas grandes y pequeñas", "temporada": 7, "fecha": "2026-12-01", "tipo": "serie", "plataforma": "Filmin", "fuente": "https://prensa.filmin.es/estrenos/todas-las-criaturas-grandes-y-pequenas-temporada-7"},
+  {"titulo": "La decisión del pianista", "fecha": "2026-12-03", "tipo": "pelicula", "plataforma": "Filmin", "fuente": "https://prensa.filmin.es/estrenos/la-decision-del-pianista"}
 ]
