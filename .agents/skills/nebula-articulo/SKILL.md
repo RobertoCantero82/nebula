@@ -48,6 +48,8 @@ No publiques secretos, credenciales, cachés, archivos temporales ni conjuntos d
 
 ## Crea la portada
 
+Las portadas de Nebula mantienen siempre esta identidad visual: ilustración original y minimalista en acuarela, sobre papel crema cálido con textura visible; composición horizontal con el motivo pequeño y centrado y mucho espacio vacío; predominio de azules suaves y apagados con pequeños acentos cálidos cuando ayuden al tema. Sin texto, logotipos ni marcas de agua. Antes de generar, inspecciona visualmente varias portadas existentes, por ejemplo `public/imagenes/actualidad/energia-oscura-fuerza-fuerte-portada.png` y `public/imagenes/actualidad/alisio-1-satelite-canario-portada.png`, y úsalas como referencias de estilo. Representa el tema de forma clara sin presentar una ilustración conceptual como una fotografía real. Comprueba visualmente el resultado y su integración en el sitio.
+
 Cada artículo necesita una portada original en `public/imagenes/`, coherente con las portadas recientes de Nebula y sin texto, logotipos ni marcas de agua. Cuando la tarea incluya crearla, usa la capacidad de generación de imágenes disponible y comprueba visualmente el resultado antes de declararlo terminado.
 
 ## Entrega

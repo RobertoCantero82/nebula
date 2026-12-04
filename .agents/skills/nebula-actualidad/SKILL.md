@@ -25,11 +25,15 @@ Para una pieza narrativa, reparte la información con progresión, no como cinco
 4. Aporta escala, comparación o contexto.
 5. Resuelve la historia y deja claro el matiz que evita exagerarla.
 
-Elige en cada pantalla un `tipo` permitido por el esquema y que corresponda de verdad al contenido. No fuerces un interactivo si una explicación directa funciona mejor. Los datos de controles y respuestas deben mantener el mismo orden y longitud cuando el componente los empareje.
+En toda noticia narrativa, la tercera pantalla debe usar `tipo: interactivo-datos`, con exactamente cuatro elementos en `datos` y cuatro explicaciones correspondientes en `respuestas`, en el mismo orden. Utiliza el estilo del componente existente: cuatro botones numerados en una cuadrícula de 2 × 2 y un panel que muestra la explicación de la opción seleccionada, como en la tercera pantalla de `src/content/actualidad/2026-12-03/energia_oscura_fuerza_fuerte.md`. Añade en `texto` una indicación breve para pulsar las opciones. Comprueba la interacción y su presentación también en móvil. Esta regla corresponde a noticias narrativas; las guías `hazlo-facil` siguen su estructura de pasos.
+
+En las demás pantallas, elige un `tipo` permitido por el esquema y que corresponda al contenido. No fuerces otros interactivos si una explicación directa funciona mejor. Los datos de controles y respuestas deben mantener el mismo orden y longitud cuando el componente los empareje.
 
 Para `hazlo-facil`, escribe pasos accionables en orden real, explica el resultado esperado y añade un consejo solo si previene un fallo frecuente. No prometas que una función estará disponible para todas las cuentas, regiones o versiones si la fuente no lo garantiza.
 
 ## Redacta e integra
+
+Las portadas de Nebula mantienen siempre esta identidad visual: ilustración original y minimalista en acuarela, sobre papel crema cálido con textura visible; composición horizontal con el motivo pequeño y centrado y mucho espacio vacío; predominio de azules suaves y apagados con pequeños acentos cálidos cuando ayuden al tema. Sin texto, logotipos ni marcas de agua. Antes de generar, inspecciona visualmente varias portadas existentes, por ejemplo `public/imagenes/actualidad/energia-oscura-fuerza-fuerte-portada.png` y `public/imagenes/actualidad/alisio-1-satelite-canario-portada.png`, y úsalas como referencias de estilo. Representa el tema de forma clara sin presentar una ilustración conceptual como una fotografía real. Comprueba visualmente el resultado y su integración en el sitio.
 
 - Usa un titular claro con una tensión honesta; la descripción debe aportar contexto, no repetirlo.
 - Explica tecnicismos dentro de la narración. Mantén frases cortas y evita lenguaje promocional.
