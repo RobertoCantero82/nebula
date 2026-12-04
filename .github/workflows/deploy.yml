@@ -4,13 +4,13 @@ on:
   push:
     branches: [main]
   schedule:
-    # Programación existente en UTC: se conserva para el resto del día.
-    - cron: "0,15,30 8,9,10,11,12,13,14,15,16 * * *"
+    # GitHub ejecuta los cron en UTC. Se usan minutos alejados de :00 para
+    # reducir retrasos y ejecuciones omitidas en las horas de mayor carga.
+    # De 08:03 a 17:58 UTC, cada cinco minutos, de lunes a viernes.
+    # Cubre el horario editorial de Nebula tanto en invierno como en verano.
+    - cron: "3-58/5 8-17 * * 1-5"
+    # Reconstrucción nocturna para el cambio de día.
     - cron: "5 23 * * *"
-    # La programación anterior ya incluye las 15:00 en invierno y verano.
-    # Añado dos intentos a las 15:05 y 15:10 de Madrid durante todo el año.
-    - cron: "5,10 15 * * *"
-      timezone: "Europe/Madrid"
   workflow_dispatch:
 
 permissions:
