@@ -1,11 +1,23 @@
 ---
 name: nebula-articulo
-description: Crear, editar o rehacer artículos largos de Nebula en src/content/articulos, incluidos análisis EDA o de machine learning, sus recursos reproducibles y su portada. No usar para noticias breves de actualidad ni para posts de LinkedIn.
+description: Valorar noticias o ideas para análisis de datos de Nebula y crear, editar o rehacer artículos largos en src/content/articulos, con sus recursos reproducibles y portada. No usar para noticias breves de actualidad ni posts de LinkedIn.
 ---
 
 # Artículo de Nebula
 
 Convierte una idea, unas fuentes o un análisis en un artículo largo listo para publicar en Nebula. Conserva el enfoque periodístico: una idea central, evidencia comprobable, relato ágil y límites visibles.
+
+## Primera fase: decidir el análisis con el usuario
+
+Ante una noticia, idea o propuesta de análisis nueva, comienza por una valoración editorial y conversa con el usuario antes de ejecutar el análisis o crear el artículo. Lee la noticia o los materiales disponibles y comprueba de forma preliminar las fuentes y la existencia y accesibilidad de datos relevantes; distingue lo comprobado de lo que aún habría que verificar. La consulta de fuentes y archivos necesaria para esta valoración es parte de esta fase.
+
+Explica en lenguaje sencillo:
+
+- Si parece viable un EDA, un modelo predictivo reproducible, ambos o ninguno, y por qué. Para predecir, considera la disponibilidad de datos suficientes, una variable objetivo, la separación de entrenamiento y prueba, una referencia sencilla y una evaluación adecuada. Si falta información, presenta la viabilidad como provisional.
+- Qué preguntas o puntos de vista periodísticos concretos permitirían abordar los datos, qué información necesitaría cada uno y cuáles son sus principales límites. No presentes hipótesis como resultados.
+- Qué enfoque recomiendas y por qué, incluyendo si conviene descartar la idea o buscar otros datos.
+
+Pide al usuario que elija o ajuste el enfoque y espera su respuesta. Hasta entonces no descargues conjuntos de datos para analizarlos, no ejecutes análisis ni entrenes modelos, y no crees ni modifiques artículos, cuadernos, gráficos o portadas. Si solo pide la valoración, termina con ella. Una elección o autorización expresada ya en la conversación permite continuar con el enfoque acordado; una instrucción explícita del usuario de omitir esta fase también prevalece.
 
 ## Antes de escribir
 
