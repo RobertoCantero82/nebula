@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn de Nebula"
+  short_description: "Redacta avances breves que invitan a leer"
+  default_prompt: "Usa $nebula-linkedin para redactar el post de este artículo de Nebula."

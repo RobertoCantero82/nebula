@@ -1,0 +1,4 @@
+interface:
+  display_name: "Control de publicación Nebula"
+  short_description: "Valida contenido, recursos y compilación"
+  default_prompt: "Usa $nebula-control-publicacion para revisar esta pieza antes de entregarla."

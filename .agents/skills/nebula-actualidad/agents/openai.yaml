@@ -1,0 +1,4 @@
+interface:
+  display_name: "Actualidad de Nebula"
+  short_description: "Crea noticias visuales y guías breves"
+  default_prompt: "Usa $nebula-actualidad para crear una pieza de actualidad a partir de estas fuentes."

@@ -1,0 +1,55 @@
+---
+name: nebula-articulo
+description: Crear, editar o rehacer artículos largos de Nebula en src/content/articulos, incluidos análisis EDA o de machine learning, sus recursos reproducibles y su portada. No usar para noticias breves de actualidad ni para posts de LinkedIn.
+---
+
+# Artículo de Nebula
+
+Convierte una idea, unas fuentes o un análisis en un artículo largo listo para publicar en Nebula. Conserva el enfoque periodístico: una idea central, evidencia comprobable, relato ágil y límites visibles.
+
+## Antes de escribir
+
+1. Lee el `AGENTS.md` de la raíz. Sus criterios editoriales y de lenguaje son obligatorios.
+2. Lee `src/content.config.ts`; es la fuente de verdad del frontmatter.
+3. Revisa dos artículos recientes de `src/content/articulos/` comparables por tema o formato. Úsalos para reconocer convenciones, no para copiar frases o estructura.
+4. Comprueba las fuentes. Para hechos actuales, cifras cambiantes o afirmaciones precisas, investiga en la web y prioriza fuentes primarias, estudios originales y documentos oficiales. Separa con claridad datos observados, previsiones de terceros y mensajes de empresas.
+
+## Decide el enfoque de datos
+
+Si el artículo analiza datos, clasifícalo antes de redactar. Solo hay dos opciones:
+
+- **EDA:** describe, compara y contextualiza datos existentes. Puede explicar una previsión ajena identificada como tal, pero no presenta una predicción propia.
+- **Machine learning:** incluye un modelo reproducible, una referencia sencilla o baseline, separación entre entrenamiento y prueba y métricas fuera de muestra. Si los datos no permiten validar el modelo, replantea la pieza como EDA.
+
+No llames predicción a una extrapolación sin validación ni conviertas una puntuación editorial en una probabilidad. Explica asociaciones sin insinuar causalidad. Haz visibles el tamaño de la muestra, el corte temporal y las limitaciones que cambian la lectura.
+
+## Escribe para personas
+
+- Mantén la extensión editorial habitual de 700 a 800 palabras, salvo que el usuario pida otra.
+- Abre con una escena, contradicción o pregunta concreta que conduzca a la idea principal.
+- Usa párrafos y frases cortos. Explica cada tecnicismo dentro del relato con palabras cotidianas.
+- Cuenta el resultado y por qué importa; no conviertas el artículo en un diario del análisis.
+- Redacta el titular, la descripción, la cifra destacada, su etiqueta, la metodología y los textos de gráficos con el mismo lenguaje sencillo.
+- Cierra resolviendo la promesa del titular sin ocultar incertidumbre.
+
+## Integra el artículo
+
+- Guarda la pieza en `src/content/articulos/<slug>.md`. El slug debe ser corto, descriptivo y estable.
+- Ajusta el frontmatter al esquema vigente. Como mínimo, incluye `titulo`, `descripcion`, `tema` y `fecha`; usa `imagenPortada` para la portada requerida.
+- Escribe `imagenPortada` como ruta pública del recurso, siguiendo la convención vigente de los artículos comparables.
+- Usa HTML, CSS o JavaScript embebido solo cuando la interacción ayude a entender una relación que el texto no explica igual de bien. Da a cada elemento un identificador único y cuida teclado, contraste, texto alternativo y adaptación móvil.
+- No inventes cifras para completar una visualización. Las etiquetas, unidades, escalas y notas deben permitir interpretar el gráfico sin adivinar.
+
+## Conserva la reproducibilidad
+
+Cuando el trabajo parta de un notebook, copia a `public/analisis/<slug>/` el cuaderno y todos los datos locales necesarios para ejecutarlo. Añade requisitos o instrucciones breves si el entorno no resulta evidente. Enlaza el cuaderno desde el artículo mediante una URL pública bajo `/nebula/analisis/`.
+
+No publiques secretos, credenciales, cachés, archivos temporales ni conjuntos de datos cuya licencia impida redistribuirlos. Si los datos deben descargarse, incluye un script o instrucciones reproducibles y documenta el origen y la fecha de corte.
+
+## Crea la portada
+
+Cada artículo necesita una portada original en `public/imagenes/`, coherente con las portadas recientes de Nebula y sin texto, logotipos ni marcas de agua. Cuando la tarea incluya crearla, usa la capacidad de generación de imágenes disponible y comprueba visualmente el resultado antes de declararlo terminado.
+
+## Entrega
+
+Antes de terminar, ejecuta la skill `$nebula-control-publicacion` si está disponible. Como mínimo, ejecuta `npm run build`, confirma que el artículo y la portada aparecen en `dist/` y prueba todos los enlaces locales añadidos. No hagas commit, push ni publiques sin una petición explícita.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artículo de Nebula"
+  short_description: "Crea artículos largos rigurosos y reproducibles"
+  default_prompt: "Usa $nebula-articulo para convertir esta idea o análisis en un artículo listo para Nebula."
