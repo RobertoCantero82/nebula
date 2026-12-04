@@ -9,7 +9,7 @@ Prepara un único post conjunto con las piezas de actualidad de la fecha solicit
 
 ## Portada conjunta
 
-Crea una imagen original horizontal para acompañar el post. Representa las noticias mediante una sola escena imaginativa y coherente: relaciona sus protagonistas o símbolos mediante una acción o situación sencilla, sin dividir la imagen en viñetas ni convertirla en un collage de iconos. Deben reconocerse los temas sin sugerir como real una escena ficticia.
+Crea una imagen original horizontal para acompañar el post, con proporción 1,91:1 y tamaño de referencia de 1200 × 627 píxeles. Comprueba las dimensiones del archivo final y adapta el encuadre si es necesario, conservando la composición y sin deformar la imagen. Representa las noticias mediante una sola escena imaginativa y coherente: relaciona sus protagonistas o símbolos mediante una acción o situación sencilla, sin dividir la imagen en viñetas ni convertirla en un collage de iconos. Deben reconocerse los temas sin sugerir como real una escena ficticia.
 
 El estilo es una acuarela artesanal y delicada sobre papel crema cálido con textura visible, tonos suaves y azules apagados, con pequeños acentos cálidos. Busca una composición minimalista: agrupa las figuras y los objetos en una escena compacta, centrada o ligeramente desplazada, con mucho papel vacío alrededor. Evita primeros planos, fondos panorámicos cargados y elementos que se extiendan hasta los bordes. Sin texto, logotipos ni marcas de agua.
 
