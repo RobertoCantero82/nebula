@@ -7,6 +7,7 @@ const articulos = defineCollection({
     titulo: z.string(),
     descripcion: z.string(),
     tema: z.string(),
+    categoriaClub: z.enum(['tecnologia', 'ciencia', 'extra']).optional(),
     fecha: z.date(),
     serie: z.enum(['trama']).optional(),
     cifraDestacada: z.string().optional(),
@@ -17,6 +18,10 @@ const articulos = defineCollection({
       etiqueta: z.string(),
       detalle: z.string(),
     }).optional(),
+  }).superRefine((articulo, ctx) => {
+    if (articulo.serie !== 'trama' && !articulo.categoriaClub) {
+      ctx.addIssue({ code: 'custom', path: ['categoriaClub'], message: 'Elige tecnología, ciencia o extra para Club 101.' });
+    }
   }),
 });
 
