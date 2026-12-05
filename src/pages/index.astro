@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import { temaPrincipal } from '../utils/temas';
+import { temas } from '../utils/temas';
 import { fechaPublicacion, estaPublicada } from '../utils/publicacion';
 import '../styles/global.css';
 import RelojActualidad from '../components/RelojActualidad.astro';
@@ -145,44 +146,34 @@ const seccionesActualidad = [
     <div class="grid-articulos">{destacados.map((articulo) => <a class="tarjeta-articulo" href={`/articulos/${articulo.id}/`}><div class="tarjeta-imagen">{articulo.data.imagenPortada&&<img src={articulo.data.imagenPortada} alt=""/>}</div><article><div class="tarjeta-meta"><span>{articulo.data.tema}</span><time datetime={articulo.data.fecha.toISOString()}>{formatearFecha(articulo.data.fecha)}</time></div><h3>{articulo.data.titulo}</h3>{articulo.data.cifraDestacada&&<div class="tarjeta-dato"><strong>{articulo.data.cifraDestacada}</strong><span>{articulo.data.etiquetaCifra}</span></div>}</article></a>)}</div>
   </section>
   {ultimasTramas.length>0&&<section class="trama-portada contenedor" aria-labelledby="titulo-trama"><div class="cabecera-portada trama-cabecera"><h2 id="titulo-trama">Trama</h2><a href="/trama/">Ver todos los artículos <span aria-hidden="true">→</span></a></div><div class="trama-grid">{ultimasTramas.map((articulo)=><a class="tarjeta-articulo" href={`/articulos/${articulo.id}/`}><div class="tarjeta-imagen">{articulo.data.imagenPortada&&<img src={articulo.data.imagenPortada} alt="" loading="lazy"/>}</div><article><div class="tarjeta-meta"><span>TRAMA</span><time datetime={articulo.data.fecha.toISOString()}>{formatearFecha(articulo.data.fecha)}</time></div><h3>{articulo.data.titulo}</h3><p>{articulo.data.descripcion}</p></article></a>)}</div></section>}
-  <section class="radar-estrenos contenedor" aria-labelledby="radar-titulo">
-    <div class="radar-encabezado"><div>
-      <h2 id="radar-titulo">Radar de estrenos <span>de la semana</span></h2>
-      <p class="radar-semana" data-radar-semana>Semana actual</p>
-      <p class="radar-intro">Series y películas que llegan estos días a las plataformas en España.</p>
-    </div><span class="radar-aviso">Sección en pruebas · títulos ficticios</span></div>
-    <div class="radar-lista">
-      {[
-        { plataforma: 'Netflix', serie: 'Más allá de la señal', pelicula: 'Un plan cualquiera', extra: 'La última estación' },
-        { plataforma: 'Prime Video', serie: 'La ciudad despierta', pelicula: 'Una noche de verano', extra: 'A contrarreloj' },
-        { plataforma: 'Disney+', serie: 'El mapa perdido', pelicula: 'La aventura empieza aquí', extra: 'El secreto del bosque' },
-        { plataforma: 'HBO Max', serie: 'El último testigo', pelicula: 'La habitación azul', extra: 'La otra orilla' },
-        { plataforma: 'Movistar Plus+', serie: 'Una ciudad en silencio', pelicula: 'Después del invierno', extra: 'La visita' },
-        { plataforma: 'Apple TV+', serie: 'La distancia exacta', pelicula: 'Un lugar al que volver', extra: 'Días de luz' },
-        { plataforma: 'SkyShowtime', serie: 'Nadie conoce el final', pelicula: 'La última misión', extra: 'El encuentro' },
-        { plataforma: 'Filmin', serie: 'Las horas pequeñas', pelicula: 'Retrato de un verano', extra: 'La casa junto al mar' },
-        { plataforma: 'Crunchyroll', serie: 'El guardián de las estrellas', pelicula: 'Viaje al cielo azul', extra: 'La ciudad de papel' },
-      ].map(({ plataforma, serie, pelicula, extra }) => (
-        <article class="radar-ficha">
-          <h3>{plataforma}</h3>
-          <div class="radar-destacado"><p>SERIE DESTACADA</p><h4>{serie}</h4></div>
-          <div class="radar-destacado"><p>PELÍCULA DESTACADA</p><h4>{pelicula}</h4></div>
-          <details class="radar-mas"><summary>Ver todos los estrenos de la semana</summary><ul><li>{serie} <span>· Serie</span></li><li>{pelicula} <span>· Película</span></li><li>{extra} <span>· Ejemplo</span></li></ul></details>
-        </article>
-      ))}
+  <section class="club-portada contenedor" aria-labelledby="titulo-club">
+    <div class="club-tarjeta">
+      <div class="club-sello" aria-hidden="true"><span>NEBULA</span><strong>101</strong><small>EL CLUB</small></div>
+      <div class="club-texto">
+        <p class="club-etiqueta">Un correo a tu medida</p>
+        <h2 id="titulo-club">Club 101</h2>
+        <p>Tus temas favoritos, directamente en tu correo.</p>
+        <p class="club-estado" id="club-aviso">Estamos preparando el club. Puedes explorar las opciones; todavía no se guardan ni es posible suscribirse.</p>
+        <div class="club-opciones" aria-describedby="club-aviso">
+          <fieldset>
+            <legend>Actualidad</legend>
+            <div class="club-casillas">{temas.map(tema => <label><input type="checkbox" name="actualidad" value={tema.clave} /> {tema.nombre}</label>)}</div>
+          </fieldset>
+          <fieldset>
+            <legend>Historias con datos</legend>
+            <div class="club-casillas">{temas.filter(tema => tema.clave !== 'hazlo-facil').map(tema => <label><input type="checkbox" name="historias" value={tema.clave} /> {tema.nombre}</label>)}</div>
+          </fieldset>
+          <fieldset>
+            <legend>Más de Nebula</legend>
+            <div class="club-casillas"><label><input type="checkbox" name="secciones" value="cosme" /> Cosme</label><label><input type="checkbox" name="secciones" value="trama" /> Trama</label></div>
+          </fieldset>
+          <label class="club-correo" for="club-correo">Tu correo electrónico</label>
+          <input class="club-campo" id="club-correo" type="email" placeholder="Tu correo electrónico" disabled />
+          <button class="club-boton" type="button" disabled>Suscribirme</button>
+        </div>
+      </div>
     </div>
-    <p class="radar-nota">Maqueta con títulos ficticios. Todavía no muestra estrenos reales ni se actualiza automáticamente.</p>
   </section>
-  <script is:inline>
-    (() => {
-      const hoy = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
-      const lunes = new Date(hoy + 'T12:00:00Z');
-      lunes.setUTCDate(lunes.getUTCDate() - ((lunes.getUTCDay() + 6) % 7));
-      const domingo = new Date(lunes); domingo.setUTCDate(lunes.getUTCDate() + 6);
-      const diaMes = fecha => new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(fecha);
-      document.querySelectorAll('[data-radar-semana]').forEach(nodo => { nodo.textContent = `Del ${diaMes(lunes)} al ${diaMes(domingo)}`; });
-    })();
-  </script>
 <TrabajaConmigoBanner/>
 </main>
 <footer class="pie-pagina contenedor"><p>© {new Date().getFullYear()} Nebula | Roberto Cantero</p><p>Periodismo y ciencia de datos | <a href="/privacidad/">Privacidad</a></p></footer><CloudflareAnalytics/><RelojActualidad/>
@@ -264,6 +255,29 @@ control && escuchar(control, 'click', () => {
 .ultimos{padding-bottom:clamp(2rem,4vw,2.5rem);padding-top:0}.ultimos .cabecera-seccion{border-top:0;padding-top:0}.ultimos .cabecera-seccion>a{font:600 11px var(--font-mono);text-decoration:none}.trama-portada p{color:var(--color-accent);font:10px var(--font-mono);letter-spacing:.07em;margin:0}
 .mvp-portada{margin-bottom:clamp(3rem,7vw,5rem)}.mvp-modulo{background:#10251f;border:1px solid #284139;color:#f3ead3;overflow:hidden}.mvp-barra{align-items:center;display:flex;justify-content:space-between;min-height:52px;padding:.65rem 1.25rem}.mvp-marca{align-items:center;display:flex;gap:.55rem}.mvp-marca>span{border:2px solid #e7a33f;border-radius:50%;height:14px;position:relative;width:14px}.mvp-marca>span:after{border:1px solid #e7a33f;border-radius:50%;content:"";inset:2px;position:absolute}.mvp-marca strong{color:#f3ead3;font:900 1.35rem/1 "Arial Narrow",Impact,sans-serif;letter-spacing:.08em}.mvp-marca small{color:#d3c9af;font:8px var(--font-mono);letter-spacing:.13em;margin-left:.35rem}.mvp-barra p{color:#e7a33f;font:10px var(--font-mono);letter-spacing:.08em;margin:0}.mvp-cancha{align-items:center;background-color:#453e2f;background-image:linear-gradient(90deg,rgb(255 255 255/4%) 1px,transparent 1px),linear-gradient(rgb(255 255 255/4%) 1px,transparent 1px),repeating-linear-gradient(90deg,transparent 0 92px,rgb(17 37 31/12%) 92px 96px);background-size:96px 48px,96px 48px,192px 96px;border-top:1px solid #63573f;display:grid;gap:clamp(1.25rem,3vw,2.5rem);grid-template-columns:150px minmax(190px,.75fr) minmax(360px,1.35fr);padding:1.5rem clamp(1.25rem,3vw,2rem)}.mvp-banderin{align-items:center;background:#efe5c9;box-shadow:0 5px 0 #d9a245;color:#173a30;display:flex;flex-direction:column;justify-content:center;min-height:172px;padding:1rem;position:relative;text-align:center}.mvp-banderin:after{border-left:75px solid transparent;border-right:75px solid transparent;border-top:28px solid #efe5c9;bottom:-28px;content:"";left:0;position:absolute}.mvp-banderin span,.mvp-banderin small{font:700 10px var(--font-mono);letter-spacing:.12em}.mvp-banderin strong{font:900 4rem/.95 "Arial Narrow",Impact,sans-serif;margin:.35rem 0}.mvp-presentacion>p,.mvp-reto>p{color:#efb34f;font:9px var(--font-mono);letter-spacing:.12em;margin:0}.mvp-presentacion h2{color:#fff8e7;font:900 clamp(1.85rem,3.2vw,3rem)/.95 "Arial Narrow",Impact,sans-serif;letter-spacing:-.02em;margin:.65rem 0 .8rem;text-transform:uppercase}.mvp-presentacion>span{color:#e0d5bd;font-size:13px;line-height:1.45}.mvp-reto{background:rgb(16 37 31/92%);border:1px solid #6b6049;padding:1.2rem}.mvp-reto h3{color:#fff8e7;font-size:clamp(1.15rem,1.8vw,1.45rem);line-height:1.15;margin:.5rem 0 .9rem}.mvp-opciones{display:grid;gap:.5rem;grid-template-columns:repeat(2,minmax(0,1fr))}.mvp-opciones button{background:#17362d!important;border:1px solid #807257;color:#f3ead3!important;cursor:pointer;font:10px var(--font-mono);min-height:38px;padding:.55rem .7rem;text-align:left}.mvp-opciones button:hover{border-color:#e7a33f}.mvp-opciones button.correcta{background:#e7a33f!important;border-color:#e7a33f;color:#10251f!important}.mvp-opciones button.fallo{border-color:#d85a30;color:#f1a189!important}.mvp-respuesta{color:#d8cfb8;font-size:12px;line-height:1.4;margin-top:.7rem}.mvp-reto>a{color:#efb34f;display:inline-block;font:600 10px var(--font-mono);margin-top:.9rem;text-underline-offset:4px}.mvp-error{background:#fff3d7;color:#553d17;font-size:12px;margin:0;padding:.75rem 1.25rem}
 .trama-portada{padding-bottom:clamp(4rem,9vw,7rem);padding-top:clamp(2rem,4vw,2.5rem)}.trama-grid{display:grid;gap:clamp(1.25rem,3vw,2rem);grid-template-columns:repeat(2,minmax(0,1fr));padding-top:clamp(2rem,5vw,4rem)}.trama-grid .tarjeta-articulo p{color:var(--color-secondary-text);line-height:1.5;margin:0}@media(max-width:900px){.mvp-cancha{grid-template-columns:120px 1fr}.mvp-banderin{min-height:150px}.mvp-banderin:after{border-left-width:60px;border-right-width:60px}.mvp-reto{grid-column:1/-1}}@media(max-width:760px){.trama-grid{grid-template-columns:1fr}}@media(max-width:560px){.mvp-marca small{display:none}.mvp-cancha{grid-template-columns:1fr;padding-bottom:1.25rem}.mvp-banderin{justify-self:center;width:120px}.mvp-banderin:after{border-left-width:60px;border-right-width:60px}.mvp-presentacion{text-align:center}.mvp-reto{grid-column:auto}.mvp-opciones{grid-template-columns:1fr}}
+</style>
+
+<style>
+.club-portada { padding-bottom: clamp(3rem, 7vw, 6rem); }
+.club-tarjeta { display: grid; grid-template-columns: minmax(9rem, 14rem) minmax(0, 1fr); align-items: start; gap: clamp(1.75rem, 5vw, 4rem); padding: clamp(1.75rem, 5vw, 3.5rem); border: 1px solid #d5d9e8; border-radius: 16px; background: #f3eee4; color: #1b1836; }
+.club-sello { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .45rem; width: 100%; max-width: 13rem; aspect-ratio: 1; border: 2px solid currentColor; border-radius: 50%; color: #3558bd; transform: rotate(-7deg); }
+.club-sello strong { font: 800 clamp(3.2rem, 7vw, 5.2rem)/.85 var(--font-heading); letter-spacing: -.07em; }
+.club-sello span, .club-sello small { font: 700 .65rem var(--font-mono); letter-spacing: .12em; }
+.club-texto { min-width: 0; max-width: 39rem; }
+.club-etiqueta { margin: 0 0 .6rem; color: #3558bd; font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.club-texto h2 { margin: 0 0 .65rem; font-size: clamp(2.25rem, 5vw, 3.5rem); line-height: 1; letter-spacing: -.04em; }
+.club-texto > p:not(.club-etiqueta) { margin: 0; font-size: 1.05rem; line-height: 1.6; }
+.club-texto > .club-estado { margin-top: 1.2rem; color: #3558bd; font-size: .85rem; font-weight: 700; }
+.club-opciones { margin-top: 1.25rem; font-size: .9rem; line-height: 1.5; }
+.club-opciones fieldset { border: 0; border-top: 1px solid #d5d9e8; padding: .8rem 0 0; margin: 0 0 1rem; min-width: 0; }
+.club-opciones legend, .club-correo { display: block; margin-bottom: .45rem; font-weight: 700; }
+.club-casillas { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
+.club-casillas label { display: inline-flex; align-items: center; gap: .4rem; min-height: 2.4rem; padding: .25rem .65rem; border: 1px solid #c8cee0; border-radius: 6px; background: #fffdf8; cursor: pointer; }
+.club-casillas input { accent-color: #3558bd; width: 1rem; height: 1rem; }
+.club-casillas input:focus-visible { outline: 3px solid #3558bd; outline-offset: 3px; }
+.club-campo { display: block; width: min(100%, 22rem); padding: .7rem; border: 1px solid #bbc1d0; border-radius: 6px; background: #f1f0ed; font: inherit; }
+.club-boton { margin-top: .8rem; padding: .7rem 1rem; border: 0; border-radius: 6px; background: #d3d5de; color: #4a4e60; font: inherit; font-weight: 700; }
+@media (max-width: 600px) { .club-tarjeta { grid-template-columns: 1fr; } .club-sello { width: 7rem; } .club-sello strong { font-size: 3rem; } }
 </style>
 <style>
   .ultimos .indice-seccion, .trama-presentacion h2 { color: #446ddf; }
@@ -610,28 +624,4 @@ control && escuchar(control, 'click', () => {
     padding: 20px 18px;
   }
 }
-</style>
-
-
-
-<style>
-.trama-portada:has(+ .radar-estrenos){padding-bottom:1.5rem}
-.radar-estrenos{margin-top:0;margin-bottom:3.5rem;color:#171943}
-.radar-encabezado{display:flex;justify-content:space-between;align-items:end;gap:1.5rem;margin-bottom:1.5rem}
-.radar-encabezado h2{font-size:clamp(2rem,4vw,3rem);line-height:1.07;letter-spacing:-.04em;margin:0 0 .45rem}.radar-encabezado h2 span{color:#446ddf}
-.radar-semana{font-size:1.05rem;font-weight:700;color:#446ddf;margin:.4rem 0}.radar-intro{margin:.65rem 0 0;max-width:38rem;line-height:1.5}.radar-aviso{position:relative;right:1.25rem;bottom:1.25rem;display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.02em;color:#171943;background:#F05A2A;border:2px solid #171943;border-radius:10px;padding:.65rem .9rem;white-space:nowrap;box-shadow:4px 4px 0 #171943;transform:rotate(-4deg);animation:radar-pegatina 4s ease-in-out infinite;transform-origin:center}
-.radar-lista{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
-.radar-ficha{border:1px solid #d5d9e8;border-radius:16px;background:#fffdf8;padding:1.35rem;min-width:0;box-shadow:0 6px 24px rgba(23,25,67,.04)}
-.radar-ficha h3{margin:0 0 1.15rem;font-size:1.4rem;line-height:1.2}.radar-destacado{border-top:1px solid #e4e6ee;padding:.9rem 0}.radar-destacado p{font-size:.68rem;letter-spacing:.09em;font-weight:800;color:#446ddf;margin:0 0 .35rem}.radar-destacado h4{font-size:1.05rem;margin:0;line-height:1.3}
-.radar-mas{margin-top:.7rem}.radar-mas summary{cursor:pointer;list-style:none;display:inline-block;color:#214cbd;font-weight:700;font-size:.88rem;text-decoration:underline;text-underline-offset:.2em}.radar-mas summary::-webkit-details-marker{display:none}.radar-mas summary:focus-visible{outline:3px solid #446ddf;outline-offset:4px}.radar-mas ul{padding-left:1.2rem;line-height:1.65;font-size:.9rem}.radar-mas li span{color:#555b71}.radar-nota{font-size:.78rem;color:#555b71;line-height:1.5;margin:1rem 0 0}
-@media(max-width:700px){.radar-estrenos{margin-bottom:3rem}.radar-encabezado{display:block}.radar-aviso{display:inline-block;margin-top:1rem}.radar-lista{grid-template-columns:1fr}}
-</style>
-
-<style>
-@keyframes radar-pegatina{0%,80%,100%{transform:rotate(-4deg)} 85%{transform:rotate(0deg) translateY(-2px)} 90%{transform:rotate(-6deg)} 95%{transform:rotate(-2deg)}}
-@media (prefers-reduced-motion: reduce){.radar-aviso{animation:none}}
-</style>
-
-<style>
-@media(max-width:700px){.radar-aviso{right:0;bottom:0}}
 </style>
