@@ -148,7 +148,7 @@ const seccionesActualidad = [
   {ultimasTramas.length>0&&<section class="trama-portada contenedor" aria-labelledby="titulo-trama"><div class="cabecera-portada trama-cabecera"><h2 id="titulo-trama">Trama</h2><a href="/trama/">Ver todos los artículos <span aria-hidden="true">→</span></a></div><div class="trama-grid">{ultimasTramas.map((articulo)=><a class="tarjeta-articulo" href={`/articulos/${articulo.id}/`}><div class="tarjeta-imagen">{articulo.data.imagenPortada&&<img src={articulo.data.imagenPortada} alt="" loading="lazy"/>}</div><article><div class="tarjeta-meta"><span>TRAMA</span><time datetime={articulo.data.fecha.toISOString()}>{formatearFecha(articulo.data.fecha)}</time></div><h3>{articulo.data.titulo}</h3><p>{articulo.data.descripcion}</p></article></a>)}</div></section>}
   <section class="club-portada contenedor" aria-labelledby="titulo-club">
     <div class="club-tarjeta">
-      <div class="club-sello" aria-hidden="true"><span>NEBULA</span><strong>101</strong><small>EL CLUB</small></div>
+      <img class="club-cosme" src="/imagenes/cosme-club-101.png" alt="" loading="lazy" />
       <div class="club-texto">
         <p class="club-etiqueta">Un correo a tu medida</p>
         <h2 id="titulo-club">Club 101</h2>
@@ -260,9 +260,7 @@ control && escuchar(control, 'click', () => {
 <style>
 .club-portada { padding-bottom: clamp(3rem, 7vw, 6rem); }
 .club-tarjeta { display: grid; grid-template-columns: minmax(9rem, 14rem) minmax(0, 1fr); align-items: start; gap: clamp(1.75rem, 5vw, 4rem); padding: clamp(1.75rem, 5vw, 3.5rem); border: 1px solid #d5d9e8; border-radius: 16px; background: #f3eee4; color: #1b1836; }
-.club-sello { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .45rem; width: 100%; max-width: 13rem; aspect-ratio: 1; border: 2px solid currentColor; border-radius: 50%; color: #3558bd; transform: rotate(-7deg); }
-.club-sello strong { font: 800 clamp(3.2rem, 7vw, 5.2rem)/.85 var(--font-heading); letter-spacing: -.07em; }
-.club-sello span, .club-sello small { font: 700 .65rem var(--font-mono); letter-spacing: .12em; }
+.club-cosme { display: block; width: 100%; max-width: 14rem; height: auto; }
 .club-texto { min-width: 0; max-width: 39rem; }
 .club-etiqueta { margin: 0 0 .6rem; color: #3558bd; font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .club-texto h2 { margin: 0 0 .65rem; font-size: clamp(2.25rem, 5vw, 3.5rem); line-height: 1; letter-spacing: -.04em; }
@@ -277,7 +275,7 @@ control && escuchar(control, 'click', () => {
 .club-casillas input:focus-visible { outline: 3px solid #3558bd; outline-offset: 3px; }
 .club-campo { display: block; width: min(100%, 22rem); padding: .7rem; border: 1px solid #bbc1d0; border-radius: 6px; background: #f1f0ed; font: inherit; }
 .club-boton { margin-top: .8rem; padding: .7rem 1rem; border: 0; border-radius: 6px; background: #d3d5de; color: #4a4e60; font: inherit; font-weight: 700; }
-@media (max-width: 600px) { .club-tarjeta { grid-template-columns: 1fr; } .club-sello { width: 7rem; } .club-sello strong { font-size: 3rem; } }
+@media (max-width: 600px) { .club-tarjeta { grid-template-columns: 1fr; } .club-cosme { width: 9rem; } }
 </style>
 <style>
   .ultimos .indice-seccion, .trama-presentacion h2 { color: #446ddf; }
