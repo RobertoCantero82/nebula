@@ -3,6 +3,7 @@ imagenPortada: "/imagenes/github_portada.png"
 titulo: "El software que viene ya se está construyendo en GitHub"
 descripcion: "Trece repositorios muestran el avance de los productos autoalojables, los agentes de IA y las alternativas abiertas al software de suscripción."
 tema: "TECNOLOGÍA"
+categoriaClub: tecnologia
 fecha: 2026-09-25
 cifraDestacada: "9 de 13"
 etiquetaCifra: "proyectos analizados que funcionan como productos autoalojables"

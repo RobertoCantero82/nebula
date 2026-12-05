@@ -2,6 +2,7 @@
 titulo: "XPeng dice que sus robots darán más dinero que sus coches: estas son las cuentas que tendrían que salir"
 descripcion: "He revisado las cuentas del fabricante y he creado una calculadora para explorar cuántos robots harían falta bajo distintos supuestos."
 tema: "TECNOLOGÍA"
+categoriaClub: tecnologia
 fecha: 2026-12-01T1:00:00+01:00
 imagenPortada: "/imagenes/robots_xpeng_portada.png"
 cifraDestacada: "118.390"

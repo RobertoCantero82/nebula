@@ -2,6 +2,7 @@
 titulo: "¿Más de la mitad de las muertes en la alta velocidad mundial ocurrieron en España? Depende de una frontera"
 descripcion: "La misma cuenta sitúa a España entre el 34,8 % y el 72,8 % según qué entendamos por accidente de alta velocidad."
 tema: "SOCIEDAD"
+categoriaClub: extra
 fecha: 2026-11-05
 imagenPortada: "/imagenes/accidentes_alta_velocidad_portada.png"
 cifraDestacada: "47,6 %"

@@ -2,6 +2,7 @@
 titulo: 'Ningún lugar del cielo está a salvo de una explosión cósmica'
 descripcion: 'Un análisis de 4.408 estallidos de rayos gamma muestra por qué cualquier dirección puede encender la próxima alarma.'
 tema: 'CIENCIA'
+categoriaClub: ciencia
 fecha: 2026-10-30
 imagenPortada: '/imagenes/estallidos_rayos_gamma_portada.png'
 cifraDestacada: '238'

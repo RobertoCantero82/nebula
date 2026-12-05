@@ -3,6 +3,7 @@ imagenPortada: "/imagenes/tecnologias_cine_portada-v2.png"
 titulo: "El cine que inventó el futuro: de 'Planeta prohibido' a 'Her'"
 descripcion: "Un análisis de 100 tecnologías imaginadas por 27 películas revela qué predicciones llegaron a la vida real, cuáles siguen en el laboratorio y dónde el cine continúa décadas por delante."
 tema: "CINE"
+categoriaClub: extra
 fecha: 2026-09-28
 cifraDestacada: "77%"
 etiquetaCifra: "de las tecnologías analizadas ha alcanzado al menos la fase de prototipo"

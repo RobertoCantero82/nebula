@@ -3,6 +3,7 @@ imagenPortada: "/imagenes/cocodrilo_egipto_portada.png"
 titulo: "El cocodrilo que convirtió la Esfinge en una máquina del tiempo"
 descripcion: "Un fósil reclasificado un siglo después revela que la piedra de Guiza nació cuando el norte de Egipto estaba bajo un mar tropical."
 tema: "CIENCIA"
+categoriaClub: ciencia
 fecha: 2026-10-14
 cifraDestacada: "10.000 veces"
 etiquetaCifra: "más antiguo que la Esfinge"

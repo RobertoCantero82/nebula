@@ -2,6 +2,7 @@
 titulo: "California tiene miles de insectos que la ciencia reconoce, pero no sabe cómo llamar"
 descripcion: "El índice de anonimato creado por Nebula revela que el 93 % de los grupos genéticos no está identificado hasta la especie."
 tema: "BIODIVERSIDAD"
+categoriaClub: ciencia
 fecha: 2026-11-13
 cifraDestacada: "93 de cada 100"
 etiquetaCifra: "grupos genéticos no tienen identificación de especie"

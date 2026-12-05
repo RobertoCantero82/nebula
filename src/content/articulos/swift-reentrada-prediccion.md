@@ -2,6 +2,7 @@
 titulo: 'El satélite Swift iba a caer a la Tierra: ¿con cuánta antelación pude predecir el momento exacto?'
 descripcion: 'Reconstruí sus últimas semanas en órbita. Al principio, el modelo falló por más de cuatro días; poco antes de la reentrada, rozó el acierto.'
 tema: 'CIENCIA'
+categoriaClub: ciencia
 fecha: 2026-11-06
 imagenPortada: '/imagenes/swift_reentrada_portada.png'
 cifraDestacada: '4 minutos'

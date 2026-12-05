@@ -2,6 +2,7 @@
 titulo: "Los 10 récords NBA que el machine learning ve más cerca de romperse esta temporada: Parte II"
 descripcion: "Un triple más puede traer otro récord. Unas derrotas más, también. Diez marcas muestran las dos caras de hacer historia en la NBA."
 tema: "BALONCESTO"
+categoriaClub: extra
 fecha: 2026-10-19T08:00:00+02:00
 imagenPortada: "/imagenes/records_nba_segunda_parte_portada.png"
 cifraDestacada: "71 derrotas"

@@ -2,6 +2,7 @@
 titulo: "A 'La bola negra' le basta repetir su peor fin de semana para ser la película más taquillera de 2026 en España"
 descripcion: "Lleva siete semanas como número uno y acumula 38,5 millones de euros en los cines españoles. Los datos indican que todavía no ha tocado techo."
 tema: "CINE"
+categoriaClub: extra
 fecha: 2026-11-10
 imagenPortada: "/imagenes/la_bola_negra_taquilla_portada.png"
 cifraDestacada: "40,1 M€"

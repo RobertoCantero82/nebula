@@ -2,6 +2,7 @@
 titulo: 'Voyager 1 está a casi un día luz. ¿Por qué a veces tarda menos en contestar?'
 descripcion: 'La sonda se aleja del Sol, pero durante parte de 2026 se acercó a la Tierra. Los datos de NASA explican esa aparente contradicción.'
 tema: 'CIENCIA'
+categoriaClub: ciencia
 fecha: 2026-10-22
 imagenPortada: '/imagenes/voyager_tiempo_portada.png'
 cifraDestacada: '47 h 52 min'

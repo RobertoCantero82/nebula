@@ -3,6 +3,7 @@ imagenPortada: "/imagenes/google_datos_portada.png"
 titulo: "Google ya ha puesto su IA en órbita. Ahora viene la parte casi imposible con SpaceX"
 descripcion: "Project Suncatcher ya ha enviado una TPU a órbita, pero convertir el experimento en un centro de datos exige una cadencia de Starship difícil de imaginar."
 tema: "TECNOLOGÍA"
+categoriaClub: tecnologia
 fecha: 2026-10-02
 cifraDestacada: "1.800 vuelos"
 etiquetaCifra: "de Starship durante una década para acercar el lanzamiento a 200 dólares por kilogramo"

@@ -2,6 +2,7 @@
 titulo: "El Tesla Roadster ya ha volado. Estas son las cifras que explican la locura"
 descripcion: "La versión más extrema recurre a diez propulsores, supera 4,6 g de aceleración y no está aprobada para circular por vías públicas."
 tema: "TECNOLOGÍA"
+categoriaClub: tecnologia
 fecha: 2026-10-16T09:00:00+02:00
 imagenPortada: "/imagenes/tesla_roadster_datos_portada.png"
 cifraDestacada: "7,9 metros"

@@ -2,6 +2,7 @@
 titulo: "El mapa de secretos de 'Vengadores: Doomsday': sigue las pistas del nuevo tráiler"
 descripcion: "Un recorrido por los detalles y las teorías del avance, con sus fuentes y las preguntas que siguen abiertas."
 tema: "CINE"
+categoriaClub: extra
 fecha: 2026-11-24T15:00:00+01:00
 imagenPortada: "/imagenes/doomsday_mapa_portada.png"
 cifraDestacada: "24 pistas"

@@ -2,6 +2,7 @@
 titulo: '"Los móviles de ahora no aguantan nada": ¿seguro que antes duraban más?'
 descripcion: 'El Nokia 3310 entra en el debate. Comparo doce smartphones de una década y separo autonomía, desgaste y reparación.'
 tema: 'TECNOLOGÍA'
+categoriaClub: tecnologia
 fecha: 2026-10-20
 imagenPortada: '/imagenes/moviles_resistencia_portada.png'
 cifraDestacada: '+128 %'

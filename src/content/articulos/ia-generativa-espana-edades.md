@@ -2,6 +2,7 @@
 titulo: "He analizado quién usa la inteligencia artificial en España y los datos cuentan historias muy diferentes"
 descripcion: "La inteligencia artificial ya forma parte de la vida de millones de personas en España. Los datos del INE revelan que la edad cambia quién la utiliza y para qué."
 tema: "TECNOLOGÍA"
+categoriaClub: tecnologia
 fecha: 2026-12-03T15:00:00+01:00
 imagenPortada: "/imagenes/ia-generativa-espana-portada.png"
 cifraDestacada: "63,8 puntos"

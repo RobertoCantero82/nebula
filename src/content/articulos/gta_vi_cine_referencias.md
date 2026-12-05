@@ -2,6 +2,7 @@
 titulo: "GTA VI tiene una videoteca oculta: he seguido 38 pistas de cine y series"
 descripcion: "De la pareja de 'Bonnie y Clyde' al coche de 'A todo gas': un catálogo para explorar qué reconoce Rockstar y qué están interpretando medios y jugadores."
 tema: "CINE"
+categoriaClub: extra
 fecha: 2026-11-26T15:00:00+01:00
 imagenPortada: "/imagenes/gta_vi_cine_portada.png"
 cifraDestacada: "38"

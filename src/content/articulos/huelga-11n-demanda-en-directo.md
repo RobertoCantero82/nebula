@@ -2,6 +2,7 @@
 titulo: "¿Se paró España? La curva eléctrica mide el impacto de la huelga del 11N"
 descripcion: "La demanda de electricidad permite observar cuánto se separó la actividad real de una jornada normal."
 tema: "TECNOLOGÍA"
+categoriaClub: tecnologia
 fecha: 2026-11-11
 imagenPortada: "/imagenes/huelga_11n_demanda_portada.png"
 cifraDestacada: "−3,75 %"

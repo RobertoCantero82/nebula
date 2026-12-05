@@ -2,6 +2,7 @@
 titulo: "¿Cuánto durará la fiebre de GTA VI? He intentado predecirlo con 28 videojuegos"
 descripcion: "La atención ya está cayendo. Un modelo experimental anticipa cuánto podría quedar en diciembre y deja una previsión que podremos comprobar."
 tema: "TECNOLOGÍA"
+categoriaClub: tecnologia
 fecha: 2026-11-23T15:00:00+01:00
 imagenPortada: "/imagenes/gta_vi_fiebre_portada.png"
 cifraDestacada: "12 %"

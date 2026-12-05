@@ -3,6 +3,7 @@ imagenPortada: "/imagenes/apuestas_nba_beasley_portada.png"
 titulo: "¿Se puede reconocer un partido amañado de la NBA mirando sus estadísticas?"
 descripcion: "Cuatro encuentros de Malik Beasley están bajo sospecha. Los números cuentan una historia mucho menos evidente de lo esperado."
 tema: "BALONCESTO"
+categoriaClub: extra
 fecha: 2026-10-28
 cifraDestacada: "1 rebote"
 etiquetaCifra: "separó una apuesta ganadora de una perdedora"

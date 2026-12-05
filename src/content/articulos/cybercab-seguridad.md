@@ -2,6 +2,7 @@
 titulo: "¿El taxi sin conductor de Tesla conduce mejor o se enfrenta a menos dificultades?"
 descripcion: "Los accidentes del Cybercab parecen ofrecer una respuesta. Al mirar dónde ocurren y a qué velocidad, la comparación se complica."
 tema: "TECNOLOGÍA"
+categoriaClub: tecnologia
 fecha: 2026-11-18T14:00:00+01:00
 imagenPortada: "/imagenes/cybercab_seguridad_portada.png"
 cifraDestacada: "8 accidentes"

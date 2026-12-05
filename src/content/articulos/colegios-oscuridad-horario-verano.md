@@ -2,6 +2,7 @@
 titulo: '¿Te gusta el horario de verano? Hay 83 mañanas que pueden hacerte cambiar de opinión'
 descripcion: 'La tarde ganaría una hora de luz, pero mantenerla durante el invierno extendería las salidas antes del amanecer a toda España.'
 tema: 'SOCIEDAD'
+categoriaClub: extra
 fecha: 2026-11-04
 imagenPortada: '/imagenes/colegios_oscuridad_horario_verano_portada.png'
 cifraDestacada: '6,2 millones de menores'

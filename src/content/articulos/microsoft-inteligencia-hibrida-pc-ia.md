@@ -2,6 +2,7 @@
 titulo: "Microsoft quiere ejecutar la IA en tu ordenador. El problema es el ordenador"
 descripcion: "Los AI PC se multiplican, pero muchos no alcanzan el nivel exigido por Copilot+. Analizamos las cifras detrás de la nueva estrategia de Windows."
 tema: "INTELIGENCIA ARTIFICIAL"
+categoriaClub: tecnologia
 fecha: 2026-10-08T09:00:00+02:00
 imagenPortada: "/imagenes/microsoft_inteligencia_hibrida_portada.png"
 cifraDestacada: "91%"

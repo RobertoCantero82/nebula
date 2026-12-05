@@ -2,6 +2,7 @@
 titulo: "El mejor coche eléctrico no existe: 36 modelos para encontrar el que encaja en tu vida"
 descripcion: "Precio, familia, parejas y tecnología: una comparación de 36 eléctricos con las nuevas marcas chinas en España, sin mezclar versiones ni ayudas."
 tema: "TECNOLOGÍA"
+categoriaClub: tecnologia
 fecha: 2026-10-07T09:00:00+02:00
 imagenPortada: "/imagenes/electricos_portada.png"
 cifraDestacada: "36"

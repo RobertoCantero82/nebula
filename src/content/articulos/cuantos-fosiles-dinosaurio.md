@@ -2,6 +2,7 @@
 titulo: "Creemos saber cómo eran los dinosaurios, pero sus fósiles cuentan una historia que sorprende"
 descripcion: "He analizado los restos de 401 especies: en la mitad apenas se conserva una quinta parte del esqueleto o menos. Explora qué hay detrás de su reconstrucción."
 tema: "CIENCIA"
+categoriaClub: ciencia
 fecha: 2026-11-30T15:00:00+01:00
 imagenPortada: "/imagenes/cuantos_fosiles_dinosaurio_portada.png"
 cifraDestacada: "0,57 %"

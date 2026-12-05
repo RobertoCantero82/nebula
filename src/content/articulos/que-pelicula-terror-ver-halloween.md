@@ -2,6 +2,7 @@
 titulo: "¿Qué película de terror deberías ver este Halloween?"
 descripcion: "Este recomendador contiene decenas de películas y tiene en cuenta tus gustos y el tiempo que tienes."
 tema: "CINE"
+categoriaClub: extra
 fecha: 2026-10-26T00:00:00+01:00
 imagenPortada: "/imagenes/halloween_cine_portada.png"
 cifraDestacada: "120"

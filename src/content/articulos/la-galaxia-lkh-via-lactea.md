@@ -3,6 +3,7 @@ imagenPortada: "/imagenes/galaxia_lkh_portada.png"
 titulo: "La galaxia desaparecida que ayudó a construir la Vía Láctea"
 descripcion: "Antiguos grupos de estrellas ayudan a reconstruir cómo la Vía Láctea creció al absorber otra galaxia."
 tema: "CIENCIA"
+categoriaClub: ciencia
 fecha: 2026-09-30
 cifraDestacada: "11.800 millones"
 etiquetaCifra: "de años desde la fusión de la Vía Láctea con la galaxia LKH"

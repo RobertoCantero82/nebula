@@ -3,6 +3,7 @@ imagenPortada: "/imagenes/edad_adn_portada_v3.png"
 titulo: "¿Puede el ADN decir cuántos años tienes? Entrené un modelo para comprobarlo"
 descripcion: "Lo puse a prueba con muestras de sangre de 127 personas que no había utilizado para entrenarlo. Sus errores cuentan algo que la precisión media esconde."
 tema: "CIENCIA"
+categoriaClub: ciencia
 fecha: 2026-10-23
 cifraDestacada: "127 personas"
 etiquetaCifra: "en la prueba final de predicción de edad"

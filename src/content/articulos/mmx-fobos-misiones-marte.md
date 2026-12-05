@@ -2,6 +2,7 @@
 titulo: 'Hemos llegado al suelo de Marte. ¿Por qué sus lunas siguen pendientes?'
 descripcion: 'La misión japonesa MMX viaja hacia Fobos. Repaso 49 campañas para entender qué hemos aprendido a conseguir y qué sigue sin estrenarse.'
 tema: 'CIENCIA'
+categoriaClub: ciencia
 fecha: 2026-10-21
 imagenPortada: '/imagenes/mmx_fobos_portada.png'
 cifraDestacada: '7 de 9'

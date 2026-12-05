@@ -2,6 +2,7 @@
 titulo: "Tesla promete fábricas de robots y taxis autónomos: ¿cuánto sabemos de lo que ya produce?"
 descripcion: "He revisado cuatro informes de Tesla para separar sus planes para el Cybercab y Optimus de la producción que la empresa permite comprobar."
 tema: "TECNOLOGÍA"
+categoriaClub: tecnologia
 fecha: 2026-12-04T15:00:00+01:00
 imagenPortada: "/imagenes/tesla-promesas-produccion-portada.png"
 cifraDestacada: ">125.000"

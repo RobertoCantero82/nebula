@@ -2,6 +2,7 @@
 titulo: "Valencia tenía mapas de inundación: la mitad de las viviendas afectadas quedó fuera"
 descripcion: "La cifra provincial oculta dos realidades opuestas: municipios casi enteros dentro del riesgo previsto y otros que apenas aparecían."
 tema: "SOCIEDAD"
+categoriaClub: extra
 fecha: 2026-11-09
 imagenPortada: "/imagenes/valencia_mapas_inundacion_portada.png"
 cifraDestacada: "51,1 %"

@@ -2,6 +2,7 @@
 titulo: "¿Y si James Bond fuese un pésimo espía?"
 descripcion: "Salvar el mundo no siempre significa controlar la situación. El historial de 007 deja una contradicción que sus victorias suelen ocultar."
 tema: "CINE"
+categoriaClub: extra
 fecha: 2026-11-17
 imagenPortada: "/imagenes/james_bond_pesimo_espia_portada.png"
 cifraDestacada: "23 de 25"

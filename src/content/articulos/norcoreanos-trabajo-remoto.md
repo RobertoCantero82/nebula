@@ -2,6 +2,7 @@
 titulo: "El negocio norcoreano que se escondía detrás de un empleo remoto"
 descripcion: "Nombres prestados, portátiles y empresas que no sabían a quién contrataban."
 tema: "TECNOLOGÍA"
+categoriaClub: tecnologia
 fecha: 2026-10-15T09:00:00+02:00
 imagenPortada: "/imagenes/norcoreanos_portada.png"
 cifraDestacada: "3"

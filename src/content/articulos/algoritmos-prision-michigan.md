@@ -3,6 +3,7 @@ imagenPortada: "/imagenes/algoritmos_prision_portada.png"
 titulo: "Michigan promete predecir mejor la violencia en prisión. El 30 % que anuncia es imposible de comprobar"
 descripcion: "El nuevo sistema decidirá niveles de seguridad sin que se conozcan su métrica ni el reparto de sus errores."
 tema: "INTELIGENCIA ARTIFICIAL"
+categoriaClub: tecnologia
 fecha: 2026-11-02
 cifraDestacada: "1.018"
 etiquetaCifra: "personas señaladas como peligrosas que no reincidieron"

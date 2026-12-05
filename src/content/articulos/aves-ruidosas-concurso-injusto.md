@@ -3,6 +3,7 @@ imagenPortada: "/imagenes/aves_ruidosas_portada.png"
 titulo: "El concurso para encontrar el ave más ruidosa tenía una regla injusta"
 descripcion: "Tres aves parecían disputarse el récord mundial. Al darles las mismas oportunidades, la campeona cambió."
 tema: "CIENCIA"
+categoriaClub: ciencia
 fecha: 2026-10-13
 cifraDestacada: "7.724"
 etiquetaCifra: "intentos tuvo la primera ganadora"

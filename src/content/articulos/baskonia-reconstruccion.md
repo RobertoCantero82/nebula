@@ -2,6 +2,7 @@
 titulo: "Las reconstrucciones en el Baskonia se suceden cada verano, pero ¿son el verdadero problema de su inconsistencia en Euroliga?"
 descripcion: "Diez temporadas de Euroliga permiten medir cuánto talento pierde Baskonia cada verano y si esa rotación explica realmente sus resultados."
 tema: "BALONCESTO"
+categoriaClub: extra
 fecha: 2026-09-18
 imagenPortada: "/imagenes/baskonia_portada.png"
 cifraDestacada: "51,3%"

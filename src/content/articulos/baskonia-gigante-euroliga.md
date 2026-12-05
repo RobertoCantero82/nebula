@@ -2,6 +2,7 @@
 titulo: "Baskonia ya ha vuelto de sitios peores: 26 temporadas de datos contra el pesimismo del mal inicio de la temporada 26/27 en Euroliga"
 descripcion: "176 precedentes de la era moderna permiten medir la grandeza europea del Baskonia y cuánto significa realmente un mal comienzo."
 tema: "BALONCESTO"
+categoriaClub: extra
 fecha: 2026-10-06T09:00:00+02:00
 imagenPortada: "/imagenes/baskonia_historia_portada.png"
 cifraDestacada: "368"

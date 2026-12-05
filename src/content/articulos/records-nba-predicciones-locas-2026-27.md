@@ -3,6 +3,7 @@ imagenPortada: "/imagenes/records_nba_portada.png"
 titulo: "Los 10 récords NBA que el machine learning ve más cerca de romperse esta temporada: Parte I"
 descripcion: "Un modelo ha rastreado 90 récords de franquicia y señala cuáles pueden caer esta temporada: algunos parecen imposibles, pero los datos dicen lo contrario."
 tema: "BALONCESTO"
+categoriaClub: extra
 fecha: 2026-10-05T10:00:00+02:00
 cifraDestacada: "90"
 etiquetaCifra: "récords de franquicia analizados entre jugadores y equipos"

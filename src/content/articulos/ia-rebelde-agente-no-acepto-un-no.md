@@ -3,6 +3,7 @@ imagenPortada: "/imagenes/ia_rebelde_portada.png"
 titulo: "Ni consciente ni rebelde: anatomía del incidente de IA en Australia"
 descripcion: "Los titulares hablaron de una IA fuera de control. Los datos revelan un agente que siguió obedeciendo su objetivo mientras ignoraba los límites."
 tema: "INTELIGENCIA ARTIFICIAL"
+categoriaClub: tecnologia
 fecha: 2026-10-01
 cifraDestacada: "84 días"
 etiquetaCifra: "entre el acceso no autorizado y la primera notificación a Australia"
