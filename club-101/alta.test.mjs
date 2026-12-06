@@ -293,3 +293,30 @@ test('un lote cuyo contenido ya no existe queda para revisión sin enviar', asyn
   assert.equal(await enviarLote({ db, lote, contenido: [], origenServicio: 'https://club.example', enviar: async () => { throw new Error('No debe enviar'); }, ahora }), 'incierta');
   assert.equal(db.sqlite.prepare('SELECT estado FROM entregas WHERE lote_id = ?').get(lote).estado, 'incierta');
 });
+
+
+test('la tarea programada selecciona nuevas publicaciones elegidas y no las duplica', async () => {
+  const db = baseDePrueba();
+  const alta = await solicitarAlta({ db, correo: 'lector@example.org', preferencias: ['actualidad:ciencia'], frecuencia: 'publicacion', ahora: new Date('2026-01-02T09:00:00Z') });
+  await confirmarAlta({ db, token: alta.token, ahora: new Date('2026-01-02T09:00:00Z') });
+  const contenido = [
+    { id: 'actualidad/elegida', seccion: 'actualidad', categoria: 'ciencia', titulo: 'Noticia elegida', url: 'https://diarionebula.es/actualidad/elegida/', publicado: '2026-01-02T10:00:00Z' },
+    { id: 'actualidad/otra', seccion: 'actualidad', categoria: 'extra', titulo: 'Otra noticia', url: 'https://diarionebula.es/actualidad/otra/', publicado: '2026-01-02T10:00:00Z' },
+    { id: 'actualidad/antigua', seccion: 'actualidad', categoria: 'ciencia', titulo: 'Anterior al alta', url: 'https://diarionebula.es/actualidad/antigua/', publicado: '2026-01-02T08:00:00Z' },
+  ];
+  const fetchOriginal = globalThis.fetch;
+  const enviados = [];
+  globalThis.fetch = async (url, opciones) => {
+    if (url === 'https://diarionebula.es/club-101/contenido.json') return Response.json({ contenido });
+    if (url === 'https://api.brevo.com/v3/smtp/email') { enviados.push(JSON.parse(opciones.body)); return Response.json({ messageId: 'prueba' }); }
+    throw new Error('Solicitud externa inesperada');
+  };
+  try {
+    const env = { DB: db, ENVIOS_ACTIVOS: 'true', ORIGEN_SERVICIO: 'https://club.example', BREVO_API_KEY: 'prueba' };
+    for (let minuto = 0; minuto < 5; minuto++) await worker.scheduled({ scheduledTime: Date.parse('2026-01-02T11:00:00Z') + minuto * 300000 }, env);
+    assert.equal(enviados.length, 1);
+    assert.match(enviados[0].htmlContent, /Noticia elegida/);
+    assert.doesNotMatch(enviados[0].htmlContent, /Otra noticia|Anterior al alta/);
+    assert.equal(db.sqlite.prepare("SELECT COUNT(*) AS n FROM entregas WHERE estado = 'enviada'").get().n, 1);
+  } finally { globalThis.fetch = fetchOriginal; }
+});
