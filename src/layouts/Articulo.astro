@@ -1,7 +1,6 @@
 ---
 import '../styles/global.css';
 import Seo from '../components/Seo.astro';
-import AutorPerfil from '../components/AutorPerfil.astro';
 import ArticulosRelacionados from '../components/ArticulosRelacionados.astro';
 import ReconocimientoEditorial from '../components/ReconocimientoEditorial.astro';
 import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
@@ -85,6 +84,7 @@ const datosEstructurados = {
         <p class="articulo-ceja">{serie === 'trama' ? 'CINE | TRAMA' : tema}</p>
         <h1>{titulo}</h1>
         {descripcion && <p class="descripcion-articulo">{descripcion}</p>}
+        <p class="articulo-firma">Por <a href="/trabaja-conmigo/">Roberto Cantero</a></p>
         {cifraDestacada && <div class="articulo-cifra">
           <p class="articulo-cifra-valor">{cifraDestacada}</p>
           {etiquetaCifra && <p class="articulo-cifra-etiqueta">{etiquetaCifra}</p>}
@@ -127,7 +127,6 @@ const datosEstructurados = {
 
         <CompartirCosme />
 
-        <AutorPerfil />
       </div>
 
       <ArticulosRelacionados articulos={relacionados} />
@@ -153,6 +152,10 @@ const datosEstructurados = {
   .articulo-cifra-valor { margin:0; color:#1b1836; font:600 1rem/1.35 var(--font-mono); }
   .articulo-cifra-etiqueta { margin:.15rem 0 0; color:#454252; font: .7rem/1.4 var(--font-body); }
   .articulo-ceja { color:#355bc2; font:600 12px var(--font-mono); letter-spacing:.12em; text-transform:uppercase; text-align:center; margin:0 0 1.1rem; }
+  .articulo-firma { margin:0 auto 1.25rem; color:#1b1836; font:600 .85rem/1.5 var(--font-body); text-align:center; }
+  .articulo-firma a { color:#3558bd; text-decoration:none; text-underline-offset:4px; }
+  .articulo-firma a:hover, .articulo-firma a:focus-visible { text-decoration:underline; }
+  .articulo-firma a:focus-visible { outline:2px solid #3558bd; outline-offset:4px; }
   .articulo-principal { padding-bottom:3rem; }
   .contenido-articulo { max-width:none; }
   .articulo-seccion { background:#f7f5f0; padding:clamp(3rem,6vw,4.75rem) 1.5rem; }
@@ -160,6 +163,7 @@ const datosEstructurados = {
   .articulo-seccion-interior { max-width:980px; margin:auto; }
   .articulo-seccion-interior > :global(h2) { text-align:center; font-size:clamp(1.9rem,3.2vw,3.15rem); line-height:1.08; letter-spacing:-.04em; margin:0 auto 1.75rem; }
   .articulo-seccion-interior > :global(p) { max-width:760px; margin:1.15rem auto; text-align:justify; hyphens:auto; }
+  .articulo-seccion-interior > p.articulo-ceja { text-align:center; margin:0 auto 1.1rem; }
   /* El contenido visual comparte la misma columna de lectura, también en gráficos con estilos propios. */
   .articulo-seccion-interior > :global(:is(figure, section, div, svg, table, canvas, details)) { box-sizing:border-box; max-width:760px !important; margin-left:auto !important; margin-right:auto !important; }
   .articulo-seccion-interior :global(div:has(iframe[src*="youtube"])), .articulo-seccion-interior :global(figure:has(iframe[src*="youtube"])), .articulo-seccion-interior :global(p:has(iframe[src*="youtube"])), .articulo-seccion-interior :global(div:has(iframe[src*="vimeo"])), .articulo-seccion-interior :global(figure:has(iframe[src*="vimeo"])), .articulo-seccion-interior :global(div:has(video)), .articulo-seccion-interior :global(figure:has(video)) { max-width:760px !important; margin-left:auto !important; margin-right:auto !important; }
