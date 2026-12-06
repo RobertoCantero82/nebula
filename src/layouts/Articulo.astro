@@ -206,8 +206,9 @@ const copiarEnlace = async () => {
   .articulo-seccion-interior { max-width:980px; margin:auto; }
   .articulo-seccion-interior > :global(h2) { text-align:center; font-size:clamp(1.9rem,3.2vw,3.15rem); line-height:1.08; letter-spacing:-.04em; margin:0 auto 1.75rem; }
   .articulo-seccion-interior > :global(p) { max-width:760px; margin:1.15rem auto; text-align:justify; hyphens:auto; }
-  .articulo-seccion-interior > :global(div:has(iframe)), .articulo-seccion-interior > :global(figure:has(iframe)), .articulo-seccion-interior > :global(figure:has(video)) { max-width:760px !important; margin-left:auto !important; margin-right:auto !important; }
-  .articulo-seccion-interior :global(video) { display:block; max-width:100%; height:auto; margin-left:auto; margin-right:auto; }
+  .articulo-seccion-interior :global(div:has(iframe[src*="youtube"])), .articulo-seccion-interior :global(figure:has(iframe[src*="youtube"])), .articulo-seccion-interior :global(p:has(iframe[src*="youtube"])), .articulo-seccion-interior :global(div:has(iframe[src*="vimeo"])), .articulo-seccion-interior :global(figure:has(iframe[src*="vimeo"])), .articulo-seccion-interior :global(div:has(video)), .articulo-seccion-interior :global(figure:has(video)) { max-width:760px !important; margin-left:auto !important; margin-right:auto !important; }
+  .articulo-seccion-interior :global(iframe[src*="youtube"]), .articulo-seccion-interior :global(iframe[src*="vimeo"]) { max-width:min(100%,760px); }
+  .articulo-seccion-interior :global(video) { display:block; max-width:min(100%,760px); height:auto; margin-left:auto; margin-right:auto; }
   .articulo-seccion-interior > :global(h3), .articulo-seccion-interior > :global(h4) { max-width:760px; margin-left:auto; margin-right:auto; }
   .contenido-articulo > details, .compartir-articulo, .contenido-articulo > :global(.autor-perfil), .articulo-principal > :global(.relacionados) { max-width:980px; margin-left:auto; margin-right:auto; }
   @media(max-width:720px) { .articulo-portada { min-height:65svh; } .articulo-portada h1 { font-size:clamp(2.35rem,9vw,3.5rem); } }

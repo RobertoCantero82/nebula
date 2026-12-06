@@ -124,8 +124,9 @@ const instante = fechaPublicacion(pieza.data).getTime();
   p,li { font-size:clamp(1.125rem,1.6vw,1.35rem); line-height:1.75; }
   .guia-ampliacion :global(p),.guia-ampliacion :global(li) { font-size:clamp(1.125rem,1.6vw,1.35rem); line-height:1.75; }
   .guia-ampliacion :global(a:focus-visible) { outline:3px solid #446ddf; outline-offset:4px; }
-  .guia-ampliacion :global(div:has(iframe)), .guia-ampliacion :global(figure:has(iframe)), .guia-ampliacion :global(figure:has(video)) { max-width:760px; margin-left:auto !important; margin-right:auto !important; }
-  .guia-ampliacion :global(video), .guia-pasos :global(video) { display:block; max-width:100%; height:auto; margin-left:auto; margin-right:auto; }
+  .guia-interior :global(div:has(iframe[src*="youtube"])), .guia-interior :global(figure:has(iframe[src*="youtube"])), .guia-interior :global(p:has(iframe[src*="youtube"])), .guia-interior :global(div:has(iframe[src*="vimeo"])), .guia-interior :global(figure:has(iframe[src*="vimeo"])), .guia-interior :global(div:has(video)), .guia-interior :global(figure:has(video)) { max-width:760px; margin-left:auto !important; margin-right:auto !important; }
+  .guia-interior :global(iframe[src*="youtube"]), .guia-interior :global(iframe[src*="vimeo"]) { max-width:min(100%,760px); }
+  .guia-interior :global(video) { display:block; max-width:min(100%,760px); height:auto; margin-left:auto; margin-right:auto; }
   .guia-antes { padding:1.75rem 0; }
   .guia-antes ul { padding-left:1.25rem; margin-bottom:0; }
   .guia-pasos { list-style:none; padding:0; margin:0; }
