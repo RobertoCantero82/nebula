@@ -84,6 +84,10 @@ const datosEstructurados = {
         <p class="articulo-ceja">{serie === 'trama' ? 'CINE | TRAMA' : tema}</p>
         <h1>{titulo}</h1>
         {descripcion && <p class="descripcion-articulo">{descripcion}</p>}
+        {cifraDestacada && <div class="articulo-cifra">
+          <p class="articulo-cifra-valor">{cifraDestacada}</p>
+          {etiquetaCifra && <p class="articulo-cifra-etiqueta">{etiquetaCifra}</p>}
+        </div>}
       </div>
     </header>
     <main class="articulo-principal">
@@ -94,15 +98,6 @@ const datosEstructurados = {
             detalle={reconocimiento.detalle}
             compacto
           />
-        )}
-
-        {cifraDestacada && (
-          <div style="text-align: center; margin-bottom: 24px;">
-            <div style="background: white; border: 1px solid var(--color-border); border-radius: 8px; padding: 14px 18px; display: inline-block;">
-              <p style="font-family: var(--font-mono); font-size: 20px; margin: 0; color: var(--color-ink);">{cifraDestacada}</p>
-              <p style="font-size: 11px; color: var(--color-secondary-text); margin: 2px 0 0;">{etiquetaCifra}</p>
-            </div>
-          </div>
         )}
 
         <article class="cuerpo-articulo">
@@ -200,6 +195,9 @@ const copiarEnlace = async () => {
   .articulo-portada-fondo::after { content:''; position:absolute; inset:0; background:rgba(247,245,240,.72); }
   .articulo-portada-contenido { max-width:900px; }
   .articulo-portada h1 { font-size:clamp(2.4rem,4.6vw,4.6rem); line-height:1.04; letter-spacing:-.04em; margin:0 auto 1.5rem; }
+  .articulo-cifra { display:inline-block; max-width:min(100%, 26rem); margin:0 auto; padding:.55rem .9rem; border:1px solid rgba(27,24,54,.18); border-radius:8px; background:rgba(255,255,255,.82); }
+  .articulo-cifra-valor { margin:0; color:#1b1836; font:600 1rem/1.35 var(--font-mono); }
+  .articulo-cifra-etiqueta { margin:.15rem 0 0; color:#454252; font: .7rem/1.4 var(--font-body); }
   .articulo-ceja { color:#355bc2; font:600 12px var(--font-mono); letter-spacing:.12em; text-transform:uppercase; text-align:center; margin:0 0 1.1rem; }
   .articulo-principal { padding-bottom:3rem; }
   .contenido-articulo { max-width:none; }
@@ -208,6 +206,8 @@ const copiarEnlace = async () => {
   .articulo-seccion-interior { max-width:980px; margin:auto; }
   .articulo-seccion-interior > :global(h2) { text-align:center; font-size:clamp(1.9rem,3.2vw,3.15rem); line-height:1.08; letter-spacing:-.04em; margin:0 auto 1.75rem; }
   .articulo-seccion-interior > :global(p) { max-width:760px; margin:1.15rem auto; text-align:justify; hyphens:auto; }
+  .articulo-seccion-interior > :global(div:has(iframe)), .articulo-seccion-interior > :global(figure:has(iframe)), .articulo-seccion-interior > :global(figure:has(video)) { max-width:760px !important; margin-left:auto !important; margin-right:auto !important; }
+  .articulo-seccion-interior :global(video) { display:block; max-width:100%; height:auto; margin-left:auto; margin-right:auto; }
   .articulo-seccion-interior > :global(h3), .articulo-seccion-interior > :global(h4) { max-width:760px; margin-left:auto; margin-right:auto; }
   .contenido-articulo > details, .compartir-articulo, .contenido-articulo > :global(.autor-perfil), .articulo-principal > :global(.relacionados) { max-width:980px; margin-left:auto; margin-right:auto; }
   @media(max-width:720px) { .articulo-portada { min-height:65svh; } .articulo-portada h1 { font-size:clamp(2.35rem,9vw,3.5rem); } }
