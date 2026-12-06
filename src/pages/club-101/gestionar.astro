@@ -1,0 +1,47 @@
+---
+import '../../styles/global.css';
+import Cabecera from '../../components/Cabecera.astro';
+import Seo from '../../components/Seo.astro';
+import CloudflareAnalytics from '../../components/CloudflareAnalytics.astro';
+
+const api = import.meta.env.PUBLIC_CLUB_101_API || '';
+const siteKey = import.meta.env.PUBLIC_CLUB_101_TURNSTILE_SITE_KEY || '0x4AAAAAAGg9paxvmct11gkY';
+const activo = import.meta.env.PUBLIC_CLUB_101_ACTIVO === 'true' && /^https:\/\/[a-z0-9.-]+$/.test(api) && Boolean(siteKey);
+---
+<html lang="es">
+  <head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+    <Seo titulo="Gestionar Club 101 | Nebula" descripcion="Cambia tus preferencias o solicita la baja de Club 101." />
+  </head>
+  <body>
+    <Cabecera />
+    <main class="contenedor gestionar">
+      <p class="etiqueta">CLUB 101</p>
+      <h1>Tu suscripción, a tu manera</h1>
+      <p>Escribe el correo con el que te apuntaste. Te enviaremos un enlace para cambiar tus preferencias o darte de baja.</p>
+      {!activo && <p class="aviso">Club 101 todavía está en preparación. Esta opción estará disponible cuando se active la suscripción.</p>}
+      <form method="post" action={activo ? `${api}/solicitar-baja` : undefined}>
+        <label for="correo">Correo electrónico</label>
+        <input id="correo" name="correo" type="email" autocomplete="email" required disabled={!activo} />
+        {activo && <><div class="cf-turnstile" data-sitekey={siteKey}></div><script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script></>}
+        <button type="submit" disabled={!activo}>Enviar enlace</button>
+      </form>
+      <p>También puedes escribir a <a href="mailto:club@diarionebula.es">club@diarionebula.es</a>.</p>
+    </main>
+    <CloudflareAnalytics />
+  </body>
+</html>
+<style>
+  .gestionar { max-width: 760px; padding-top: clamp(2rem, 5vw, 4rem); padding-bottom: 5rem; }
+  .etiqueta { font: 700 .75rem var(--font-mono); color: #3558bd; }
+  h1 { font-size: clamp(2.3rem, 5vw, 4rem); line-height: 1.05; }
+  p { line-height: 1.6; }
+  .aviso { color: #3558bd; font-weight: 700; }
+  form { display: grid; gap: .75rem; max-width: 28rem; margin: 2rem 0; }
+  label { font-weight: 700; }
+  input, button { font: inherit; padding: .8rem; border-radius: 6px; }
+  input { border: 1px solid #bbc1d0; }
+  button { width: fit-content; border: 0; background: #3558bd; color: white; font-weight: 700; }
+  button:disabled { background: #d3d5de; color: #4a4e60; }
+  a { text-underline-offset: .2em; }
+</style>

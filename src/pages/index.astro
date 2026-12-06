@@ -1,12 +1,10 @@
 ---
 import { getCollection } from 'astro:content';
 import { temaPrincipal } from '../utils/temas';
-import { temas } from '../utils/temas';
 import { fechaPublicacion, estaPublicada } from '../utils/publicacion';
 import '../styles/global.css';
 import RelojActualidad from '../components/RelojActualidad.astro';
 import Cosme from '../components/Cosme.astro';
-import SaludoPortada from '../components/SaludoPortada.astro';
 import Seo from '../components/Seo.astro';
 import Cabecera from '../components/Cabecera.astro';
 import TrabajaConmigoBanner from '../components/TrabajaConmigoBanner.astro';
@@ -70,13 +68,20 @@ const seccionesActualidad = [
   { clave: 'extra', nombre: 'Extra', numero: '03' },
   { clave: 'hazlo-facil', nombre: 'Hazlo fácil', numero: '04' },
 ].map((seccion) => ({ ...seccion, pieza: actualidadHoy.filter(pieza => temaPrincipal(pieza.data) === seccion.clave).sort((a, b) => fechaPublicacion(b.data).getTime() - fechaPublicacion(a.data).getTime())[0] }));
+
 ---
 <html lang="es">
 <head><meta charset="utf-8"/><meta name="google-site-verification" content="3fyojwDNsYwGe-FEioqtgTpOwTy2bIOAhfgq3bU-s3E"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=5"/><meta name="theme-color" content="#1B1836"/><Seo titulo="Nebula | Historias contadas con datos" descripcion="Nebula une periodismo y ciencia de datos para contar historias sobre cultura, deporte, ciencia y tecnología." imagen={destacados[0]?.data.imagenPortada}/></head>
 <body>
 <Cabecera/>
 <main>
-  <SaludoPortada />
+  <aside class="club-invitacion contenedor" aria-label="Club 101">
+    <a class="club-invitacion-enlace" href="/club-101/">
+      <img src="/imagenes/cosme-club-101.png" alt="" width="72" height="72" />
+      <span class="club-invitacion-texto"><strong>Club 101</strong><span>Elige tus temas favoritos de Nebula y recíbelos en tu correo.</span></span>
+      <span class="club-invitacion-cta">Descubre el club <span aria-hidden="true">→</span></span>
+    </a>
+  </aside>
   <section class="continuo-nebula" aria-label="Titulares de Actualidad por día" data-continuo>
     <div class="continuo-marca" aria-hidden="true"><strong>ACTUALIDAD</strong></div>
     <div class="continuo-ventana">
@@ -146,34 +151,7 @@ const seccionesActualidad = [
     <div class="grid-articulos">{destacados.map((articulo) => <a class="tarjeta-articulo" href={`/articulos/${articulo.id}/`}><div class="tarjeta-imagen">{articulo.data.imagenPortada&&<img src={articulo.data.imagenPortada} alt=""/>}</div><article><div class="tarjeta-meta"><span>{articulo.data.tema}</span><time datetime={articulo.data.fecha.toISOString()}>{formatearFecha(articulo.data.fecha)}</time></div><h3>{articulo.data.titulo}</h3>{articulo.data.cifraDestacada&&<div class="tarjeta-dato"><strong>{articulo.data.cifraDestacada}</strong><span>{articulo.data.etiquetaCifra}</span></div>}</article></a>)}</div>
   </section>
   {ultimasTramas.length>0&&<section class="trama-portada contenedor" aria-labelledby="titulo-trama"><div class="cabecera-portada trama-cabecera"><h2 id="titulo-trama">Trama</h2><a href="/trama/">Ver todos los artículos <span aria-hidden="true">→</span></a></div><div class="trama-grid">{ultimasTramas.map((articulo)=><a class="tarjeta-articulo" href={`/articulos/${articulo.id}/`}><div class="tarjeta-imagen">{articulo.data.imagenPortada&&<img src={articulo.data.imagenPortada} alt="" loading="lazy"/>}</div><article><div class="tarjeta-meta"><span>TRAMA</span><time datetime={articulo.data.fecha.toISOString()}>{formatearFecha(articulo.data.fecha)}</time></div><h3>{articulo.data.titulo}</h3><p>{articulo.data.descripcion}</p></article></a>)}</div></section>}
-  <section class="club-portada contenedor" aria-labelledby="titulo-club">
-    <div class="club-tarjeta">
-      <img class="club-cosme" src="/imagenes/cosme-club-101.png" alt="" loading="lazy" />
-      <div class="club-texto">
-        <p class="club-etiqueta">Un correo a tu medida</p>
-        <h2 id="titulo-club">Club 101</h2>
-        <p>Tus temas favoritos, directamente en tu correo.</p>
-        <p class="club-estado" id="club-aviso">Estamos preparando el club. Puedes explorar las opciones; todavía no se guardan ni es posible suscribirse.</p>
-        <div class="club-opciones" aria-describedby="club-aviso">
-          <fieldset>
-            <legend>Actualidad</legend>
-            <div class="club-casillas">{temas.map(tema => <label><input type="checkbox" name="actualidad" value={tema.clave} /> {tema.nombre}</label>)}</div>
-          </fieldset>
-          <fieldset>
-            <legend>Historias con datos</legend>
-            <div class="club-casillas">{temas.filter(tema => tema.clave !== 'hazlo-facil').map(tema => <label><input type="checkbox" name="historias" value={tema.clave} /> {tema.nombre}</label>)}</div>
-          </fieldset>
-          <fieldset>
-            <legend>Más de Nebula</legend>
-            <div class="club-casillas"><label><input type="checkbox" name="secciones" value="cosme" /> Cosme</label><label><input type="checkbox" name="secciones" value="trama" /> Trama</label></div>
-          </fieldset>
-          <label class="club-correo" for="club-correo">Tu correo electrónico</label>
-          <input class="club-campo" id="club-correo" type="email" placeholder="Tu correo electrónico" disabled />
-          <button class="club-boton" type="button" disabled>Suscribirme</button>
-        </div>
-      </div>
-    </div>
-  </section>
+
 <TrabajaConmigoBanner/>
 </main>
 <footer class="pie-pagina contenedor"><p>© {new Date().getFullYear()} Nebula | Roberto Cantero</p><p>Periodismo y ciencia de datos | <a href="/privacidad/">Privacidad</a></p></footer><CloudflareAnalytics/><RelojActualidad/>
@@ -257,26 +235,7 @@ control && escuchar(control, 'click', () => {
 .trama-portada{padding-bottom:clamp(4rem,9vw,7rem);padding-top:clamp(2rem,4vw,2.5rem)}.trama-grid{display:grid;gap:clamp(1.25rem,3vw,2rem);grid-template-columns:repeat(2,minmax(0,1fr));padding-top:clamp(2rem,5vw,4rem)}.trama-grid .tarjeta-articulo p{color:var(--color-secondary-text);line-height:1.5;margin:0}@media(max-width:900px){.mvp-cancha{grid-template-columns:120px 1fr}.mvp-banderin{min-height:150px}.mvp-banderin:after{border-left-width:60px;border-right-width:60px}.mvp-reto{grid-column:1/-1}}@media(max-width:760px){.trama-grid{grid-template-columns:1fr}}@media(max-width:560px){.mvp-marca small{display:none}.mvp-cancha{grid-template-columns:1fr;padding-bottom:1.25rem}.mvp-banderin{justify-self:center;width:120px}.mvp-banderin:after{border-left-width:60px;border-right-width:60px}.mvp-presentacion{text-align:center}.mvp-reto{grid-column:auto}.mvp-opciones{grid-template-columns:1fr}}
 </style>
 
-<style>
-.club-portada { padding-bottom: clamp(3rem, 7vw, 6rem); }
-.club-tarjeta { display: grid; grid-template-columns: minmax(9rem, 14rem) minmax(0, 1fr); align-items: start; gap: clamp(1.75rem, 5vw, 4rem); padding: clamp(1.75rem, 5vw, 3.5rem); border: 1px solid #d5d9e8; border-radius: 16px; background: #f3eee4; color: #1b1836; }
-.club-cosme { display: block; width: 100%; max-width: 14rem; height: auto; }
-.club-texto { min-width: 0; max-width: 39rem; }
-.club-etiqueta { margin: 0 0 .6rem; color: #3558bd; font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
-.club-texto h2 { margin: 0 0 .65rem; font-size: clamp(2.25rem, 5vw, 3.5rem); line-height: 1; letter-spacing: -.04em; }
-.club-texto > p:not(.club-etiqueta) { margin: 0; font-size: 1.05rem; line-height: 1.6; }
-.club-texto > .club-estado { margin-top: 1.2rem; color: #3558bd; font-size: .85rem; font-weight: 700; }
-.club-opciones { margin-top: 1.25rem; font-size: .9rem; line-height: 1.5; }
-.club-opciones fieldset { border: 0; border-top: 1px solid #d5d9e8; padding: .8rem 0 0; margin: 0 0 1rem; min-width: 0; }
-.club-opciones legend, .club-correo { display: block; margin-bottom: .45rem; font-weight: 700; }
-.club-casillas { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
-.club-casillas label { display: inline-flex; align-items: center; gap: .4rem; min-height: 2.4rem; padding: .25rem .65rem; border: 1px solid #c8cee0; border-radius: 6px; background: #fffdf8; cursor: pointer; }
-.club-casillas input { accent-color: #3558bd; width: 1rem; height: 1rem; }
-.club-casillas input:focus-visible { outline: 3px solid #3558bd; outline-offset: 3px; }
-.club-campo { display: block; width: min(100%, 22rem); padding: .7rem; border: 1px solid #bbc1d0; border-radius: 6px; background: #f1f0ed; font: inherit; }
-.club-boton { margin-top: .8rem; padding: .7rem 1rem; border: 0; border-radius: 6px; background: #d3d5de; color: #4a4e60; font: inherit; font-weight: 700; }
-@media (max-width: 600px) { .club-tarjeta { grid-template-columns: 1fr; } .club-cosme { width: 9rem; } }
-</style>
+
 <style>
   .ultimos .indice-seccion, .trama-presentacion h2 { color: #446ddf; }
   .trama-portada { border-top: 0; }
@@ -622,4 +581,17 @@ control && escuchar(control, 'click', () => {
     padding: 20px 18px;
   }
 }
+</style>
+
+<style>
+.club-invitacion { padding-top: 1rem; padding-bottom: 1rem; }
+.club-invitacion-enlace { display: flex; align-items: center; gap: 1.1rem; padding: .5rem 1.25rem; border: 1px solid #d5d9e8; border-radius: 12px; background: #f3eee4; color: #1b1836; text-decoration: none; }
+.club-invitacion-enlace:hover { border-color: #3558bd; }
+.club-invitacion-enlace:focus-visible { outline: 3px solid #3558bd; outline-offset: 3px; }
+.club-invitacion-enlace img { width: 4.5rem; height: 4.5rem; object-fit: contain; flex: none; }
+.club-invitacion-texto { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; flex: 1; line-height: 1.4; }
+.club-invitacion-texto strong { font-size: 1.3rem; }
+.club-invitacion-texto span { font-size: .9rem; }
+.club-invitacion-cta { color: #3558bd; font-size: .85rem; font-weight: 700; white-space: nowrap; }
+@media (max-width: 600px) { .club-invitacion-enlace { gap: .75rem; padding: .65rem .8rem; flex-wrap: wrap; } .club-invitacion-enlace img { width: 3.5rem; height: 3.5rem; } .club-invitacion-texto { display: grid; gap: .15rem; } .club-invitacion-cta { margin-left: 4.25rem; } }
 </style>

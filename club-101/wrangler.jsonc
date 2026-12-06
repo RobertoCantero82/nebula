@@ -1,0 +1,18 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "nebula-club-101",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "preview_urls": false,
+  "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } },
+  "vars": { "ALTAS_ACTIVAS": "false", "ENVIOS_ACTIVOS": "false", "ORIGEN_SERVICIO": "https://nebula-club-101.natsurober.workers.dev" },
+  "triggers": { "crons": ["*/5 * * * *"] },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "club-101",
+      "database_id": "9e20a6e6-40db-4d79-b7dd-38efdc981d49"
+    }
+  ],
+  "secrets": { "required": ["BREVO_API_KEY", "TURNSTILE_SECRET", "BREVO_WEBHOOK_SECRET"] }
+}
