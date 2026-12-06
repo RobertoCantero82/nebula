@@ -67,7 +67,7 @@ const indiceSeguro = JSON.stringify(indiceBusqueda).replace(/</g, '\\u003c');
   <div class="cabecera-superior">
     <a class="cabecera-logo" href="/" aria-label="Ir a la portada de Nebula"><img src="/imagenes/logo-nebula-v2.png" width="172" height="57" alt="Nebula" /></a>
     {!esPortada && <p class="cabecera-ayuda">Pulsa el logo para volver a la portada</p>}
-    <time class="cabecera-reloj" data-cabecera-reloj aria-label="Fecha y hora de Madrid"></time>
+    <time class="cabecera-reloj" data-cabecera-reloj aria-label="Fecha en Madrid"></time>
   </div>
   <nav class="menu-nebula" aria-label="Navegación principal" data-menu-nebula>
     <button class="menu-disparador" type="button" aria-expanded="false" aria-controls="panel-menu-nebula" data-menu-boton><span data-menu-texto>Menú</span> <span aria-hidden="true" data-menu-icono>☰</span></button>
@@ -113,7 +113,7 @@ const indiceSeguro = JSON.stringify(indiceBusqueda).replace(/</g, '\\u003c');
   .cabecera-logo img { display:block; width:100%; height:auto; }
   .cabecera-logo:focus-visible { outline:3px solid #446ddf; outline-offset:6px; }
   .cabecera-ayuda { margin:.4rem 0 0; color:#555363; font:12px/1.5 var(--font-body); }
-  .cabecera-reloj { margin-top:.5rem; color:#555363; font:600 .68rem/1.5 var(--font-mono); text-transform:uppercase; }
+  .cabecera-reloj { margin-top:.5rem; color:#1b1836; font:600 .68rem/1.5 var(--font-mono); letter-spacing:.08em; text-transform:uppercase; }
   .menu-nebula { position:relative; width:min(100%,900px); justify-self:center; text-align:center; z-index:30; }
   .menu-disparador { appearance:none; background:none; border:0; color:#1b1836; cursor:pointer; font:600 18px/1.5 var(--font-mono); padding:.5rem 1rem; display:inline-flex; align-items:center; gap:.7rem; }
   .menu-panel { position:absolute; top:calc(100% + .6rem); left:50%; transform:translateX(-50%); width:min(680px,100%); max-height:min(65vh,560px); overflow-y:auto; display:grid; grid-template-columns:minmax(125px,.8fr) minmax(0,2fr); text-align:left; background:#f7f5f0; border:1px solid #d9d5c8; box-shadow:0 18px 45px rgb(27 24 54 / 18%); }
@@ -151,10 +151,9 @@ const relojCabecera = document.querySelector<HTMLTimeElement>('[data-cabecera-re
 const actualizarRelojCabecera = () => {
   if (!relojCabecera) return;
   const instante = new Date();
-  const fecha = new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/Madrid', day: 'numeric', month: 'short', year: 'numeric' }).format(instante);
-  const hora = new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/Madrid', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(instante);
+  const fecha = new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/Madrid', weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(instante);
   relojCabecera.dateTime = instante.toISOString();
-  relojCabecera.textContent = `${fecha} · ${hora}`;
+  relojCabecera.textContent = fecha;
 };
 actualizarRelojCabecera();
 const intervaloRelojCabecera = window.setInterval(actualizarRelojCabecera, 1000 * 30);
