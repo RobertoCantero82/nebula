@@ -1,0 +1,54 @@
+<aside class="cosme-compartir" aria-label="Compartir esta historia" data-compartir-cosme>
+  <img src="/imagenes/cosme-compartir.png" alt="" width="125" height="125" loading="lazy" />
+  <div class="cosme-compartir-texto">
+    <p class="cosme-compartir-ceja">AYUDA A QUE ESTA HISTORIA VIAJE</p>
+    <h2>¿Te ha parecido interesante?</h2>
+    <p>Compártela con alguien que también tenga curiosidad.</p>
+    <div class="cosme-compartir-acciones">
+      <button type="button" data-compartir>Compartir <span aria-hidden="true">↗</span></button>
+      <button type="button" data-copiar>Copiar enlace <span aria-hidden="true">→</span></button>
+    </div>
+    <p class="cosme-compartir-estado" data-estado aria-live="polite"></p>
+  </div>
+</aside>
+
+<style>
+  .cosme-compartir { box-sizing:border-box; display:flex; align-items:center; gap:1.5rem; width:calc(100% - 3rem); max-width:900px; margin:2.5rem auto; padding:1.15rem 1.5rem; border:1px solid #d5d9e8; border-radius:12px; background:#f2ede4; color:#1b1836; text-align:left; }
+  .cosme-compartir img { display:block; flex:none; width:125px; height:125px; object-fit:contain; }
+  .cosme-compartir-texto { min-width:0; }
+  .cosme-compartir-ceja { margin:0 0 .4rem; color:#3558bd; font:700 .7rem/1.4 var(--font-mono); letter-spacing:.08em; }
+  .cosme-compartir h2 { margin:0 0 .4rem; color:#1b1836; font:700 clamp(1.25rem,2.1vw,1.7rem)/1.2 var(--font-heading); letter-spacing:normal; text-align:left; }
+  .cosme-compartir-texto > p:not(.cosme-compartir-ceja):not(.cosme-compartir-estado) { margin:.3rem 0 .6rem; font:1rem/1.5 var(--font-body); }
+  .cosme-compartir-acciones { display:flex; flex-wrap:wrap; gap:.3rem 1.3rem; }
+  .cosme-compartir-acciones button { appearance:none; padding:0; border:0; background:none; color:#3558bd; cursor:pointer; font:700 .95rem/1.5 var(--font-body); text-align:left; text-decoration:none; text-underline-offset:4px; }
+  .cosme-compartir-acciones button:hover,.cosme-compartir-acciones button:focus-visible { text-decoration:underline; }
+  .cosme-compartir-acciones button:focus-visible { outline:2px solid #3558bd; outline-offset:4px; }
+  .cosme-compartir-estado { margin:.3rem 0 0; color:#3558bd; font:.8rem/1.4 var(--font-body); }
+  .cosme-compartir-estado:empty { display:none; }
+  @media(max-width:600px) { .cosme-compartir { gap:.8rem; padding:1rem; margin:1.75rem auto; } .cosme-compartir img { width:75px; height:80px; align-self:flex-start; } .cosme-compartir h2 { font-size:1.2rem; } }
+</style>
+
+<script>
+  import { alCargarPagina } from '../scripts/ciclo-pagina';
+  alCargarPagina((escuchar) => {
+    document.querySelectorAll<HTMLElement>('[data-compartir-cosme]').forEach((banner) => {
+      const estado = banner.querySelector<HTMLElement>('[data-estado]');
+      const copiar = async () => {
+        try {
+          await navigator.clipboard.writeText(window.location.href);
+          if (estado) estado.textContent = 'Enlace copiado.';
+        } catch {
+          if (estado) estado.textContent = 'No se ha podido copiar el enlace. Puedes copiarlo desde la barra del navegador.';
+        }
+      };
+      const botonCopiar = banner.querySelector<HTMLButtonElement>('[data-copiar]');
+      const botonCompartir = banner.querySelector<HTMLButtonElement>('[data-compartir]');
+      if (botonCopiar) escuchar(botonCopiar, 'click', copiar);
+      if (botonCompartir) escuchar(botonCompartir, 'click', async () => {
+        if (!navigator.share) return copiar();
+        try { await navigator.share({ title: document.title, url: window.location.href }); }
+        catch (error) { if (!(error instanceof DOMException && error.name === 'AbortError')) await copiar(); }
+      });
+    });
+  });
+</script>

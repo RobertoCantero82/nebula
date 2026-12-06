@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Cabecera from '../components/Cabecera.astro';
 import PausaNebula from '../components/PausaNebula.astro';
+import CompartirCosme from '../components/CompartirCosme.astro';
 import Seo from '../components/Seo.astro';
 import RelojActualidad from '../components/RelojActualidad.astro';
 import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
@@ -80,6 +81,7 @@ const instante = fechaPublicacion(pieza.data).getTime();
           {consejo && <><p class="guia-ceja">04 | UN DETALLE ÚTIL</p><h2>{tituloConsejo}</h2><p><Fragment set:html={formatoTexto(consejo)} /></p></>}
           <div class="guia-fuentes"><h3>Fuentes y ayuda</h3><ul>{fuentes.map(fuente => <li><a href={fuente.url} target="_blank" rel="noopener noreferrer">{fuente.nombre}<span class="solo-lectores"> (se abre en una nueva pestaña)</span></a>{fuente.detalle && <p><Fragment set:html={formatoTexto(fuente.detalle)} /></p>}</li>)}</ul></div>
         </div></section>
+        <CompartirCosme />
       </article>
     </main>
     <footer class="pie-pagina contenedor"><a href="/privacidad/">Privacidad</a></footer>

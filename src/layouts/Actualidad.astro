@@ -6,6 +6,7 @@ import RelojActualidad from '../components/RelojActualidad.astro';
 import Seo from '../components/Seo.astro';
 import Cabecera from '../components/Cabecera.astro';
 import PausaNebula from '../components/PausaNebula.astro';
+import CompartirCosme from '../components/CompartirCosme.astro';
 import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
 
 
@@ -273,6 +274,7 @@ const fechaCarpeta = pieza.id.split('/')[0];
         {[0, 2, 3].includes(indice) && <div id={`pausa-${indice}`} class="pausa-entre-pantallas"><PausaNebula tipo={indice === 0 ? 'club' : indice === 2 ? 'recomendaciones' : 'lofi'} actual={pieza} /></div>}
         </>
       ))}
+      <CompartirCosme />
     </main>
     {pantallas.some((pantalla) => pantalla.tipo === 'video-x') && <script is:inline async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>}
     <CloudflareAnalytics />
