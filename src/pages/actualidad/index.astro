@@ -60,10 +60,10 @@ const fecha = (valor: Date) => new Intl.DateTimeFormat('es-ES', {
           <h2 id={`dia-${publicaciones[0].data.fecha.toISOString().slice(0, 10)}`}>{fecha(publicaciones[0].data.fecha)}</h2>
           <div>
             {publicaciones.map((pieza) => (
-              <a data-publicar={fechaPublicacion(pieza.data).getTime()} hidden={!estaPublicada(pieza.data, ahora)} href={`/actualidad/${pieza.id}/`}>
-                <span>{nombreCategoria(pieza.data.categoria)}</span>
-                <h3>{(() => { const { antes, palabra, despues } = fragmentarTitular(pieza.data.titulo, pieza.data.palabraDestacada); return <>{antes}<span class="actualidad-palabra">{palabra}</span>{despues}</>; })()}</h3>
-              </a>
+              <div class="archivo-noticia" data-publicar={fechaPublicacion(pieza.data).getTime()} hidden={!estaPublicada(pieza.data, ahora)}>
+                <span class="archivo-categoria">{nombreCategoria(pieza.data.categoria)}</span>
+                <h3><a href={`/actualidad/${pieza.id}/`}>{(() => { const { antes, palabra, despues } = fragmentarTitular(pieza.data.titulo, pieza.data.palabraDestacada); return <>{antes}<span class="actualidad-palabra">{palabra}</span>{despues}</>; })()}</a></h3>
+              </div>
             ))}
           </div>
         </section>
@@ -83,11 +83,14 @@ const fecha = (valor: Date) => new Intl.DateTimeFormat('es-ES', {
   .dia-actualidad{border-bottom:1px solid var(--color-border);display:grid;gap:clamp(1.5rem,4vw,4rem);grid-template-columns:minmax(180px,.6fr) minmax(0,2fr);padding:2rem 0}
   .dia-actualidad h2{font-size:clamp(1.15rem,2vw,1.45rem);line-height:1.2;margin:0;text-transform:capitalize}
   .dia-actualidad>div{display:grid}
-  .dia-actualidad a{align-items:center;border-top:1px solid var(--color-border);display:grid;gap:1.25rem;grid-template-columns:90px minmax(0,1fr);padding:1rem 0;text-decoration:none}
-  .dia-actualidad a:first-child{border-top:0;padding-top:0}
-  .dia-actualidad a>span{color:#446ddf;font:600 10px var(--font-mono);text-transform:uppercase}
+  .archivo-noticia{align-items:center;border-top:1px solid var(--color-border);display:grid;gap:1.25rem;grid-template-columns:90px minmax(0,1fr);padding:1rem 0}
+  .archivo-noticia[hidden]{display:none}
+  .archivo-noticia:first-child{border-top:0;padding-top:0}
+  .archivo-categoria{color:#446ddf;font:600 10px var(--font-mono);text-transform:uppercase}
+  .archivo-noticia h3 a:is(:hover,:focus-visible,:active){text-decoration:none !important}
+  .archivo-noticia h3 a:is(:hover,:focus-visible,:active) .actualidad-palabra{text-decoration:underline;text-decoration-skip-ink:none;text-underline-offset:.2em}
   .actualidad-palabra{color:#446ddf}
   .dia-actualidad a:focus-visible{outline:2px solid #446ddf;outline-offset:4px}
   .dia-actualidad h3{font-size:clamp(1rem,1.7vw,1.3rem);line-height:1.2;margin:0}
-  @media(max-width:700px){.dia-actualidad{grid-template-columns:1fr}.dia-actualidad a{grid-template-columns:1fr;gap:.5rem}}
+  @media(max-width:700px){.dia-actualidad{grid-template-columns:1fr}.archivo-noticia{grid-template-columns:1fr;gap:.5rem}}
 </style>

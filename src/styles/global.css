@@ -445,6 +445,7 @@ h1, h2, h3 {
   .hero-dato, .tarjeta-dato { grid-template-columns: 1fr; }
 }
 
-/* El subrayado identifica el enlace al interactuar con él. */
-a:any-link, a:any-link > :is(span, strong, em) { text-decoration-line: none !important; text-decoration-skip-ink: none; text-underline-offset: .2em; }
-a:any-link:is(:hover, :focus-visible, :active), a:any-link:is(:hover, :focus-visible, :active) > :is(span, strong, em) { text-decoration-line: underline !important; }
+/* El texto enlazado se subraya únicamente durante la interacción. */
+a:any-link { text-decoration-line: none !important; text-decoration-skip-ink: none; text-underline-offset: .2em; }
+a:any-link:is(:hover, :focus-visible, :active) { text-decoration-line: underline !important; }
+a:any-link:is(:hover, :focus-visible, :active) :is(h1, h2, h3, strong) { text-decoration-line: underline; text-decoration-skip-ink: none; text-underline-offset: .2em; }
