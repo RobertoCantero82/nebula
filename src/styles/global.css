@@ -445,6 +445,6 @@ h1, h2, h3 {
   .hero-dato, .tarjeta-dato { grid-template-columns: 1fr; }
 }
 
-/* Los enlaces de texto conservan un subrayado continuo en toda la web. */
-a:any-link { text-decoration-line: underline !important; text-decoration-skip-ink: none; text-underline-offset: .2em; }
-a:any-link > :is(span, strong, em) { text-decoration-line: underline; text-decoration-skip-ink: none; text-underline-offset: .2em; }
+/* El subrayado identifica el enlace al interactuar con él. */
+a:any-link, a:any-link > :is(span, strong, em) { text-decoration-line: none !important; text-decoration-skip-ink: none; text-underline-offset: .2em; }
+a:any-link:is(:hover, :focus-visible, :active), a:any-link:is(:hover, :focus-visible, :active) > :is(span, strong, em) { text-decoration-line: underline !important; }
