@@ -449,3 +449,6 @@ h1, h2, h3 {
 a:any-link { text-decoration-line: none !important; text-decoration-skip-ink: none; text-underline-offset: .2em; }
 a:any-link:is(:hover, :focus-visible, :active) { text-decoration-line: underline !important; }
 a:any-link:is(:hover, :focus-visible, :active) :is(h1, h2, h3, strong) { text-decoration-line: underline; text-decoration-skip-ink: none; text-underline-offset: .2em; }
+
+/* Cuando el texto enlazado es un bloque, solo ese bloque dibuja la línea. */
+a:any-link:is(:hover, :focus-visible, :active):has(:is(h1, h2, h3, strong, .continuo-titulo)) { text-decoration-line: none !important; }

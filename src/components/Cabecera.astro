@@ -112,7 +112,8 @@ const indiceSeguro = JSON.stringify(indiceBusqueda).replace(/</g, '\\u003c');
   .cabecera-superior { display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); align-items:start; gap:1rem; width:100%; }
   .cabecera-regreso { justify-self:start; padding-top:.35rem; }
   .cabecera-volver { display:inline-block; padding:.75rem 0; min-height:44px; color:#3558bd; font:600 .75rem/1.3 var(--font-mono); text-decoration:none; }
-  .cabecera-volver:hover { text-decoration:underline; text-underline-offset:4px; }
+  .cabecera-volver:is(:hover, :focus-visible, :active) { text-decoration:none !important; }
+  .cabecera-volver:is(:hover, :focus-visible, :active) .cabecera-volver-texto { text-decoration:underline; text-decoration-skip-ink:none; text-underline-offset:.2em; }
   .cabecera-volver:focus-visible { outline:3px solid #446ddf; outline-offset:4px; }
   .cabecera-reloj { justify-self:end; padding-top:.9rem; color:#555363; font:600 .72rem/1.5 var(--font-mono); text-align:right; text-transform:uppercase; }
   @media(max-width:600px) { .cabecera-superior { grid-template-columns:minmax(30px,1fr) minmax(0,172px) minmax(70px,1fr); gap:.25rem; } .cabecera-volver-texto { display:none; } .cabecera-volver { font-size:1.3rem; } .cabecera-reloj { font-size:.58rem; line-height:1.4; } }
