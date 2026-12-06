@@ -76,11 +76,11 @@ const seccionesActualidad = [
 <Cabecera/>
 <main>
   <aside class="club-invitacion contenedor" aria-label="Club 101">
-    <a class="club-invitacion-enlace" href="/club-101/">
+    <div class="club-invitacion-enlace">
       <img src="/imagenes/cosme-club-101.png" alt="" width="72" height="72" />
       <span class="club-invitacion-texto"><strong>Club 101</strong><span>Elige tus temas favoritos de Nebula y recíbelos en tu correo.</span></span>
-      <span class="club-invitacion-cta">Descubre el club <span aria-hidden="true">→</span></span>
-    </a>
+      <a class="club-invitacion-cta" href="/club-101/">Descubre el club <span aria-hidden="true">→</span></a>
+    </div>
   </aside>
   <section class="continuo-nebula" aria-label="Titulares de Actualidad por día" data-continuo>
     <div class="continuo-marca" aria-hidden="true"><strong>ACTUALIDAD</strong></div>
@@ -148,9 +148,9 @@ const seccionesActualidad = [
   </section>
   <section class="ultimos contenedor" aria-labelledby="titulo-ultimos">
     <div class="cabecera-seccion cabecera-portada"><h1 id="titulo-ultimos">Historias con datos</h1><a href="/articulos/">Ver todas las historias <span aria-hidden="true">→</span></a></div>
-    <div class="grid-articulos">{destacados.map((articulo) => <a class="tarjeta-articulo" href={`/articulos/${articulo.id}/`}><div class="tarjeta-imagen">{articulo.data.imagenPortada&&<img src={articulo.data.imagenPortada} alt=""/>}</div><article><div class="tarjeta-meta"><span>{articulo.data.tema}</span><time datetime={articulo.data.fecha.toISOString()}>{formatearFecha(articulo.data.fecha)}</time></div><h3>{articulo.data.titulo}</h3>{articulo.data.cifraDestacada&&<div class="tarjeta-dato"><strong>{articulo.data.cifraDestacada}</strong><span>{articulo.data.etiquetaCifra}</span></div>}</article></a>)}</div>
+    <div class="grid-articulos">{destacados.map((articulo) => <div class="tarjeta-articulo"><div class="tarjeta-imagen">{articulo.data.imagenPortada&&<img src={articulo.data.imagenPortada} alt=""/>}</div><article><div class="tarjeta-meta"><span>{articulo.data.tema}</span><time datetime={articulo.data.fecha.toISOString()}>{formatearFecha(articulo.data.fecha)}</time></div><h3>{articulo.data.titulo}</h3>{articulo.data.cifraDestacada&&<div class="tarjeta-dato"><strong>{articulo.data.cifraDestacada}</strong><span>{articulo.data.etiquetaCifra}</span></div>}<a class="tarjeta-leer" href={`/articulos/${articulo.id}/`} aria-label={`Leer artículo: ${articulo.data.titulo}`}>Leer artículo <span aria-hidden="true">→</span></a></article></div>)}</div>
   </section>
-  {ultimasTramas.length>0&&<section class="trama-portada contenedor" aria-labelledby="titulo-trama"><div class="cabecera-portada trama-cabecera"><h2 id="titulo-trama">Trama</h2><a href="/trama/">Ver todos los artículos <span aria-hidden="true">→</span></a></div><div class="trama-grid">{ultimasTramas.map((articulo)=><a class="tarjeta-articulo" href={`/articulos/${articulo.id}/`}><div class="tarjeta-imagen">{articulo.data.imagenPortada&&<img src={articulo.data.imagenPortada} alt="" loading="lazy"/>}</div><article><div class="tarjeta-meta"><span>TRAMA</span><time datetime={articulo.data.fecha.toISOString()}>{formatearFecha(articulo.data.fecha)}</time></div><h3>{articulo.data.titulo}</h3><p>{articulo.data.descripcion}</p></article></a>)}</div></section>}
+  {ultimasTramas.length>0&&<section class="trama-portada contenedor" aria-labelledby="titulo-trama"><div class="cabecera-portada trama-cabecera"><h2 id="titulo-trama">Trama</h2><a href="/trama/">Ver todos los artículos <span aria-hidden="true">→</span></a></div><div class="trama-grid">{ultimasTramas.map((articulo)=><div class="tarjeta-articulo"><div class="tarjeta-imagen">{articulo.data.imagenPortada&&<img src={articulo.data.imagenPortada} alt="" loading="lazy"/>}</div><article><div class="tarjeta-meta"><span>TRAMA</span><time datetime={articulo.data.fecha.toISOString()}>{formatearFecha(articulo.data.fecha)}</time></div><h3>{articulo.data.titulo}</h3><p>{articulo.data.descripcion}</p><a class="tarjeta-leer" href={`/articulos/${articulo.id}/`} aria-label={`Leer artículo: ${articulo.data.titulo}`}>Leer artículo <span aria-hidden="true">→</span></a></article></div>)}</div></section>}
 
 <TrabajaConmigoBanner/>
 </main>
@@ -586,12 +586,20 @@ control && escuchar(control, 'click', () => {
 <style>
 .club-invitacion { padding-top: 1rem; padding-bottom: 1rem; }
 .club-invitacion-enlace { display: flex; align-items: center; gap: 1.1rem; padding: .5rem 1.25rem; border: 1px solid #d5d9e8; border-radius: 12px; background: #f3eee4; color: #1b1836; text-decoration: none; }
-.club-invitacion-enlace:hover { border-color: #3558bd; }
-.club-invitacion-enlace:focus-visible { outline: 3px solid #3558bd; outline-offset: 3px; }
+.club-invitacion-cta:hover, .club-invitacion-cta:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+.club-invitacion-cta:focus-visible { outline: 3px solid #3558bd; outline-offset: 4px; }
 .club-invitacion-enlace img { width: 4.5rem; height: 4.5rem; object-fit: contain; flex: none; }
 .club-invitacion-texto { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; flex: 1; line-height: 1.4; }
 .club-invitacion-texto strong { font-size: 1.3rem; }
 .club-invitacion-texto span { font-size: .9rem; }
-.club-invitacion-cta { color: #3558bd; font-size: .85rem; font-weight: 700; white-space: nowrap; }
+.club-invitacion-cta { color: #3558bd; font-size: .85rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
 @media (max-width: 600px) { .club-invitacion-enlace { gap: .75rem; padding: .65rem .8rem; flex-wrap: wrap; } .club-invitacion-enlace img { width: 3.5rem; height: 3.5rem; } .club-invitacion-texto { display: grid; gap: .15rem; } .club-invitacion-cta { margin-left: 4.25rem; } }
+</style>
+
+<style>
+.ultimos .tarjeta-articulo:hover, .trama-portada .tarjeta-articulo:hover { box-shadow: none; transform: none; }
+.ultimos .tarjeta-articulo:hover .tarjeta-imagen img, .trama-portada .tarjeta-articulo:hover .tarjeta-imagen img { transform: none; }
+.tarjeta-leer { display: inline-block; margin-top: 1.25rem; padding: .5rem 0; color: #446ddf; font: 600 11px/1.5 var(--font-mono); text-decoration: none; }
+.tarjeta-leer:hover, .tarjeta-leer:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+.tarjeta-leer:focus-visible { outline: 3px solid #1b1836; outline-offset: 4px; }
 </style>
