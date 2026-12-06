@@ -370,4 +370,41 @@ const pantallas = [...document.querySelectorAll('[data-pantalla]')];
   }
   /* acerco la apertura de la noticia a la navegación */
   .pantalla.pantalla-portada{align-items:flex-start;padding-top:clamp(1.5rem,4vw,3rem)}
+
+  /* Actualidad: una composición más contenida y colores suaves de Nebula. */
+  .pantalla { min-height:58svh; padding:clamp(3rem,6vw,4.75rem) clamp(1.75rem,9vw,8.75rem) 4rem; }
+  .pantalla.pantalla-portada { min-height:50svh; padding-top:clamp(1.5rem,4vw,3rem); }
+  .pantalla-paso-1 { background:#e2e8f7; color:#17162e; }
+  .pantalla-paso-3 { background:#f4dfd5; color:#17162e; }
+  .pantalla-paso-1 .ceja { color:#3157b7; }
+  .pantalla-paso-3 .ceja { color:#9e3f24; }
+  .pantalla-paso-1 .seguir, .pantalla-paso-3 .seguir, .pantalla-paso-5 .seguir { color:#3157b7; }
+  .pantalla-cierre { background:linear-gradient(135deg,#e2e8f7 0 58%,#f4dfd5 58% 100%) !important; color:#17162e !important; }
+  .pantalla-cierre .ceja, .pantalla-cierre .seguir { color:#3157b7 !important; }
+  .contenido { max-width:760px; }
+  .pantalla h1, :global(.formato-visual) .pantalla h1 { font-size:clamp(2.1rem,3.8vw,3.8rem); line-height:1.04; letter-spacing:-.04em; max-width:23ch; }
+  .pantalla h2, :global(.formato-visual) .pantalla h2 { font-size:clamp(1.9rem,3.2vw,3.15rem); line-height:1.08; letter-spacing:-.04em; max-width:23ch; }
+  :global(.formato-visual) .pantalla .ceja, :global(.formato-visual) .pantalla h1, :global(.formato-visual) .pantalla h2 { max-width:760px; }
+  .ceja { margin-bottom:1.1rem; }
+  .numero-fondo { color:rgb(216 90 48 / 4.5%); font-size:clamp(6rem,16vw,15rem); top:auto; bottom:4%; }
+  .visual { max-width:760px; margin:clamp(1.5rem,3vw,2.25rem) auto; }
+  .visual-recorrido { gap:.6rem; flex-wrap:wrap; }
+  .visual-recorrido span { padding:.6rem .85rem; }
+  .texto-ritmo { max-width:760px; gap:1.75rem; }
+  .texto-ritmo p { font-size:1rem; line-height:1.6; }
+  .paso-icono { min-height:185px; }
+  .icono-web svg { width:90px; height:90px; }
+  .cambios-ocultos__opciones button { min-height:95px; }
+  .cambios-ocultos__revelacion { min-height:190px; }
+  .cambios-ocultos__revelacion p { font-size:clamp(1.1rem,1.8vw,1.5rem); }
+  .fuentes { max-width:760px; }
+  .fuentes a { border-top-color:rgb(23 22 46 / 20%); }
+  @media(max-width:720px) {
+    .pantalla { min-height:0; padding:3rem 1.5rem 4rem; }
+    .pantalla.pantalla-portada { min-height:42svh; }
+    .pantalla h1, :global(.formato-visual) .pantalla h1 { font-size:clamp(2.1rem,8vw,3.1rem); }
+    .pantalla h2, :global(.formato-visual) .pantalla h2 { font-size:clamp(1.9rem,7vw,2.7rem); }
+    .numero-fondo { font-size:26vw; right:1rem; top:auto; bottom:5%; }
+    .visual-recorrido { align-items:flex-start; }
+  }
 </style>
