@@ -444,3 +444,7 @@ h1, h2, h3 {
   .hero-pie { align-items: start; flex-direction: column; }
   .hero-dato, .tarjeta-dato { grid-template-columns: 1fr; }
 }
+
+/* Los enlaces de texto conservan un subrayado continuo en toda la web. */
+a:any-link { text-decoration-line: underline !important; text-decoration-skip-ink: none; text-underline-offset: .2em; }
+a:any-link > :is(span, strong, em) { text-decoration-line: underline; text-decoration-skip-ink: none; text-underline-offset: .2em; }
