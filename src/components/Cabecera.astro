@@ -23,6 +23,7 @@ const gruposMenu = [
     { nombre: 'Escríbeme', descripcion: 'Ideas, preguntas o sugerencias para Nebula.', ruta: 'mailto:robertocanterogomez@gmail.com', clave: 'correo' },
     { nombre: 'LinkedIn', descripcion: 'Mi perfil profesional y las novedades de Nebula.', ruta: 'https://www.linkedin.com/in/robertocanterog/', clave: 'linkedin' },
     { nombre: 'X · Radar Nebula', descripcion: 'Las noticias y novedades de Nebula en X.', ruta: 'https://x.com/radarnebula', clave: 'x' },
+    { nombre: 'TikTok · Diario Nebula', descripcion: 'Nebula también en TikTok.', ruta: 'https://www.tiktok.com/@diarionebula', clave: 'tiktok' },
     { nombre: 'YouTube · Nebula LoFi', descripcion: 'La música de Nebula para acompañarte mientras lees.', ruta: 'https://www.youtube.com/@nebulalofimusica', clave: 'youtube' },
   ]},
 ];
@@ -68,6 +69,11 @@ const indiceSeguro = JSON.stringify(indiceBusqueda).replace(/</g, '\\u003c');
     <a class="cabecera-logo" href="/" aria-label="Ir a la portada de Nebula"><img src="/imagenes/logo-nebula-v2.png" width="172" height="57" alt="Nebula" /></a>
     {!esPortada && <p class="cabecera-ayuda">Pulsa el logo para volver a la portada</p>}
     <time class="cabecera-reloj" data-cabecera-reloj aria-label="Fecha en Madrid"></time>
+    <nav class="cabecera-redes" aria-label="Redes sociales de Nebula">
+      <a href="https://x.com/radarnebula" target="_blank" rel="noopener noreferrer" aria-label="Radar Nebula en X (se abre en una pestaña nueva)">X</a>
+      <a href="https://www.tiktok.com/@diarionebula" target="_blank" rel="noopener noreferrer" aria-label="Diario Nebula en TikTok (se abre en una pestaña nueva)">TikTok</a>
+      <a href="https://www.youtube.com/@nebulalofimusica" target="_blank" rel="noopener noreferrer" aria-label="Nebula LoFi en YouTube (se abre en una pestaña nueva)">YouTube</a>
+    </nav>
   </div>
   <nav class="menu-nebula" aria-label="Navegación principal" data-menu-nebula>
     <button class="menu-disparador" type="button" aria-expanded="false" aria-controls="panel-menu-nebula" data-menu-boton><span data-menu-texto>Menú</span> <span aria-hidden="true" data-menu-icono>☰</span></button>
@@ -114,6 +120,10 @@ const indiceSeguro = JSON.stringify(indiceBusqueda).replace(/</g, '\\u003c');
   .cabecera-logo:focus-visible { outline:3px solid #446ddf; outline-offset:6px; }
   .cabecera-ayuda { margin:.4rem 0 0; color:#555363; font:12px/1.5 var(--font-body); }
   .cabecera-reloj { margin-top:.5rem; color:#1b1836; font:600 .68rem/1.5 var(--font-mono); letter-spacing:.08em; text-transform:uppercase; }
+  .cabecera-redes { display:flex; justify-content:center; gap:1.2rem; margin:.6rem 0 .1rem; }
+  .cabecera-redes a { color:#3558bd; font:600 .68rem/1.5 var(--font-mono); text-decoration:none; text-underline-offset:4px; }
+  .cabecera-redes a:hover,.cabecera-redes a:focus-visible { text-decoration:underline; }
+  .cabecera-redes a:focus-visible { outline:2px solid #3558bd; outline-offset:4px; }
   .menu-nebula { position:relative; width:min(100%,900px); justify-self:center; text-align:center; z-index:30; }
   .menu-disparador { appearance:none; background:none; border:0; color:#1b1836; cursor:pointer; font:600 18px/1.5 var(--font-mono); padding:.5rem 1rem; display:inline-flex; align-items:center; gap:.7rem; }
   .menu-panel { position:absolute; top:calc(100% + .6rem); left:50%; transform:translateX(-50%); width:min(680px,100%); max-height:min(65vh,560px); overflow-y:auto; display:grid; grid-template-columns:minmax(125px,.8fr) minmax(0,2fr); text-align:left; background:#f7f5f0; border:1px solid #d9d5c8; box-shadow:0 18px 45px rgb(27 24 54 / 18%); }

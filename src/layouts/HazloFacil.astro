@@ -50,29 +50,36 @@ const instante = fechaPublicacion(pieza.data).getTime();
   <body>
     <aside data-aviso-programada data-desbloquear={instante}><p>Esta guía todavía no está disponible. Aparecerá al llegar su momento de publicación.</p><a href="/">Volver a Nebula</a></aside>
     <Cabecera activa="hazlo-facil" />
-    <main class="guia contenedor">
+    <main class="guia">
       <article>
         <header class="guia-cabecera">
+          {pieza.data.imagenPortada && <div class="guia-portada-fondo"><img src={pieza.data.imagenPortada} alt="" /></div>}
           <div class="guia-titular">
-            <div class="guia-palabra-fondo" aria-hidden="true">{textoPlano(pieza.data.fondoPortada ?? pieza.data.palabraDestacada ?? "Fácil")}</div>
+            <p class="guia-ceja">HAZLO FÁCIL</p>
             <h1><Fragment set:html={formatoTexto(titulo)} /></h1>
+            <p class="guia-descripcion"><Fragment set:html={formatoTexto(descripcion)} /></p>
           </div>
-          <p class="guia-descripcion"><Fragment set:html={formatoTexto(descripcion)} /></p>
         </header>
-        {antesDeEmpezar.length > 0 && <section class="guia-antes" aria-labelledby="antes"><h2 id="antes">{tituloAntesDeEmpezar}</h2><ul>{antesDeEmpezar.map(texto => <li><Fragment set:html={formatoTexto(texto)} /></li>)}</ul></section>}
-        <h2 class="guia-pasos-titulo" id="paso-a-paso">{tituloPasos}</h2>
-        <ol class="guia-pasos" aria-labelledby="paso-a-paso">
-          {pasos.map((paso, indice) => <><li id={`paso-${indice + 1}`}>
-            <span class="guia-numero" aria-hidden="true">{String(indice + 1).padStart(2, '0')}</span>
-            <div><h2><Fragment set:html={formatoTexto(paso.titulo)} /></h2>{paso.texto.map(texto => <p><Fragment set:html={formatoTexto(texto)} /></p>)}
-              {paso.imagen && <figure><img src={paso.imagen} alt={textoPlano(paso.altImagen)} loading="lazy" />{paso.pieImagen && <figcaption><Fragment set:html={formatoTexto(paso.pieImagen)} /></figcaption>}</figure>}
-            </div>
-          </li>{indice === 0 && <li class="guia-pausa"><PausaNebula tipo="club" actual={pieza} /></li>}{indice === Math.max(1, Math.floor(pasos.length / 2)) && <li class="guia-pausa"><PausaNebula tipo="recomendaciones" actual={pieza} /></li>}{indice === pasos.length - 1 && <li class="guia-pausa"><PausaNebula tipo="lofi" actual={pieza} /></li>}</>)}
-        </ol>
-        <div class="guia-ampliacion"><slot /></div>
-        <section class="guia-resultado" aria-labelledby="resultado"><h2 id="resultado">{tituloResultado}</h2><p><Fragment set:html={formatoTexto(resultado)} /></p></section>
-        {consejo && <aside class="guia-consejo"><h2>{tituloConsejo}</h2><p><Fragment set:html={formatoTexto(consejo)} /></p></aside>}
-        <section class="guia-fuentes" aria-labelledby="fuentes"><h2 id="fuentes">Fuentes y ayuda</h2><ul>{fuentes.map(fuente => <li><a href={fuente.url} target="_blank" rel="noopener noreferrer">{fuente.nombre}<span class="solo-lectores"> (se abre en una nueva pestaña)</span></a>{fuente.detalle && <p><Fragment set:html={formatoTexto(fuente.detalle)} /></p>}</li>)}</ul></section>
+        {antesDeEmpezar.length > 0 && <section class="guia-pantalla"><div class="guia-interior"><p class="guia-ceja">01 | ANTES DE EMPEZAR</p><h2>{tituloAntesDeEmpezar}</h2>{antesDeEmpezar.map(texto => <p><Fragment set:html={formatoTexto(texto)} /></p>)}</div></section>}
+        <PausaNebula tipo="club" actual={pieza} />
+        <section class="guia-pantalla guia-calida"><div class="guia-interior"><p class="guia-ceja">02 | PASO A PASO</p><h2 id="paso-a-paso">{tituloPasos}</h2>
+          <ol class="guia-pasos" aria-labelledby="paso-a-paso">
+            {pasos.map((paso, indice) => <li id={`paso-${indice + 1}`}>
+              <span class="guia-numero" aria-hidden="true">{String(indice + 1).padStart(2, '0')}</span>
+              <div><h3><Fragment set:html={formatoTexto(paso.titulo)} /></h3>{paso.texto.map(texto => <p><Fragment set:html={formatoTexto(texto)} /></p>)}
+                {paso.imagen && <figure><img src={paso.imagen} alt={textoPlano(paso.altImagen)} loading="lazy" />{paso.pieImagen && <figcaption><Fragment set:html={formatoTexto(paso.pieImagen)} /></figcaption>}</figure>}
+              </div>
+            </li>)}
+          </ol>
+          <div class="guia-ampliacion"><slot /></div>
+        </div></section>
+        <PausaNebula tipo="recomendaciones" actual={pieza} />
+        <section class="guia-pantalla"><div class="guia-interior"><p class="guia-ceja">03 | YA LO TIENES</p><h2>{tituloResultado}</h2><p><Fragment set:html={formatoTexto(resultado)} /></p></div></section>
+        <PausaNebula tipo="lofi" actual={pieza} />
+        <section class="guia-pantalla guia-calida"><div class="guia-interior">
+          {consejo && <><p class="guia-ceja">04 | UN DETALLE ÚTIL</p><h2>{tituloConsejo}</h2><p><Fragment set:html={formatoTexto(consejo)} /></p></>}
+          <div class="guia-fuentes"><h3>Fuentes y ayuda</h3><ul>{fuentes.map(fuente => <li><a href={fuente.url} target="_blank" rel="noopener noreferrer">{fuente.nombre}<span class="solo-lectores"> (se abre en una nueva pestaña)</span></a>{fuente.detalle && <p><Fragment set:html={formatoTexto(fuente.detalle)} /></p>}</li>)}</ul></div>
+        </div></section>
       </article>
     </main>
     <footer class="pie-pagina contenedor"><a href="/privacidad/">Privacidad</a></footer>
@@ -138,4 +145,24 @@ const instante = fechaPublicacion(pieza.data).getTime();
   a:focus-visible { outline:3px solid #446ddf; outline-offset:4px; }
   @media(max-width:650px) { .guia-palabra-fondo { font-size:52vw; right:0; top:32%; } h1 { font-size:clamp(2.8rem,14vw,4.7rem); } }
   @media(max-width:480px) { .guia-pasos>li { grid-template-columns:1fr; gap:.5rem; } .guia-numero { font-size:1.1rem; } }
+</style>
+
+<style>
+  .guia { max-width:none; padding:0 0 4rem; }
+  .guia-cabecera { min-height:75svh; position:relative; isolation:isolate; display:grid; place-items:center; overflow:hidden; padding:4rem 1.5rem; background:#f3f0e8; text-align:center; }
+  .guia-portada-fondo { position:absolute; inset:0; z-index:-1; overflow:hidden; }
+  .guia-portada-fondo img { width:100%; height:100%; object-fit:cover; filter:blur(3px); transform:scale(1.03); }
+  .guia-portada-fondo::after { content:''; position:absolute; inset:0; background:rgba(247,245,240,.72); }
+  .guia-titular { position:static; padding:0; max-width:900px; }
+  .guia-titular h1 { margin:auto; font-size:clamp(2.4rem,4.6vw,4.6rem); line-height:1.04; letter-spacing:-.04em; }
+  .guia article > .guia-pantalla { max-width:none; margin:0; padding:clamp(3rem,6vw,4.75rem) 1.5rem; background:#f7f5f0; }
+  .guia article > .guia-pantalla.guia-calida { background:#f6e8df; }
+  .guia-interior { max-width:760px; margin:auto; }
+  .guia-ceja { color:#355bc2; font:600 12px var(--font-mono); letter-spacing:.12em; text-transform:uppercase; text-align:center; margin:0 0 1.1rem; }
+  .guia-interior > h2 { color:#1b1836; text-align:center; font-size:clamp(1.9rem,3.2vw,3.15rem); line-height:1.08; letter-spacing:-.04em; margin:0 0 1.75rem; }
+  .guia-interior > p:not(.guia-ceja), .guia-pasos p, .guia-ampliacion :global(p) { text-align:justify; hyphens:auto; }
+  .guia-pasos>li { border-top:1px solid #d5beb1; }
+  .guia-pasos h3 { margin:0 0 .8rem; font-size:1.35rem; }
+  .guia-fuentes h3 { font-size:1.1rem; }
+  @media(max-width:720px) { .guia-cabecera { min-height:65svh; } .guia-titular h1 { font-size:clamp(2.35rem,9vw,3.5rem); } }
 </style>
