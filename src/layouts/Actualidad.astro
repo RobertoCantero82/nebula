@@ -381,7 +381,11 @@ const pantallas = [...document.querySelectorAll('[data-pantalla]')];
   .pantalla-paso-1 .seguir, .pantalla-paso-3 .seguir, .pantalla-paso-5 .seguir { color:#3157b7; }
   .pantalla-cierre { background:linear-gradient(135deg,#e2e8f7 0 58%,#f4dfd5 58% 100%) !important; color:#17162e !important; }
   .pantalla-cierre .ceja, .pantalla-cierre .seguir { color:#3157b7 !important; }
-  .contenido { max-width:760px; }
+  .contenido { max-width:760px; text-align:center; }
+  .pantalla h1, .pantalla h2 { margin-left:auto; margin-right:auto; }
+  .pantalla .ceja { font-size:12px; }
+  .visual-recorrido { justify-content:center; }
+  .texto-ritmo, .fuentes, .cambios-ocultos, .sistema-xpeng, .visual-hospital, .video-x-actualidad { text-align:left; }
   .pantalla h1, :global(.formato-visual) .pantalla h1 { font-size:clamp(2.4rem,4.6vw,4.6rem); line-height:1.04; letter-spacing:-.04em; max-width:23ch; }
   .pantalla h2, :global(.formato-visual) .pantalla h2 { font-size:clamp(1.9rem,3.2vw,3.15rem); line-height:1.08; letter-spacing:-.04em; max-width:23ch; }
   :global(.formato-visual) .pantalla .ceja, :global(.formato-visual) .pantalla h1, :global(.formato-visual) .pantalla h2 { max-width:760px; }
@@ -405,6 +409,7 @@ const pantallas = [...document.querySelectorAll('[data-pantalla]')];
     .pantalla h1, :global(.formato-visual) .pantalla h1 { font-size:clamp(2.35rem,9vw,3.5rem); }
     .pantalla h2, :global(.formato-visual) .pantalla h2 { font-size:clamp(1.9rem,7vw,2.7rem); }
     .numero-fondo { font-size:26vw; right:1rem; top:auto; bottom:5%; }
-    .visual-recorrido { align-items:flex-start; }
+    .visual-recorrido { align-items:center; }
+    .visual-recorrido i { margin-left:0; }
   }
 </style>
