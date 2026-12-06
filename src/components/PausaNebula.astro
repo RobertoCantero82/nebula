@@ -1,0 +1,34 @@
+---
+import { getCollection } from 'astro:content';
+import { temaPrincipal } from '../utils/temas';
+import { estaPublicada } from '../utils/publicacion';
+
+const { tipo, actual } = Astro.props;
+let recomendaciones = [];
+if (tipo === 'recomendaciones') {
+  const tema = temaPrincipal(actual.data);
+  const palabras = (s) => new Set((s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().match(/[a-z0-9]{3,}/g)?.filter(p => !['para','como','esta','este','pero','entre','sobre','cuando','desde','tiene','puede','datos','historia','articulo','todo','todas','unos','unas','esto','una','uno','los','las','del','por','con','sus','han','son','que','mas','las','millones','articulos','ahora','tiene','pueden','pero','anos','ser','ese','esa','sus','the','forma','inesperada','inesperado','costo','precio','ponerle','tenia','tenido','puede','podria','nueva','nuevo','otra','otro','tras','asi','anos','ser','hace','todos','todas','historia','sido','solo','vida','tiene','ahora','hecho','oculta','oculto','seguido','pistas','pista','sabemos','puede','quiere','cosas','mundo','cuanto','cuantos','nunca','siempre','manera','hombre','mujer','hacen','como','llega','pasado'].includes(p)) ?? []);
+  const claves = palabras(actual.data.titulo);
+  const articulos = (await getCollection('articulos')).filter(a => a.data.fecha <= new Date()).map(a => ({ id: a.id, data: a.data, href: `/articulos/${a.id}/`, coleccion: 'articulos' }));
+  const noticias = (await getCollection('actualidad')).filter(a => estaPublicada(a.data)).map(a => ({ id: a.id, data: a.data, href: `/actualidad/${a.id}/`, coleccion: 'actualidad' }));
+  const candidatos = [...articulos, ...noticias].filter(a => !(a.id === actual.id && a.coleccion === actual.collection));
+  const frecuencia = new Map();
+  for (const candidato of candidatos) for (const palabra of palabras(`${candidato.data.titulo} ${candidato.data.descripcion}`)) frecuencia.set(palabra, (frecuencia.get(palabra) || 0) + 1);
+  recomendaciones = candidatos.map(a => ({ ...a, puntuacion: [...palabras(`${a.data.titulo} ${a.data.descripcion}`)].filter(p => claves.has(p)).reduce((total, p) => total + Math.log(1 + candidatos.length / (frecuencia.get(p) || 1)), 0) + (temaPrincipal(a.data) === tema ? 0.1 : 0) })).filter(a => a.puntuacion > 0.1).sort((a,b) => b.puntuacion - a.puntuacion || b.data.fecha.getTime() - a.data.fecha.getTime()).slice(0, 3);
+}
+const imagen = tipo === 'club' ? '/imagenes/cosme-club-101.png' : tipo === 'lofi' ? '/imagenes/cosme-lofi.png' : '/imagenes/cosme-recomendaciones.png';
+---
+<aside class:list={['pausa-nebula', `pausa-${tipo}`]} aria-label={tipo === 'club' ? 'Club 101' : tipo === 'lofi' ? 'Nebula LoFi' : 'Lecturas recomendadas'}>
+  <div class="pausa-interior">
+    <img class="pausa-cosme" src={imagen} alt="" loading="lazy" width="150" height="150" />
+    <div class="pausa-contenido">
+      {tipo === 'club' && <><p class="pausa-etiqueta">CLUB 101</p><h2>¿Sabes que puedes recibir estos artículos en tu correo?</h2><a class="pausa-enlace" href="/club-101/">Descubre el club <span aria-hidden="true">→</span></a></>}
+      {tipo === 'lofi' && <><p class="pausa-etiqueta">NEBULA LOFI</p><h2>Una banda sonora para tu curiosidad.</h2><p class="pausa-texto">Música para concentrarte, leer, estudiar o trabajar.</p><a class="pausa-enlace" href="https://www.youtube.com/@nebulalofimusica" target="_blank" rel="noopener noreferrer">Escucha Nebula LoFi <span aria-hidden="true">↗</span><span class="pausa-sr"> (se abre en una pestaña nueva)</span></a></>}
+      {tipo === 'recomendaciones' && <><p class="pausa-etiqueta">COSME RECOMIENDA</p><h2>Si esto te interesa, sigue por aquí.</h2>{recomendaciones.length ? <ul class="pausa-lista">{recomendaciones.map(a => <li><a href={a.href}>{a.data.titulo.replace(/\*\*/g, '')} <span aria-hidden="true">→</span></a></li>)}</ul> : <p class="pausa-texto">Pronto encontrarás aquí más lecturas relacionadas.</p>}</>}
+    </div>
+  </div>
+</aside>
+<style>
+.pausa-nebula{box-sizing:border-box;background:#f2ede4;border:1px solid #d5d9e8;border-radius:12px;color:#1b1836;margin:2.5rem auto;max-width:900px;padding:1.15rem 1.5rem;text-align:left;width:100%}.pausa-interior{align-items:center;display:grid;gap:1.5rem;grid-template-columns:125px minmax(0,1fr)}.pausa-cosme{display:block;height:125px;object-fit:contain;width:125px}.pausa-etiqueta{color:#3558bd;font:700 .7rem/1.4 var(--font-mono);letter-spacing:.08em;margin:0 0 .4rem}.pausa-contenido h2{color:#1b1836;font:700 clamp(1.25rem,2.1vw,1.7rem)/1.2 var(--font-heading);letter-spacing:normal;margin:0 0 .5rem;text-align:left}.pausa-texto{font:400 1rem/1.5 var(--font-body, Georgia);margin:.35rem 0}.pausa-enlace,.pausa-lista a{color:#3558bd;font-size:.95rem;font-weight:700;text-decoration:none;text-underline-offset:4px}.pausa-enlace:hover,.pausa-enlace:focus-visible,.pausa-lista a:hover,.pausa-lista a:focus-visible{text-decoration:underline}.pausa-nebula a:focus-visible{outline:2px solid #3558bd;outline-offset:4px}.pausa-lista{display:grid;gap:.45rem;list-style:none;margin:.8rem 0 0;padding:0}.pausa-lista li{font-size:.95rem;line-height:1.35}.pausa-lofi{background:#e8edf8}.pausa-recomendaciones{background:#f7f3eb}.pausa-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+@media(max-width:600px){.pausa-nebula{padding:1rem;margin:1.75rem auto}.pausa-interior{gap:.8rem;grid-template-columns:75px minmax(0,1fr)}.pausa-cosme{height:80px;width:75px;align-self:start}.pausa-contenido h2{font-size:1.2rem}.pausa-lista a{font-size:.9rem}}
+</style>

@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import Cabecera from '../components/Cabecera.astro';
+import PausaNebula from '../components/PausaNebula.astro';
 import Seo from '../components/Seo.astro';
 import RelojActualidad from '../components/RelojActualidad.astro';
 import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
@@ -61,12 +62,12 @@ const instante = fechaPublicacion(pieza.data).getTime();
         {antesDeEmpezar.length > 0 && <section class="guia-antes" aria-labelledby="antes"><h2 id="antes">{tituloAntesDeEmpezar}</h2><ul>{antesDeEmpezar.map(texto => <li><Fragment set:html={formatoTexto(texto)} /></li>)}</ul></section>}
         <h2 class="guia-pasos-titulo" id="paso-a-paso">{tituloPasos}</h2>
         <ol class="guia-pasos" aria-labelledby="paso-a-paso">
-          {pasos.map((paso, indice) => <li id={`paso-${indice + 1}`}>
+          {pasos.map((paso, indice) => <><li id={`paso-${indice + 1}`}>
             <span class="guia-numero" aria-hidden="true">{String(indice + 1).padStart(2, '0')}</span>
             <div><h2><Fragment set:html={formatoTexto(paso.titulo)} /></h2>{paso.texto.map(texto => <p><Fragment set:html={formatoTexto(texto)} /></p>)}
               {paso.imagen && <figure><img src={paso.imagen} alt={textoPlano(paso.altImagen)} loading="lazy" />{paso.pieImagen && <figcaption><Fragment set:html={formatoTexto(paso.pieImagen)} /></figcaption>}</figure>}
             </div>
-          </li>)}
+          </li>{indice === 0 && <li class="guia-pausa"><PausaNebula tipo="club" actual={pieza} /></li>}{indice === Math.max(1, Math.floor(pasos.length / 2)) && <li class="guia-pausa"><PausaNebula tipo="recomendaciones" actual={pieza} /></li>}{indice === pasos.length - 1 && <li class="guia-pausa"><PausaNebula tipo="lofi" actual={pieza} /></li>}</>)}
         </ol>
         <div class="guia-ampliacion"><slot /></div>
         <section class="guia-resultado" aria-labelledby="resultado"><h2 id="resultado">{tituloResultado}</h2><p><Fragment set:html={formatoTexto(resultado)} /></p></section>
@@ -119,6 +120,7 @@ const instante = fechaPublicacion(pieza.data).getTime();
   .guia-antes { padding:1.75rem 0; }
   .guia-antes ul { padding-left:1.25rem; margin-bottom:0; }
   .guia-pasos { list-style:none; padding:0; margin:0; }
+  .guia-pasos>li.guia-pausa { display:block; padding:0; }
   .guia-pasos>li { display:grid; grid-template-columns:2.5rem minmax(0,1fr); gap:1rem; padding:2rem 0; }
   .guia-numero { font:600 1.5rem/1.3 var(--font-mono); }
   .guia-pasos p:last-child { margin-bottom:0; }

@@ -23,7 +23,7 @@ Audita la pieza y sus archivos relacionados. Si el usuario pidió crear o correg
 3. Revisa que cada ruta local referenciada exista. En el cuerpo publicado, conserva el prefijo público `/nebula/` cuando lo exija la base del sitio; en `imagenPortada`, sigue la convención que consumen los layouts actuales.
 4. Verifica textos alternativos, pies, identificadores únicos, unidades, escalas y notas de gráficos.
 5. Si hay notebook, confirma que está en `public/analisis/`, que dispone de los datos locales permitidos o de una descarga reproducible y que el artículo lo enlaza.
-6. Confirma que la portada original existe en `public/imagenes/`, está declarada en `imagenPortada` y no contiene texto, logotipos ni marcas de agua.
+6. En artículos de datos, confirma que la portada original existe en `public/imagenes/`, está declarada en `imagenPortada` y no contiene texto, logotipos ni marcas de agua. En Actualidad, comprueba la procedencia y el permiso de publicación de la imagen real, su crédito y enlace, y su presentación como miniatura y fondo ligeramente desenfocado del titular, legible en escritorio y móvil.
 
 ## Compilación y salida
 

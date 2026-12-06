@@ -32,6 +32,12 @@ Consult these guides before working on related tasks:
 - Cada artículo tendrá una portada original en `public/imagenes/`, coherente con las portadas habituales de Nebula y sin texto, logotipos ni marcas de agua. Se declarará mediante `imagenPortada`.
 - Antes de entregar, ejecutar la compilación del sitio y comprobar que el artículo, la portada y los enlaces locales están incluidos.
 
+## Criterio visual de Actualidad
+
+- Las noticias de Actualidad utilizan una imagen real relacionada con el tema, con derechos de publicación comprobados y crédito enlazado a la fuente.
+- La misma imagen aparece pequeña en portada y ocupa la pantalla de apertura del artículo, detrás del titular, con un desenfoque suave que permita reconocerla y contraste suficiente para leer el texto. Comprueba el resultado en escritorio y móvil.
+- Estos criterios son específicos de Actualidad; las portadas originales de los artículos de datos conservan sus propias reglas.
+
 ## Publicaciones de Nebula en LinkedIn
 
 - Los posts serán siempre cortos y dejarán al lector con ganas de abrir el artículo. No resumirán toda la historia ni revelarán por completo su giro principal.

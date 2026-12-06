@@ -5,6 +5,7 @@ import { fechaPublicacion } from '../utils/publicacion';
 import RelojActualidad from '../components/RelojActualidad.astro';
 import Seo from '../components/Seo.astro';
 import Cabecera from '../components/Cabecera.astro';
+import PausaNebula from '../components/PausaNebula.astro';
 import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
 
 
@@ -25,7 +26,7 @@ function textoPlano(valor: unknown): string {
 }
 
 const { pieza } = Astro.props;
-const { titulo, descripcion, categoria, fecha, cifraDestacada, etiquetaCifra, fondoPortada, mostrarCifraInterior, formato = 'base', pantallas, fuentes } = pieza.data;
+const { titulo, descripcion, categoria, fecha, cifraDestacada, etiquetaCifra, fondoPortada, imagenApertura, altImagenApertura, creditoImagenApertura, enlaceImagenApertura, mostrarCifraInterior, formato = 'base', pantallas, fuentes } = pieza.data;
 const nombreCategoria = obtenerNombreCategoria(categoria);
 const fechaLarga = new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'long', year: 'numeric' }).format(fecha);
 const fechaCarpeta = pieza.id.split('/')[0];
@@ -64,6 +65,10 @@ const fechaCarpeta = pieza.id.split('/')[0];
     <main>
       <section class="pantalla pantalla-portada" id="portada" data-pantalla>
         <div class="numero-fondo" aria-hidden="true"><Fragment set:html={formatoTexto(fondoPortada ?? cifraDestacada ?? 'HOY')} /></div>
+        {imagenApertura && <figure class="apertura-imagen">
+          <div class="apertura-fondo"><img src={imagenApertura} alt={altImagenApertura || ''} /></div>
+          {creditoImagenApertura && <figcaption>{enlaceImagenApertura ? <a href={enlaceImagenApertura} target="_blank" rel="noopener noreferrer">{creditoImagenApertura}</a> : creditoImagenApertura}</figcaption>}
+        </figure>}
         <div class="contenido portada-contenido">
           <p class="ceja">{nombreCategoria}</p>
           <h1><Fragment set:html={formatoTexto(titulo)} /></h1>
@@ -73,6 +78,7 @@ const fechaCarpeta = pieza.id.split('/')[0];
       </section>
 
       {pantallas.map((pantalla, indice) => (
+        <>
         <section class:list={['pantalla', `pantalla-${pantalla.tipo}`, `pantalla-paso-${indice + 1}`]} id={`pantalla-${indice + 1}`} data-pantalla>
           <div class="contenido">
             <p class="ceja"><Fragment set:html={formatoTexto(pantalla.etiqueta)} /></p>
@@ -262,8 +268,10 @@ const fechaCarpeta = pieza.id.split('/')[0];
               </div>
             )}
           </div>
-          {indice < pantallas.length - 1 ? <a class="seguir" href={`#pantalla-${indice + 2}`}><span class="sr-only">Continuar</span><span aria-hidden="true">↓</span></a> : <a class="seguir final" href="/#titulo-actualidad">Volver a la edición de hoy <span aria-hidden="true">↗</span></a>}
+          {indice < pantallas.length - 1 ? <a class="seguir" href={([0, 2, 3].includes(indice) ? `#pausa-${indice}` : `#pantalla-${indice + 2}`)}><span class="sr-only">Continuar</span><span aria-hidden="true">↓</span></a> : <a class="seguir final" href="/#titulo-actualidad">Volver a la edición de hoy <span aria-hidden="true">↗</span></a>}
         </section>
+        {[0, 2, 3].includes(indice) && <div id={`pausa-${indice}`} class="pausa-entre-pantallas"><PausaNebula tipo={indice === 0 ? 'club' : indice === 2 ? 'recomendaciones' : 'lofi'} actual={pieza} /></div>}
+        </>
       ))}
     </main>
     {pantallas.some((pantalla) => pantalla.tipo === 'video-x') && <script is:inline async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>}
@@ -412,4 +420,33 @@ const pantallas = [...document.querySelectorAll('[data-pantalla]')];
     .visual-recorrido { align-items:center; }
     .visual-recorrido i { margin-left:0; }
   }
+
+  /* Paleta editorial: crema y naranja suave en pantallas alternas. */
+  .pantalla-paso-1, .pantalla-paso-3, .pantalla-paso-5 { background:#f7f5f0; color:#1b1836; }
+  .pantalla-paso-2, .pantalla-paso-4 { background:#f6e8df; color:#1b1836; }
+  .pantalla.pantalla-cierre.pantalla-paso-5 { background:#f7f5f0 !important; color:#1b1836 !important; }
+  .pantalla .ceja, .pantalla.pantalla-cierre .ceja { color:#355bc2 !important; }
+  .pantalla .seguir, .pantalla.pantalla-cierre .seguir { color:#355bc2 !important; }
+  .cambios-ocultos__opciones button { background:#fcfbf8; border-color:#c3ccdd; color:#1b1836; }
+  .cambios-ocultos__opciones button.activo { background:#355bc2; border-color:#355bc2; color:#fff; }
+  .cambios-ocultos__revelacion { border-color:#c3ccdd; }
+  .pantalla-paso-2 .cambios-ocultos__opciones button, .pantalla-paso-4 .cambios-ocultos__opciones button { background:#fcf5f0; border-color:#dbc4b8; }
+  .pantalla-paso-2 .cambios-ocultos__opciones button.activo, .pantalla-paso-4 .cambios-ocultos__opciones button.activo { background:#b95532; border-color:#b95532; color:#fff; }
+  .progreso a[aria-current] { background:#355bc2; border-color:#355bc2; }
+
+  .pantalla.pantalla-portada:has(.apertura-imagen) { min-height:75svh; align-items:center; padding-top:4rem; padding-bottom:5rem; }
+  .pantalla-portada:has(.apertura-imagen) .numero-fondo { display:none; }
+  .apertura-imagen { position:absolute; inset:0; margin:0; }
+  .apertura-fondo { position:absolute; inset:0; overflow:hidden; background:#e2e8f7; }
+  .apertura-fondo img { display:block; width:100%; height:100%; object-fit:cover; filter:blur(3px); transform:scale(1.03); }
+  .apertura-fondo::after { content:''; position:absolute; inset:0; background:rgba(243,240,232,.55); }
+  .apertura-imagen figcaption { position:absolute; left:clamp(1.75rem,9vw,8.75rem); bottom:1.5rem; z-index:2; color:#37334a; font:10px/1.5 var(--font-mono); }
+  .apertura-imagen figcaption a { color:inherit; }
+  .pantalla-portada:has(.apertura-imagen) .seguir { z-index:2; }
+  @media(max-width:720px) { .pantalla.pantalla-portada:has(.apertura-imagen) { min-height:65svh; padding:3rem 1.5rem 5rem; } .apertura-imagen figcaption { left:1.5rem; } }
+
+</style>
+
+<style>
+.pausa-entre-pantallas { background:#f7f5f0; padding:1px clamp(1rem, 5vw, 3rem); }
 </style>
