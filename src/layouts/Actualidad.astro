@@ -7,6 +7,7 @@ import Seo from '../components/Seo.astro';
 import Cabecera from '../components/Cabecera.astro';
 import PausaNebula from '../components/PausaNebula.astro';
 import CompartirCosme from '../components/CompartirCosme.astro';
+import FirmaAutor from '../components/FirmaAutor.astro';
 import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
 
 
@@ -74,6 +75,7 @@ const fechaCarpeta = pieza.id.split('/')[0];
           <p class="ceja">{nombreCategoria}</p>
           <h1><Fragment set:html={formatoTexto(titulo)} /></h1>
           {formato !== 'visual' && <p class="descripcion"><Fragment set:html={formatoTexto(descripcion)} /></p>}
+          <FirmaAutor />
         </div>
         <a class="seguir" href="#pantalla-1">Desplegar la historia <span aria-hidden="true">↓</span></a>
       </section>

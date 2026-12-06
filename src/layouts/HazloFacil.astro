@@ -3,6 +3,7 @@ import '../styles/global.css';
 import Cabecera from '../components/Cabecera.astro';
 import PausaNebula from '../components/PausaNebula.astro';
 import CompartirCosme from '../components/CompartirCosme.astro';
+import FirmaAutor from '../components/FirmaAutor.astro';
 import Seo from '../components/Seo.astro';
 import RelojActualidad from '../components/RelojActualidad.astro';
 import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
@@ -59,6 +60,7 @@ const instante = fechaPublicacion(pieza.data).getTime();
             <p class="guia-ceja">HAZLO FÁCIL</p>
             <h1><Fragment set:html={formatoTexto(titulo)} /></h1>
             <p class="guia-descripcion"><Fragment set:html={formatoTexto(descripcion)} /></p>
+            <FirmaAutor />
           </div>
         </header>
         {antesDeEmpezar.length > 0 && <section class="guia-pantalla"><div class="guia-interior"><p class="guia-ceja">01 | ANTES DE EMPEZAR</p><h2>{tituloAntesDeEmpezar}</h2>{antesDeEmpezar.map(texto => <p><Fragment set:html={formatoTexto(texto)} /></p>)}</div></section>}

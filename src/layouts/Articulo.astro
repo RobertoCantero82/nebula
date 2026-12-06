@@ -7,6 +7,7 @@ import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
 import Cabecera from '../components/Cabecera.astro';
 import PausaNebula from '../components/PausaNebula.astro';
 import CompartirCosme from '../components/CompartirCosme.astro';
+import FirmaAutor from '../components/FirmaAutor.astro';
 import { parse, renderSync } from 'ultrahtml';
 
 const { titulo, descripcion, tema, serie, fecha, cifraDestacada, etiquetaCifra, metodologia, imagenPortada, reconocimiento, relacionados = [], actual } = Astro.props;
@@ -84,7 +85,7 @@ const datosEstructurados = {
         <p class="articulo-ceja">{serie === 'trama' ? 'CINE | TRAMA' : tema}</p>
         <h1>{titulo}</h1>
         {descripcion && <p class="descripcion-articulo">{descripcion}</p>}
-        <p class="articulo-firma">Por <a href="/trabaja-conmigo/">Roberto Cantero</a></p>
+        <FirmaAutor />
         {cifraDestacada && <div class="articulo-cifra">
           <p class="articulo-cifra-valor">{cifraDestacada}</p>
           {etiquetaCifra && <p class="articulo-cifra-etiqueta">{etiquetaCifra}</p>}
@@ -152,10 +153,6 @@ const datosEstructurados = {
   .articulo-cifra-valor { margin:0; color:#1b1836; font:600 1rem/1.35 var(--font-mono); }
   .articulo-cifra-etiqueta { margin:.15rem 0 0; color:#454252; font: .7rem/1.4 var(--font-body); }
   .articulo-ceja { color:#355bc2; font:600 12px var(--font-mono); letter-spacing:.12em; text-transform:uppercase; text-align:center; margin:0 0 1.1rem; }
-  .articulo-firma { margin:0 auto 1.25rem; color:#1b1836; font:600 .85rem/1.5 var(--font-body); text-align:center; }
-  .articulo-firma a { color:#3558bd; text-decoration:none; text-underline-offset:4px; }
-  .articulo-firma a:hover, .articulo-firma a:focus-visible { text-decoration:underline; }
-  .articulo-firma a:focus-visible { outline:2px solid #3558bd; outline-offset:4px; }
   .articulo-principal { padding-bottom:3rem; }
   .contenido-articulo { max-width:none; }
   .articulo-seccion { background:#f7f5f0; padding:clamp(3rem,6vw,4.75rem) 1.5rem; }
