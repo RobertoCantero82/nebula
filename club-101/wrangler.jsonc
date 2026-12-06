@@ -5,7 +5,7 @@
   "compatibility_date": "2026-12-01",
   "preview_urls": false,
   "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } },
-  "vars": { "ALTAS_ACTIVAS": "false", "ENVIOS_ACTIVOS": "false", "ORIGEN_SERVICIO": "https://nebula-club-101.natsurober.workers.dev" },
+  "vars": { "ALTAS_ACTIVAS": "true", "ENVIOS_ACTIVOS": "true", "ORIGEN_SERVICIO": "https://nebula-club-101.natsurober.workers.dev" },
   "triggers": { "crons": ["*/5 * * * *"] },
   "d1_databases": [
     {
