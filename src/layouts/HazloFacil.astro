@@ -62,6 +62,7 @@ const instante = fechaPublicacion(pieza.data).getTime();
             <p class="guia-descripcion"><Fragment set:html={formatoTexto(descripcion)} /></p>
             <FirmaAutor />
           </div>
+          {pieza.data.creditoImagenApertura && pieza.data.enlaceImagenApertura && <a class="guia-credito-imagen" href={pieza.data.enlaceImagenApertura} target="_blank" rel="noopener noreferrer">Imagen: {pieza.data.creditoImagenApertura}</a>}
         </header>
         {antesDeEmpezar.length > 0 && <section class="guia-pantalla"><div class="guia-interior"><p class="guia-ceja">01 | ANTES DE EMPEZAR</p><h2>{tituloAntesDeEmpezar}</h2>{antesDeEmpezar.map(texto => <p><Fragment set:html={formatoTexto(texto)} /></p>)}</div></section>}
         <PausaNebula tipo="club" actual={pieza} />
@@ -156,7 +157,8 @@ const instante = fechaPublicacion(pieza.data).getTime();
 
 <style>
   .guia { max-width:none; padding:0 0 4rem; }
-  .guia-cabecera { min-height:75svh; position:relative; isolation:isolate; display:grid; place-items:center; overflow:hidden; padding:4rem 1.5rem; background:#f3f0e8; text-align:center; }
+  .guia-cabecera { min-height:100svh; position:relative; isolation:isolate; display:grid; place-items:center; overflow:hidden; padding:4rem 1.5rem; background:#f3f0e8; text-align:center; }
+  .guia-credito-imagen { position:absolute; bottom:1rem; right:1.5rem; color:#282828; font-size:.75rem; text-decoration:underline; text-underline-offset:.2em; }
   .guia-portada-fondo { position:absolute; inset:0; z-index:-1; overflow:hidden; }
   .guia-portada-fondo img { width:100%; height:100%; object-fit:cover; filter:blur(3px); transform:scale(1.03); }
   .guia-portada-fondo::after { content:''; position:absolute; inset:0; background:rgba(247,245,240,.72); }
@@ -171,5 +173,5 @@ const instante = fechaPublicacion(pieza.data).getTime();
   .guia-pasos>li { border-top:1px solid #d5beb1; }
   .guia-pasos h3 { margin:0 0 .8rem; font-size:1.35rem; }
   .guia-fuentes h3 { font-size:1.1rem; }
-  @media(max-width:720px) { .guia-cabecera { min-height:65svh; } .guia-titular h1 { font-size:clamp(2.35rem,9vw,3.5rem); } }
+  @media(max-width:720px) { .guia-titular h1 { font-size:clamp(2.35rem,9vw,3.5rem); } }
 </style>
