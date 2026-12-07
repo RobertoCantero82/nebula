@@ -33,10 +33,13 @@ Para `hazlo-facil`, escribe pasos accionables en orden real, explica el resultad
 
 ## Redacta e integra
 
+Si el usuario no facilita una imagen, intenta encontrar una fotografía gratuita y pertinente en Unsplash; comprueba su licencia y acredita al autor con enlace a la imagen. Si no encuentras una adecuada, busca en otras fuentes con derechos verificables.
+
 Para las piezas de Actualidad, elige una imagen real relacionada con la noticia, como una fotografía o material oficial, en lugar de generar una ilustración. Comprueba antes que se puede publicar y acredita su procedencia con un enlace a la fuente; si no se pueden confirmar los derechos, no la publiques. La imagen de portada debe medir exactamente 1280 × 720 píxeles (formato 16:9); adapta la imagen mediante recorte y redimensionado sin deformarla y comprueba las dimensiones del archivo final. Usa la misma imagen como miniatura en portada y como fondo de la apertura del artículo: ocupa toda la pantalla del titular, con el texto encima y un desenfoque suave que permita reconocer la imagen. Ajusta la capa de contraste para que el titular se lea bien. Comprueba el encuadre, la legibilidad y el crédito en escritorio y móvil. Sigue los campos y las capacidades del esquema y el layout vigentes; si faltan, adapta la implementación antes de dar el diseño por terminado.
 
 - Usa un titular claro con una tensión honesta; la descripción debe aportar contexto, no repetirlo.
-- Explica tecnicismos dentro de la narración. Mantén frases cortas y evita lenguaje promocional.
+- No utilices nunca el signo de punto y coma en los textos editoriales de Actualidad.
+- Explica cada idea con rigor y de forma sencilla para que pueda entenderla cualquier lector, sin conocimientos previos. Usa palabras cotidianas, frases cortas y ejemplos claros. Si un tecnicismo es necesario, explícalo dentro de la narración. Aplica este criterio también al titular, la descripción, los interactivos y los textos de gráficos. Evita el lenguaje promocional.
 - Atribuye expresamente cifras, fechas futuras, prestaciones y planes comunicados por empresas.
 - No generalices desde un único caso clínico, un prototipo, una nota de prensa o una muestra pequeña.
 - Guarda la pieza en `src/content/actualidad/AAAA-MM-DD/<slug>.md` con la fecha editorial correcta.
