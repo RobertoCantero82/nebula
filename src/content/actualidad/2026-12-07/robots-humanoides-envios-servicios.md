@@ -4,7 +4,7 @@ palabraDestacada: "robots humanoides"
 descripcion: "Counterpoint calcula que se enviaron más de 16.000 robots humanoides en el tercer trimestre de 2026. La atención al público gana terreno entre sus usos."
 categoria: tecnologia
 fecha: 2026-12-07
-hora: "00:00"
+hora: "09:00"
 imagenPortada: "/imagenes/actualidad/unitree-g1-robots-humanoides.jpg"
 imagenApertura: "/imagenes/actualidad/unitree-g1-robots-humanoides.jpg"
 altImagenApertura: "Un robot humanoide Unitree G1 en la feria UAV Expo de 2024."
