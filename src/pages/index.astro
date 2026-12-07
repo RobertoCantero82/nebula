@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import { temaPrincipal } from '../utils/temas';
 import { fechaPublicacion, estaPublicada } from '../utils/publicacion';
+import { esDiaDeDescanso } from '../utils/descanso';
 import '../styles/global.css';
 import RelojActualidad from '../components/RelojActualidad.astro';
 import Cosme from '../components/Cosme.astro';
@@ -20,8 +21,7 @@ const contenidoEspera = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64
 </svg><span>En desarrollo</span><p>Este espacio se completará con la actualidad de hoy.</p>`;
 
 const ahora = new Date();
-const diaSemanaMadrid = new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Madrid', weekday: 'short' }).format(ahora);
-const esFinDeSemana = diaSemanaMadrid === 'Sat' || diaSemanaMadrid === 'Sun';
+const esDescanso = esDiaDeDescanso(ahora);
 const publicados = (await getCollection('articulos')).filter((a) => a.data.fecha <= ahora).sort((a, b) => b.data.fecha.getTime() - a.data.fecha.getTime());
 const todasLasNoticias = await getCollection('actualidad');
 const actualidad = todasLasNoticias.filter(pieza => estaPublicada(pieza.data, ahora));
@@ -104,17 +104,17 @@ const seccionesActualidad = [
       <a href="/actualidad/">Ver todas las noticias <span aria-hidden="true">→</span></a>
     </header>
     <template data-actualidad-espera><div class="actualidad-espera" set:html={contenidoEspera} /></template>
-    <div class="actualidad-descanso" data-actualidad-descanso hidden={!esFinDeSemana}>
+    <div class="actualidad-descanso" data-actualidad-descanso hidden={!esDescanso}>
       <svg class="actualidad-pausa" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false">
         <circle cx="32" cy="32" r="27" fill="none" stroke="currentColor" stroke-width="2" />
         <path d="M26 23v18m12-18v18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="5" />
       </svg>
-      <p class="actualidad-descanso-etiqueta">Volvemos el lunes</p>
-      <h2>El fin de semana también se descansa</h2>
-      <p>La actualidad vuelve el lunes. Mientras tanto, tienes historias por descubrir en Nebula.</p>
+      <p class="actualidad-descanso-etiqueta">Hoy descansamos</p>
+      <h2>Los fines de semana y festivos también se descansa</h2>
+      <p>La actualidad y Cosme vuelven el próximo día de publicación. Mientras tanto, tienes historias por descubrir en Nebula.</p>
       <a href="/articulos/">Explorar los análisis <span aria-hidden="true">→</span></a>
     </div>
-    <div class="actualidad-cuadricula" hidden={esFinDeSemana}>
+    <div class="actualidad-cuadricula" hidden={esDescanso}>
       {seccionesActualidad.map(({ clave, nombre, numero, pieza }, indice) => pieza ? (
         <article data-casilla={clave} data-noticia={pieza.id} class:list={['actualidad-casilla', `actualidad-${clave}`, 'tiene-pieza', { 'actualidad-con-portada': Boolean(pieza.data.imagenPortada) }]}>
           <div class="actualidad-meta"><span>{nombre}</span></div>

@@ -2,6 +2,7 @@
   [data-publicar][hidden], .dia-actualidad[hidden] { display: none !important; }
 </style>
 <script>
+  import { esDiaDeDescanso } from '../utils/descanso';
   const diaMadrid = (fecha: Date) => new Intl.DateTimeFormat('sv-SE', {
     timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit',
   }).format(fecha);
@@ -17,13 +18,12 @@
         fecha.dateTime = hoy;
         fecha.textContent = new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/Madrid', weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(ahora);
       }
-      const diaSemana = new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Madrid', weekday: 'short' }).format(ahora);
-      const esFinDeSemana = diaSemana === 'Sat' || diaSemana === 'Sun';
+      const esDescanso = esDiaDeDescanso(ahora);
       const descanso = portada.querySelector<HTMLElement>('[data-actualidad-descanso]');
       const cuadricula = portada.querySelector<HTMLElement>('.actualidad-cuadricula');
       if (descanso && cuadricula) {
-        descanso.hidden = !esFinDeSemana;
-        cuadricula.hidden = esFinDeSemana;
+        descanso.hidden = !esDescanso;
+        cuadricula.hidden = esDescanso;
       }
       const plantillas = [...portada.querySelectorAll<HTMLTemplateElement>('[data-noticia-plantilla]')];
       portada.querySelectorAll<HTMLElement>('.actualidad-cuadricula > [data-casilla]').forEach(casilla => {
