@@ -49,7 +49,10 @@ No llames predicción a una extrapolación sin validación ni conviertas una pun
 - Guarda la pieza en `src/content/articulos/<slug>.md`. El slug debe ser corto, descriptivo y estable.
 - Ajusta el frontmatter al esquema vigente. Como mínimo, incluye `titulo`, `descripcion`, `tema` y `fecha`; usa `imagenPortada` para la portada requerida.
 - Escribe `imagenPortada` como ruta pública del recurso, siguiendo la convención vigente de los artículos comparables.
-- Usa HTML, CSS o JavaScript embebido solo cuando la interacción ayude a entender una relación que el texto no explica igual de bien. Da a cada elemento un identificador único y cuida teclado, contraste, texto alternativo y adaptación móvil.
+- Los artículos de análisis de Nebula cuentan los datos también de forma visual. Planifica e integra gráficos que ayuden a entender los hallazgos, comparaciones o evolución, en lugar de limitar la pieza a párrafos de texto.
+- Incorpora al menos una interacción cuando permita al lector explorar una relación, hacer una apuesta o comparar escenarios relevantes. Identifica los supuestos y distingue hechos, simulaciones y predicciones. Si no ayuda a comprender el tema, explica esa decisión en la entrega.
+- Busca un vídeo pertinente y accesible que amplíe el contexto, de una fuente identificada; intégralo con título, crédito y enlace. Si no existe uno adecuado, indícalo en la entrega, sin incorporar material de relleno.
+- Distribuye los recursos a lo largo del relato y evita desvelar el giro en la cifra destacada cuando el artículo busque mantener la sorpresa. Da a cada elemento un identificador único y cuida teclado, contraste, texto alternativo y adaptación móvil; comprueba el resultado en escritorio y móvil.
 - No inventes cifras para completar una visualización. Las etiquetas, unidades, escalas y notas deben permitir interpretar el gráfico sin adivinar.
 
 ## Conserva la reproducibilidad

@@ -452,3 +452,15 @@ a:any-link:is(:hover, :focus-visible, :active) :is(h1, h2, h3, strong) { text-de
 
 /* Cuando el texto enlazado es un bloque, solo ese bloque dibuja la línea. */
 a:any-link:is(:hover, :focus-visible, :active):has(:is(h1, h2, h3, strong, .continuo-titulo)) { text-decoration-line: none !important; }
+
+/* Los enlaces dentro del contenido editorial deben reconocerse también en pantallas táctiles. */
+.cuerpo-articulo :is(p, li, figcaption, blockquote) a:any-link {
+  color: #284da8;
+  text-decoration-line: underline !important;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .18em;
+}
+.cuerpo-articulo :is(p, li, figcaption, blockquote) a:any-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
