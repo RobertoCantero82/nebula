@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/la-busqueda-dexter-portada.png"
+imagenPortada: "/imagenes/la-busqueda-dexter-portada.webp"
 titulo: "La conexión entre 'La búsqueda' y 'Dexter' estaba delante de nosotros"
 descripcion: "Una aventura en busca de un tesoro y una serie criminal esconden una conexión que quizá se te haya pasado por alto."
 tema: "CINE"

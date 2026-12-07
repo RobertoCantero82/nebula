@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/aves_ruidosas_portada.png"
+imagenPortada: "/imagenes/aves_ruidosas_portada.webp"
 titulo: "El concurso para encontrar el ave más ruidosa tenía una regla injusta"
 descripcion: "Tres aves parecían disputarse el récord mundial. Al darles las mismas oportunidades, la campeona cambió."
 tema: "CIENCIA"

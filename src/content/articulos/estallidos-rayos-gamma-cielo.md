@@ -4,7 +4,7 @@ descripcion: 'Un análisis de 4.408 estallidos de rayos gamma muestra por qué c
 tema: 'CIENCIA'
 categoriaClub: ciencia
 fecha: 2026-10-30
-imagenPortada: '/imagenes/estallidos_rayos_gamma_portada.png'
+imagenPortada: '/imagenes/estallidos_rayos_gamma_portada.webp'
 cifraDestacada: '238'
 etiquetaCifra: 'estallidos detectados al año de media'
 textoContinuo: "Cada año se detectan una media de 238 estallidos de rayos gamma y pueden aparecer en cualquier dirección del cielo"

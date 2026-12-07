@@ -4,7 +4,7 @@ descripcion: "La inteligencia artificial ya forma parte de la vida de millones d
 tema: "TECNOLOGÍA"
 categoriaClub: tecnologia
 fecha: 2026-12-03T15:00:00+01:00
-imagenPortada: "/imagenes/ia-generativa-espana-portada.png"
+imagenPortada: "/imagenes/ia-generativa-espana-portada.webp"
 cifraDestacada: "63,8 puntos"
 etiquetaCifra: "separan al grupo más joven del mayor"
 metodologia: "EDA de la tabla agregada sobre IA generativa de la encuesta TIC en hogares del INE de 2026. Comparo porcentajes por edad y finalidad en población de 16 a 74 años. Datos declarados, redondeados y referidos a los últimos tres meses. No uso microdatos ni hago predicciones."

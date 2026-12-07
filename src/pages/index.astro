@@ -77,7 +77,7 @@ const seccionesActualidad = [
 <main>
   <aside class="club-invitacion contenedor" aria-label="Club 101">
     <div class="club-invitacion-enlace">
-      <img src="/imagenes/cosme-club-101.png" alt="" width="72" height="72" />
+      <img src="/imagenes/cosme-club-101-optimizada.webp" alt="" width="72" height="72" />
       <span class="club-invitacion-texto"><strong>Club 101</strong><span>Elige tus temas favoritos de Nebula y recíbelos en tu correo.</span></span>
       <a class="club-invitacion-cta" href="/club-101/">Descubre el club <span aria-hidden="true">→</span></a>
     </div>
@@ -115,10 +115,10 @@ const seccionesActualidad = [
       <a href="/articulos/">Explorar los análisis <span aria-hidden="true">→</span></a>
     </div>
     <div class="actualidad-cuadricula" hidden={esFinDeSemana}>
-      {seccionesActualidad.map(({ clave, nombre, numero, pieza }) => pieza ? (
+      {seccionesActualidad.map(({ clave, nombre, numero, pieza }, indice) => pieza ? (
         <article data-casilla={clave} data-noticia={pieza.id} class:list={['actualidad-casilla', `actualidad-${clave}`, 'tiene-pieza', { 'actualidad-con-portada': Boolean(pieza.data.imagenPortada) }]}>
           <div class="actualidad-meta"><span>{nombre}</span></div>
-          <div class="actualidad-arte" aria-hidden="true">{pieza.data.imagenPortada && <img src={pieza.data.imagenPortada} alt="" loading="lazy" decoding="async" />}</div>
+          <div class="actualidad-arte" aria-hidden="true">{pieza.data.imagenPortada && <img src={pieza.data.imagenPortada} alt="" loading={indice === 0 ? 'eager' : 'lazy'} fetchpriority={indice === 0 ? 'high' : undefined} decoding="async" />}</div>
           <div class="actualidad-contenido">
             <h2>{(() => { const { antes, palabra, despues } = fragmentarTitular(pieza.data.titulo, pieza.data.palabraDestacada); return <>{antes}<span class="actualidad-palabra">{palabra}</span>{despues}</>; })()}</h2>
           </div>

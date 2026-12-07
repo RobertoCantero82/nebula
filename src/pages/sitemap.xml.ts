@@ -27,6 +27,9 @@ export const GET: APIRoute = async ({ site }) => {
     { url: base.href },
     { url: new URL('trabaja-conmigo/', base).href },
     { url: new URL('laboratorio/', base).href },
+    { url: new URL('laboratorio/lo-que-te-preocupa/', base).href },
+    { url: new URL('club-101/', base).href },
+    { url: new URL('colabora/', base).href },
     { url: new URL('articulos/', base).href },
     { url: new URL('actualidad/', base).href },
     { url: new URL('trama/', base).href },
@@ -35,17 +38,15 @@ export const GET: APIRoute = async ({ site }) => {
     { url: new URL('privacidad/', base).href },
     ...articulos.map((articulo) => ({
       url: new URL(`articulos/${articulo.id}/`, base).href,
-      fecha: articulo.data.fecha.toISOString().slice(0, 10),
     })),
     ...actualidad.map((pieza) => ({
       url: new URL(`actualidad/${pieza.id}/`, base).href,
-      fecha: pieza.data.fecha.toISOString().slice(0, 10),
     })),
   ];
 
-  const urls = paginas.map(({ url, fecha }) => `
+  const urls = paginas.map(({ url }) => `
   <url>
-    <loc>${escaparXml(url)}</loc>${fecha ? `\n    <lastmod>${fecha}</lastmod>` : ''}
+    <loc>${escaparXml(url)}</loc>
   </url>`).join('');
 
   return new Response(

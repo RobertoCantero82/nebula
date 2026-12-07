@@ -4,7 +4,7 @@ descripcion: "De la pareja de 'Bonnie y Clyde' al coche de 'A todo gas': un cat�
 tema: "CINE"
 categoriaClub: extra
 fecha: 2026-11-26T15:00:00+01:00
-imagenPortada: "/imagenes/gta_vi_cine_portada.png"
+imagenPortada: "/imagenes/gta_vi_cine_portada.webp"
 cifraDestacada: "38"
 etiquetaCifra: "referencias y pistas documentadas"
 metodologia: "EDA de una selección manual de cobertura y declaraciones, consultadas el 26/11/2026. Una obra o familia por ficha; 14 influencias declaradas (cuatro referentes generales del estudio), 15 referencias reportadas y nueve pistas pendientes. Fuentes por fila, límites y exclusiones. Sin revisión visual completa por Nebula ni pretensión de exhaustividad. No estima el total de homenajes del juego."

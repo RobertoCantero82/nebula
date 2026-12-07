@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/reencarnacion_portada.png"
+imagenPortada: "/imagenes/reencarnacion_portada.webp"
 titulo: "¿Qué revelan realmente 1.678 supuestos casos de reencarnación?"
 descripcion: "Estos relatos sitúan los nuevos nacimientos más cerca de las muertes inesperadas. Los datos revelan el verdadero alcance del patrón."
 tema: "CIENCIA"

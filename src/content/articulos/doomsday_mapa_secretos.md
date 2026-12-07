@@ -4,7 +4,7 @@ descripcion: "Un recorrido por los detalles y las teorías del avance, con sus f
 tema: "CINE"
 categoriaClub: extra
 fecha: 2026-11-24T15:00:00+01:00
-imagenPortada: "/imagenes/doomsday_mapa_portada.png"
+imagenPortada: "/imagenes/doomsday_mapa_portada.webp"
 cifraDestacada: "24 pistas"
 etiquetaCifra: "para explorar los secretos"
 metodologia: "EDA de una muestra dirigida de seis páginas consultadas el 24/11/2026. La unidad es una afirmación, no un plano. 24 fichas: 16 detalles reportados por terceros, 6 hipótesis y 2 contextos oficiales. Vídeo oficial y algunos fotogramas comprobados; revisión completa y tiempos de las fichas pendientes. No exhaustivo. No mido consenso de Internet, duración en pantalla ni probabilidades."

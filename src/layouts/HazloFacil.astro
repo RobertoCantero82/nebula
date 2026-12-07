@@ -39,7 +39,7 @@ const instante = fechaPublicacion(pieza.data).getTime();
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=5" />
-    <Seo titulo={`${textoPlano(titulo)} | Hazlo fácil | Nebula`} descripcion={textoPlano(descripcion)} tipo="article" fecha={fecha} />
+    <Seo titulo={`${textoPlano(titulo)} | Hazlo fácil | Nebula`} descripcion={textoPlano(descripcion)} imagen={pieza.data.imagenPortada ?? pieza.data.imagenApertura} tipo="article" fecha={fechaPublicacion(pieza.data)} />
     <script is:inline define:vars={{ instante }}>
       if (Date.now() < instante) document.documentElement.dataset.noticiaPendiente = 'true';
     </script>

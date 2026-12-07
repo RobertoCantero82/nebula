@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/planeta_fenix_portada.png"
+imagenPortada: "/imagenes/planeta_fenix_portada.webp"
 titulo: "Una estrella murió. Sus restos pueden haber formado un planeta"
 descripcion: "Niobio, ausencia de hierro y una señal que se repite cada 4,4 días sostienen una explicación nunca observada alrededor de una enana blanca."
 tema: "CIENCIA"

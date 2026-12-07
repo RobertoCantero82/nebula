@@ -4,7 +4,7 @@ descripcion: "176 precedentes de la era moderna permiten medir la grandeza europ
 tema: "BALONCESTO"
 categoriaClub: extra
 fecha: 2026-10-06T09:00:00+02:00
-imagenPortada: "/imagenes/baskonia_historia_portada.png"
+imagenPortada: "/imagenes/baskonia_historia_portada.webp"
 cifraDestacada: "368"
 etiquetaCifra: "victorias del Baskonia en las 26 temporadas de la Euroliga moderna"
 textoContinuo: "Baskonia ya ha vuelto de sitios peores: 26 temporadas de datos contra el pesimismo"

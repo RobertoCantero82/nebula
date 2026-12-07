@@ -4,7 +4,7 @@ descripcion: "He revisado cuatro informes de Tesla para separar sus planes para 
 tema: "TECNOLOGÍA"
 categoriaClub: tecnologia
 fecha: 2026-12-04T15:00:00+01:00
-imagenPortada: "/imagenes/tesla-promesas-produccion-portada.png"
+imagenPortada: "/imagenes/tesla-promesas-produccion-portada.webp"
 cifraDestacada: ">125.000"
 etiquetaCifra: "Cybercab al año de capacidad instalada declarada, no coches fabricados"
 metodologia: "EDA de ocho registros seleccionados de cuatro informes trimestrales de Tesla, del cierre de 2025 al tercer trimestre de 2026. La cronología recoge anuncios de la empresa, no una auditoría independiente ni todas sus declaraciones. Capacidad, planes y producción son medidas distintas. Sin predicciones."

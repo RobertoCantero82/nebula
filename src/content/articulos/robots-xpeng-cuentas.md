@@ -4,7 +4,7 @@ descripcion: "He revisado las cuentas del fabricante y he creado una calculadora
 tema: "TECNOLOGÍA"
 categoriaClub: tecnologia
 fecha: 2026-12-01T1:00:00+01:00
-imagenPortada: "/imagenes/robots_xpeng_portada.png"
+imagenPortada: "/imagenes/robots_xpeng_portada.webp"
 cifraDestacada: "118.390"
 etiquetaCifra: "coches entregados entre julio y septiembre de 2026"
 metodologia: "EDA de siete trimestres de resultados no auditados de XPeng. Beneficio bruto de vehículos estimado con ingresos y margen publicados y redondeados. Simulaciones trimestrales con precio y margen hipotéticos; no son previsiones ni beneficios netos."

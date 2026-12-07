@@ -49,7 +49,7 @@ const fechaCarpeta = pieza.id.split('/')[0];
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=5" />
     <meta name="theme-color" content="#446ddf" />
-    <Seo titulo={`${textoPlano(titulo)} | Nebula`} descripcion={textoPlano(descripcion)} />
+    <Seo titulo={`${textoPlano(titulo)} | Nebula`} descripcion={textoPlano(descripcion)} imagen={imagenApertura ?? pieza.data.imagenPortada} tipo="article" fecha={fechaPublicacion(pieza.data)} />
   </head>
   <body class={`actualidad actualidad-${categoria} formato-${formato}`}>
     <aside data-aviso-programada data-desbloquear={fechaPublicacion(pieza.data).getTime()}>

@@ -4,7 +4,7 @@ descripcion: "He creado una herramienta interactiva para explorar propuestas sob
 tema: "SOCIEDAD"
 categoriaClub: extra
 fecha: 2026-11-27T15:00:00+01:00
-imagenPortada: "/imagenes/lo_que_te_preocupa_portada.png"
+imagenPortada: "/imagenes/lo_que_te_preocupa_portada.webp"
 cifraDestacada: "7 temas clave"
 etiquetaCifra: "explora, compara y comprueba"
 metodologia: "EDA de un catálogo editorial de 52 fichas de ocho formaciones, consultadas el 27/11/2026 y clasificadas en siete situaciones. Analizo la cobertura de mi selección, no el conjunto de programas ni la calidad de sus medidas. PSOE y VOX se apoyan en resúmenes oficiales; cuatro documentos quedan pendientes. Conservo datos, referencias y dos cuadernos reproducibles. No genero predicciones ni recomendaciones de voto."

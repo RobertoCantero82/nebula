@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/google_datos_portada.png"
+imagenPortada: "/imagenes/google_datos_portada.webp"
 titulo: "Google ya ha puesto su IA en órbita. Ahora viene la parte casi imposible con SpaceX"
 descripcion: "Project Suncatcher ya ha enviado una TPU a órbita, pero convertir el experimento en un centro de datos exige una cadencia de Starship difícil de imaginar."
 tema: "TECNOLOGÍA"

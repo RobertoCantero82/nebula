@@ -4,7 +4,7 @@ descripcion: 'La empresa rozó el millón en 2024. Sus últimas cuentas rebajan 
 tema: 'ECONOMÍA'
 categoriaClub: extra
 fecha: 2026-10-29
-imagenPortada: '/imagenes/byd_empleados_portada.png'
+imagenPortada: '/imagenes/byd_empleados_portada.webp'
 cifraDestacada: '19.910'
 etiquetaCifra: 'empleados de ventaja aproximada sobre las cuatro compañías juntas'
 textoContinuo: "BYD no tiene un millón de empleados, pero todavía supera en unos 19.910 a Toyota, Ford, GM y Tesla juntas"

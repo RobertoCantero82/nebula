@@ -4,7 +4,7 @@ descripcion: "He analizado los restos de 401 especies: en la mitad apenas se con
 tema: "CIENCIA"
 categoriaClub: ciencia
 fecha: 2026-11-30T15:00:00+01:00
-imagenPortada: "/imagenes/cuantos_fosiles_dinosaurio_portada.png"
+imagenPortada: "/imagenes/cuantos_fosiles_dinosaurio_portada.webp"
 cifraDestacada: "0,57 %"
 etiquetaCifra: "de esqueleto conservado de una especie de velociraptor"
 metodologia: "EDA propio del Excel de Cashmore y Butler (2019), con datos hasta diciembre de 2018. Distingo 401 entradas clasificadas como especies válidas y las 455 unidades originales. Uso Summary (SCM2 y ejemplares) y SCM2 (ejemplares individuales), sin recalcular fórmulas. No es un censo actual ni abarca todos los dinosaurios. Conservo código, datos y dos cuadernos ejecutados. No genero predicciones."

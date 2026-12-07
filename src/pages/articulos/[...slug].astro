@@ -8,31 +8,24 @@ export async function getStaticPaths() {
   const articulos = (await getCollection('articulos')).filter(
     (articulo) => articulo.data.fecha <= ahora
   );
-  const mezclar = <T,>(elementos: T[]) => {
-    const resultado = [...elementos];
-    for (let indice = resultado.length - 1; indice > 0; indice -= 1) {
-      const posicion = Math.floor(Math.random() * (indice + 1));
-      [resultado[indice], resultado[posicion]] = [resultado[posicion], resultado[indice]];
-    }
-    return resultado;
-  };
+  const palabrasComunes = new Set(['para', 'como', 'pero', 'esta', 'este', 'esto', 'entre', 'desde', 'hasta', 'sobre', 'cuando', 'donde', 'tiene', 'tienen', 'puede', 'datos', 'historia', 'despues', 'mundo', 'anos', 'porque', 'cambia', 'todos', 'todas']);
+  const palabras = (texto: string) => new Set(
+    (texto.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [])
+      .filter(palabra => palabra.length >= 5 && !palabrasComunes.has(palabra))
+  );
 
   const seleccionarRelacionados = (articuloActual: (typeof articulos)[number]) => {
     const candidatos = articulos.filter(
       (candidato) => candidato.id !== articuloActual.id && candidato.data.serie === articuloActual.data.serie
     );
-    const mismoTema = mezclar(
-      candidatos.filter(
-        (candidato) => candidato.data.tema === articuloActual.data.tema
-      )
-    );
-    const otrosTemas = mezclar(
-      candidatos.filter(
-        (candidato) => candidato.data.tema !== articuloActual.data.tema
-      )
-    );
-
-    return [...mismoTema, ...otrosTemas].slice(0, 3);
+    const terminos = palabras(`${articuloActual.data.titulo} ${articuloActual.data.descripcion}`);
+    return candidatos.map(candidato => {
+      const coincidencias = [...palabras(`${candidato.data.titulo} ${candidato.data.descripcion}`)]
+        .filter(palabra => terminos.has(palabra)).length;
+      return { candidato, coincidencias, mismoTema: candidato.data.tema === articuloActual.data.tema };
+    }).sort((a, b) => b.coincidencias - a.coincidencias || Number(b.mismoTema) - Number(a.mismoTema)
+      || b.candidato.data.fecha.getTime() - a.candidato.data.fecha.getTime()
+      || a.candidato.id.localeCompare(b.candidato.id)).slice(0, 3).map(({ candidato }) => candidato);
   };
 
   return articulos.map((articulo) => ({

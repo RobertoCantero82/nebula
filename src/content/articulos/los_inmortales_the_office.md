@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/los_inmortales_the_office.png"
+imagenPortada: "/imagenes/los_inmortales_the_office.webp"
 titulo: "Esta sí que no la has visto venir: 'Los inmortales' esconde una conexión con 'The Office'"
 descripcion: "Una espada, una oficina y diecinueve años de distancia. La pista que une estas dos ficciones está escrita en un rincón de la pantalla."
 tema: "CINE"
