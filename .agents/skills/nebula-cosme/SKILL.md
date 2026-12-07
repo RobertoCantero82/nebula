@@ -16,6 +16,8 @@ Adapta el alcance a lo que pida el usuario: ideas, creación, cambios o integrac
 
 ## Crea e integra la tira
 
+- Antes de incorporar cualquier imagen al sitio o modificar el JSON, muestra al usuario la tira generada y espera su aprobación expresa. Guarda las propuestas en una ubicación de trabajo fuera de los recursos del sitio. Tras la aprobación, integra la imagen aprobada y realiza las comprobaciones; si solicita cambios, presenta la nueva versión y espera de nuevo su aprobación.
+
 - La referencia visual principal y obligatoria es la primera tira, `public/imagenes/cosme/2026-11-23.png`: consúltala y proporciónala como imagen de referencia al generar. Mantén su paleta, textura, trazo y composición de viñeta. Todas las personas, animales, objetos, fondos y demás elementos deben compartir la estética de animación clásica de Cuphead.
 - Cosme debe conservar siempre el aspecto de esa primera tira: pelo, gafas, rasgos faciales, bigote, perilla y proporciones reconocibles. Pueden variar sus expresiones, postura y vestuario según la historia, sin alterar su identidad. Comprueba su consistencia en los tres paneles.
 - Cuenta el chiste visualmente y evita el texto siempre que sea posible; no dependas de carteles, diálogos ni rótulos para que se entienda. Incluye a otros personajes solo cuando la historia lo requiera.

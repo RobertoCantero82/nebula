@@ -5,11 +5,11 @@ descripcion: "Counterpoint calcula que se enviaron más de 16.000 robots humanoi
 categoria: tecnologia
 fecha: 2026-12-07
 hora: "09:00"
-imagenPortada: "/imagenes/actualidad/unitree-g1-robots-humanoides.jpg"
-imagenApertura: "/imagenes/actualidad/unitree-g1-robots-humanoides.jpg"
-altImagenApertura: "Un robot humanoide Unitree G1 en la feria UAV Expo de 2024."
-creditoImagenApertura: "Sayanesy / Wikimedia Commons · CC0"
-enlaceImagenApertura: "https://commons.wikimedia.org/wiki/File:Unitree_G1.jpg"
+imagenPortada: "/imagenes/actualidad/robots-humanoides-katja-ano.jpg"
+imagenApertura: "/imagenes/actualidad/robots-humanoides-katja-ano.jpg"
+altImagenApertura: "Una niña toca el dedo de una mano robótica blanca."
+creditoImagenApertura: "Katja Ano / Unsplash"
+enlaceImagenApertura: "https://unsplash.com/photos/child-touching-white-robotic-hand-_7ceGXTAtyQ"
 formato: visual
 pantallas:
   - etiqueta: "01 | El cambio"
@@ -26,7 +26,7 @@ pantallas:
     pieImagen: "Unitree presenta su H2-X en un vídeo promocional."
     texto:
       - "Unitree, uno de los fabricantes incluidos en el informe, presenta aquí su **H2-X**. Es una demostración de la compañía, no una prueba independiente de cómo funciona el robot en un trabajo cotidiano."
-      - "El vídeo muestra un modelo distinto del **G1** fotografiado en la portada. Counterpoint señala que la serie G1 fue el principal motor de los envíos de Unitree en el trimestre."
+      - "El vídeo muestra el H2-X. Counterpoint señala que otra serie de Unitree, la **G1**, fue el principal motor de los envíos de la compañía en el trimestre."
   - etiqueta: "03 | Cuatro pistas"
     titulo: "¿Quién envía estos robots y para qué se usan?"
     tipo: interactivo-datos
@@ -58,7 +58,7 @@ fuentes:
   - nombre: "Unitree | Presentación del H2-X"
     url: "https://www.youtube.com/watch?v=Y3zb4o47yqA"
     detalle: "Vídeo promocional del fabricante incluido en la segunda pantalla."
-  - nombre: "Wikimedia Commons | Fotografía del Unitree G1"
-    url: "https://commons.wikimedia.org/wiki/File:Unitree_G1.jpg"
-    detalle: "Fotografía de Sayanesy tomada en 2024 y ofrecida bajo la licencia CC0."
+  - nombre: "Unsplash | Fotografía de portada"
+    url: "https://unsplash.com/photos/child-touching-white-robotic-hand-_7ceGXTAtyQ"
+    detalle: "Fotografía de Katja Ano, publicada bajo la licencia de Unsplash."
 ---
