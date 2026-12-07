@@ -1,0 +1,9 @@
+{
+  "ultimo_mes": "2026-10",
+  "cuota_ultimo": 17.24537037037037,
+  "pronostico_12_meses": 17.89178299215791,
+  "meses_hasta_50": 111,
+  "mae_modelo": 2.921639849852248,
+  "mae_referencia": 3.082843330601833,
+  "test": 12
+}
