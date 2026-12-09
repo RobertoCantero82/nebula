@@ -1,0 +1,43 @@
+---
+const id = import.meta.env.PUBLIC_NEBULA_GA_ID?.trim();
+const configurada = /^G-[A-Z0-9]+$/.test(id ?? '');
+---
+{configurada && (
+  <aside class="aviso-analitica" data-nebula-analytics={id} aria-label="Preferencias de analítica" hidden>
+    <div>
+      <p><strong>Cookies de analítica</strong></p>
+      <p>Si aceptas, usamos Google Analytics para saber qué se lee en Nebula y cómo se llega a la web. Puedes rechazarlo y seguir leyendo.</p>
+      <p><a href="/privacidad/">Más información</a></p>
+    </div>
+    <div class="acciones-analitica">
+      <button type="button" data-nebula-choice="no">Rechazar</button>
+      <button type="button" data-nebula-choice="si">Aceptar</button>
+    </div>
+  </aside>
+)}
+<script>
+  import '../scripts/analitica-nebula.mjs';
+</script>
+<style>
+  .aviso-analitica[hidden] { display: none; }
+  .aviso-analitica {
+    position: fixed; z-index: 1000;
+    inset-inline: max(1rem, (100% - 46rem) / 2);
+    bottom: max(1rem, env(safe-area-inset-bottom));
+    display: flex; flex-wrap: wrap; align-items: end;
+    gap: .75rem; padding: 1rem;
+    color: #1b1836; background: #fff;
+    border: 1px solid #1b1836; border-radius: .75rem;
+    box-shadow: 0 .4rem 1.5rem #1b183633;
+    max-block-size: 55vh; overflow: auto;
+  }
+  .aviso-analitica p { margin: 0 0 .25rem; }
+  .aviso-analitica a { color: #1b1836; text-decoration: underline; }
+  .acciones-analitica { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .acciones-analitica button {
+    background: #f0f3ff; color: #1b1836; font: inherit; cursor: pointer;
+    min-height: 44px; border: 1px solid #1b1836; border-radius: .4rem;
+    padding: .45rem .8rem;
+  }
+  .acciones-analitica button:focus-visible { outline: 2px solid #244eaa; outline-offset: 3px; }
+</style>

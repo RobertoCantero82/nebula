@@ -26,6 +26,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
+      PUBLIC_NEBULA_GA_ID: G-H9Q53ZBG42
       PUBLIC_CLUB_101_ACTIVO: "true"
       PUBLIC_CLUB_101_API: https://nebula-club-101.natsurober.workers.dev
     steps:

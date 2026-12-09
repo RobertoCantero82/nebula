@@ -1,4 +1,5 @@
 ---
+import AnaliticaNebula from './AnaliticaNebula.astro';
 import { getCollection } from 'astro:content';
 import { temas, nombreCategoria } from '../utils/temas';
 import { fechaPublicacion, estaPublicada } from '../utils/publicacion';
@@ -64,6 +65,8 @@ const indiceBusqueda = [
 
 const indiceSeguro = JSON.stringify(indiceBusqueda).replace(/</g, '\\u003c');
 ---
+
+<AnaliticaNebula />
 <header class="cabecera contenedor">
   <div class="cabecera-superior">
     <a class="cabecera-logo" href="/" aria-label="Ir a la portada de Nebula"><img src="/imagenes/logo-nebula-v2-optimizada.webp" width="172" height="57" alt="Nebula" /></a>

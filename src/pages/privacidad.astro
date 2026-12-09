@@ -3,6 +3,7 @@ import '../styles/global.css';
 import Cabecera from '../components/Cabecera.astro';
 import Seo from '../components/Seo.astro';
 import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
+const gaConfigurada = /^G-[A-Z0-9]+$/.test(import.meta.env.PUBLIC_NEBULA_GA_ID?.trim() ?? '');
 ---
 
 <html lang="es">
@@ -25,13 +26,22 @@ import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
       <p>Nebula utiliza Cloudflare Web Analytics para conocer, de forma agregada, cuántas visitas recibe la web, qué páginas se consultan, desde qué sitios llegan los lectores y qué tipos de dispositivo utilizan.</p>
       <p>Esta herramienta no utiliza cookies, no crea perfiles publicitarios y no permite a Nebula identificar ni seguir a visitantes individuales. Cloudflare procesa los datos técnicos necesarios para elaborar estas estadísticas de audiencia y rendimiento.</p>
       <p>La información se emplea exclusivamente para entender qué contenidos resultan útiles y mejorar el funcionamiento de la web. Puedes consultar cómo recoge y trata estos datos Cloudflare en su <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">política de privacidad</a>.</p>
+      {gaConfigurada && (
+        <section>
+          <h2>Google Analytics (opcional)</h2>
+          <p>Si aceptas las cookies de analítica, Nebula usa Google Analytics 4 para medir qué contenidos se leen y desde dónde se llega a ellos, por ejemplo, desde un enlace de una campaña en redes. Google procesa los datos de visita para generar estas estadísticas. No lo usamos para personalizar anuncios ni enviamos a esta herramienta los datos de las suscripciones a Club 101.</p>
+          <p>Las cookies de Google Analytics (<code>_ga</code> y <code>_ga_*</code>) ayudan a distinguir visitas y sesiones. Las cookies están configuradas para durar hasta seis meses. Guardamos también tu elección durante seis meses en este navegador. Rechazar no limita la lectura. Puedes cambiar de idea en cualquier momento aquí:</p>
+          <p><button type="button" class="ajustes-analitica" data-nebula-analytics-open>Preferencias de analítica</button></p>
+          <p>Más información sobre <a href="https://policies.google.com/technologies/partner-sites?hl=es">cómo trata Google estos datos</a>.</p>
+        </section>
+      )}
       <h2>Club 101</h2>
       <p>Cuando Club 101 esté disponible, podrás solicitar recibir por correo las secciones de Nebula que elijas. Para gestionar la suscripción necesitaremos tu dirección de correo, tus preferencias, la frecuencia elegida y el estado y las fechas de tu suscripción. Solo la activaremos cuando confirmes la dirección desde el correo que te enviaremos.</p>
       <p>Utilizaremos esos datos para gestionar tu alta y enviarte los contenidos solicitados, con tu consentimiento. Podrás cambiar tus preferencias o darte de baja mediante las opciones que facilitaremos. Puedes retirar tu consentimiento o pedir acceso, rectificación o supresión escribiendo a la dirección de contacto indicada abajo.</p>
       <p>Para prestar el servicio utilizaremos Cloudflare para alojar la base de datos y proteger el formulario, y Brevo para enviar los mensajes. El correo dirigido a club@diarionebula.es se reenvía a la dirección de contacto mediante ImprovMX. Conservaremos los datos mientras la suscripción esté activa y después durante el tiempo necesario para gestionar la baja y atender las obligaciones que correspondan.</p>
       <h2>Responsable y contacto</h2>
       <p>El responsable de Nebula es Roberto Cantero. Para cualquier consulta relacionada con esta información puedes escribir a <a href="mailto:robertocanterogomez@gmail.com">robertocanterogomez@gmail.com</a>.</p>
-      <p class="actualizacion">Última actualización: 29 de octubre de 2026.</p>
+      <p class="actualizacion">Última actualización: {gaConfigurada ? '9 de diciembre de 2026' : '29 de octubre de 2026'}.</p>
     </main>
 
     <footer class="pie-pagina contenedor">
