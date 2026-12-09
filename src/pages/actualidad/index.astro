@@ -93,4 +93,9 @@ const fecha = (valor: Date) => new Intl.DateTimeFormat('es-ES', {
   .dia-actualidad a:focus-visible{outline:2px solid #446ddf;outline-offset:4px}
   .dia-actualidad h3{font-size:clamp(1rem,1.7vw,1.3rem);line-height:1.2;margin:0}
   @media(max-width:700px){.dia-actualidad{grid-template-columns:1fr}.archivo-noticia{grid-template-columns:1fr;gap:.5rem}}
+
+/* Ritmo de portada y pantallas compartido con los artículos. */
+
+.archivo-actualidad>header{text-align:center;background:#f3f0e8;margin:0 calc(50% - 50vw) 2.5rem;padding:4rem max(1.5rem,calc((100vw - 900px)/2));min-height:45svh;display:flex;flex-direction:column;justify-content:center;border:0}
+.archivo-actualidad{padding-top:0}.archivo-actualidad h1{font-size:clamp(2.4rem,4.6vw,4.6rem);line-height:1.04}
 </style>

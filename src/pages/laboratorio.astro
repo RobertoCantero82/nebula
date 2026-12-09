@@ -297,4 +297,15 @@ const proyectos = [
     .ampliar:hover img { transform: none; }
     :global(html) { scroll-behavior: auto; }
   }
+
+/* Ritmo de portada y pantallas compartido con los artículos. */
+
+.laboratorio{max-width:none;width:100%;padding:0}
+.introduccion{min-height:65svh;background:#f3f0e8;padding:clamp(3rem,6vw,5rem) max(1.5rem,calc((100% - 980px)/2))}
+.introduccion h1{font-size:clamp(2.4rem,4.6vw,4.6rem);line-height:1.04}
+.laboratorio>aside:not(.autor){max-width:980px;margin:2rem auto!important}
+.proyecto{max-width:none;padding:clamp(3rem,6vw,4.75rem) max(1.5rem,calc((100% - 980px)/2));border:0}
+.proyecto:nth-child(even){background:#f6e8df}
+.autor{max-width:980px;margin:auto;padding:clamp(3rem,6vw,4.75rem) 1.5rem}
+@media(max-width:1028px){.laboratorio>aside:not(.autor){margin:2rem 1.5rem!important}}
 </style>

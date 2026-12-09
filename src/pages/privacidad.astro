@@ -20,8 +20,8 @@ import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
     <Cabecera activa="privacidad" />
 
     <main class="contenedor privacidad">
-      <p class="indice">PRIVACIDAD</p>
-      <h1>Cómo se mide la audiencia de Nebula</h1>
+      <header class="privacidad-portada"><p class="indice">PRIVACIDAD</p>
+      <h1>Cómo se mide la audiencia de Nebula</h1></header>
       <p>Nebula utiliza Cloudflare Web Analytics para conocer, de forma agregada, cuántas visitas recibe la web, qué páginas se consultan, desde qué sitios llegan los lectores y qué tipos de dispositivo utilizan.</p>
       <p>Esta herramienta no utiliza cookies, no crea perfiles publicitarios y no permite a Nebula identificar ni seguir a visitantes individuales. Cloudflare procesa los datos técnicos necesarios para elaborar estas estadísticas de audiencia y rendimiento.</p>
       <p>La información se emplea exclusivamente para entender qué contenidos resultan útiles y mejorar el funcionamiento de la web. Puedes consultar cómo recoge y trata estos datos Cloudflare en su <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">política de privacidad</a>.</p>
@@ -50,4 +50,6 @@ import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
   .privacidad p { font-size: 1.05rem; line-height: 1.75; }
   .privacidad .indice, .privacidad .actualizacion { font-family: var(--font-mono); font-size: .75rem; }
   .privacidad a, .pie-pagina a { color: inherit; text-underline-offset: 4px; }
+
+.privacidad{padding-top:0}.privacidad-portada{text-align:center;background:#f3f0e8;margin:0 calc(50% - 50vw) 3rem;padding:4rem 1.5rem;min-height:45svh;display:flex;flex-direction:column;justify-content:center;align-items:center}.privacidad-portada h1{max-width:900px;font-size:clamp(2.4rem,4.6vw,4.6rem);line-height:1.04}.privacidad-portada .indice{color:#355bc2;font-weight:600;letter-spacing:.12em}
 </style>
