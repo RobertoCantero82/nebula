@@ -15,7 +15,7 @@ Explica en lenguaje sencillo:
 
 - Si parece viable un EDA, un modelo predictivo reproducible, ambos o ninguno, y por qué. Para predecir, considera la disponibilidad de datos suficientes, una variable objetivo, la separación de entrenamiento y prueba, una referencia sencilla y una evaluación adecuada. Si falta información, presenta la viabilidad como provisional.
 - Qué preguntas o puntos de vista periodísticos concretos permitirían abordar los datos, qué información necesitaría cada uno y cuáles son sus principales límites. No presentes hipótesis como resultados.
-- Qué enfoque recomiendas y por qué, incluyendo si conviene descartar la idea o buscar otros datos.
+- Qué enfoque recomiendas y por qué, incluyendo si conviene descartar la idea o buscar otros datos. Cuando aporte claridad, propone una hipótesis concreta y comprobable; después de acordarla, contrástala y comunica también si los datos no la respaldan.
 
 Pide al usuario que elija o ajuste el enfoque y espera su respuesta. Hasta entonces no descargues conjuntos de datos para analizarlos, no ejecutes análisis ni entrenes modelos, y no crees ni modifiques artículos, cuadernos, gráficos o portadas. Si solo pide la valoración, termina con ella. Una elección o autorización expresada ya en la conversación permite continuar con el enfoque acordado; una instrucción explícita del usuario de omitir esta fase también prevalece.
 
@@ -50,9 +50,10 @@ No llames predicción a una extrapolación sin validación ni conviertas una pun
 - Ajusta el frontmatter al esquema vigente. Como mínimo, incluye `titulo`, `descripcion`, `tema` y `fecha`; usa `imagenPortada` para la portada requerida.
 - Escribe `imagenPortada` como ruta pública del recurso, siguiendo la convención vigente de los artículos comparables.
 - Los artículos de análisis de Nebula cuentan los datos también de forma visual. Planifica e integra gráficos que ayuden a entender los hallazgos, comparaciones o evolución, en lugar de limitar la pieza a párrafos de texto.
-- Incorpora al menos una interacción cuando permita al lector explorar una relación, hacer una apuesta o comparar escenarios relevantes. Identifica los supuestos y distingue hechos, simulaciones y predicciones. Si no ayuda a comprender el tema, explica esa decisión en la entrega.
-- Busca un vídeo pertinente y accesible que amplíe el contexto, de una fuente identificada; intégralo con título, crédito y enlace. Si no existe uno adecuado, indícalo en la entrega, sin incorporar material de relleno.
+- Incorpora al menos una interacción visible y fácil de reconocer cuando permita al lector explorar una relación, hacer una apuesta o comparar escenarios relevantes; un simple desplegable informativo no sustituye una interacción útil. Identifica los supuestos y distingue hechos, simulaciones y predicciones. Si no ayuda a comprender el tema, explica esa decisión en la entrega.
+- Busca un vídeo pertinente y accesible que amplíe el contexto, de una fuente identificada; intégralo de forma visible con reproductor, título, crédito y enlace directo. Comprueba en el navegador la carga y, si es posible, la reproducción; informa de cualquier comprobación pendiente. Si no existe uno adecuado, indícalo en la entrega, sin incorporar material de relleno.
 - Distribuye los recursos a lo largo del relato y evita desvelar el giro en la cifra destacada cuando el artículo busque mantener la sorpresa. Da a cada elemento un identificador único y cuida teclado, contraste, texto alternativo y adaptación móvil; comprueba el resultado en escritorio y móvil.
+- Los recuadros editoriales y contenedores de gráficos e interacciones comparten el estilo de referencia: fondo azul suave #eef4fb, esquinas de 16 px y sin borde visible ni sombra; reutiliza la regla común del layout. Conserva bordes y foco visibles en botones y otros controles cuando sean necesarios para usarlos. Alinea la lista de fuentes con la columna de lectura, centrando el bloque sin obligar a centrar el texto de cada enlace. Comprueba ambos detalles en escritorio y móvil.
 - No inventes cifras para completar una visualización. Las etiquetas, unidades, escalas y notas deben permitir interpretar el gráfico sin adivinar.
 
 ## Conserva la reproducibilidad
