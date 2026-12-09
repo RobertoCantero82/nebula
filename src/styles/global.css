@@ -20,6 +20,11 @@ body {
   margin: 0;
 }
 
+.pagina-institucional {
+  --color-accent: #3558bd;
+  --color-accent-2: #8b9ed4;
+}
+
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 img { max-width: 100%; }

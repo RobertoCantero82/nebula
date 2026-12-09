@@ -6,7 +6,7 @@ import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
 ---
 <html lang="es">
 <head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=5"/><Seo titulo="Sobre Nebula" descripcion="Misión, visión, valores y forma de trabajar de Nebula, un medio de periodismo de datos para personas curiosas."/></head>
-<body><Cabecera activa="sobre"/><main>
+<body class="pagina-institucional"><Cabecera activa="sobre"/><main>
 <div class="contenedor volver"><a href="/"><span aria-hidden="true">←</span> Volver a Nebula</a></div>
 <section class="sobre-hero contenedor"><p>SOBRE NEBULA</p><h1>Hay muchos datos ahí fuera. Nebula intenta ponerlos en orden.</h1><span>Nebula es un medio digital que utiliza el análisis de datos para contar historias sobre ciencia, tecnología, cultura, deporte y sociedad.</span></section>
 
@@ -18,7 +18,7 @@ import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
 <section class="origen"><div class="contenedor origen-grid"><div><p>EL NOMBRE</p><h2>De la dispersión al significado</h2></div><div><p>El nombre Nebula nace de «nebulosa».</p><p>Las nebulosas son enormes concentraciones de gas y polvo suspendidas en el espacio. Algunas contienen los restos de una estrella. Otras son el lugar donde comienzan a formarse estrellas nuevas. Desde lejos pueden parecer nubes dispersas y desordenadas, pero dentro de ellas hay materia, fuerzas y procesos capaces de construir algo distinto.</p><p>Con los datos ocurre algo parecido. Suelen estar repartidos entre fuentes, tablas y formatos que, por separado, cuentan muy poco. Mi trabajo consiste en encontrarlos, comprobarlos, conectarlos y ponerlos en orden hasta que aparece una historia.</p><p>Nebula representa ese paso entre la dispersión y el significado. No es un lugar donde acumular cifras, sino un medio donde los datos empiezan a tomar forma.</p></div></div></section>
 
 <section class="identidad contenedor"><header><p>CONOCE A COSME</p><h2>Una mirada que acompaña a Nebula</h2></header><div class="identidad-grid">
-<article><span>EL PERSONAJE</span><p>Cosme recorre Nebula con curiosidad, humor y una forma muy suya de mirar lo que pasa.</p></article>
+<article><span>EL PERSONAJE</span><img class="cosme-presentacion" src="/imagenes/cosme-compartir.png" alt="Cosme, el personaje de Nebula" width="125" height="125" loading="lazy" /><p>Cosme recorre Nebula con curiosidad, humor y una forma muy suya de mirar lo que pasa.</p></article>
 <article><span>SU PAPEL</span><p>En sus viñetas se enfrenta a la actualidad. También aparece entre historias, recomendaciones y pequeños descansos, haciendo de hilo conductor del proyecto.</p><a href="/mas-cosme/">Descubre las tiras de Cosme →</a></article>
 </div></section>
 
@@ -49,6 +49,8 @@ import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
 <section class="autor-nebula contenedor"><img src="/imagenes/roberto-cantero.jpg" alt="Retrato de Roberto Cantero"/><div><p>QUIÉN ESTÁ DETRÁS</p><h2>Roberto Cantero</h2><span>Soy periodista especializado en ciencia y tecnología con formación en ciencia de datos. En Nebula investigo las historias, analizo los datos y desarrollo las herramientas que aparecen en el medio.</span><a href="/trabaja-conmigo/">Conoce mi trayectoria <span aria-hidden="true">→</span></a></div></section>
 </main><footer class="pie-pagina contenedor"><p>© {new Date().getFullYear()} Nebula | Roberto Cantero</p><p><a href="/privacidad/">Privacidad</a></p></footer><CloudflareAnalytics/></body></html>
 <style>
+.origen .origen-grid>div:first-child p,.principios.principios>.contenedor>p{color:#aebff5}
+.cosme-presentacion{display:block;width:125px;height:125px;object-fit:contain;margin:1.5rem 0 0}
 .tecnologia{border-top:1px solid var(--color-border)}@media(min-width:761px) and (max-width:980px){.tecnologia .tipos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 .volver{padding-top:2rem}.volver a{font:12px var(--font-mono);text-decoration:none}.sobre-hero{padding:clamp(4rem,10vw,8rem) 0 clamp(4rem,9vw,7rem)}.sobre-hero>p,.identidad header>p,.origen-grid>div:first-child p,.valores header>p,.contenidos header>p,.voz header>p,.principios>.contenedor>p,.autor-nebula>div>p{color:var(--color-accent);font:11px var(--font-mono);letter-spacing:.09em;margin:0}.sobre-hero h1{font-size:clamp(3rem,8vw,7rem);letter-spacing:-.04em;line-height:.9;margin:1.25rem 0 2rem;max-width:980px}.sobre-hero>span{color:var(--color-secondary-text);display:block;font-size:clamp(1.1rem,2vw,1.35rem);line-height:1.65;max-width:760px}
@@ -58,4 +60,15 @@ import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
 .voz{background:#fff;border-top:1px solid var(--color-border);padding:clamp(5rem,10vw,8rem) 0}.voz header{grid-template-columns:.6fr 1.1fr .7fr}.voz header>span{color:var(--color-secondary-text);line-height:1.65}.voz-grid h3{margin-top:0}.tono-grid{border-top:1px solid var(--color-border);display:grid;grid-template-columns:repeat(3,1fr);margin-top:3rem;padding-top:3rem}.tono-grid article{padding:0 1.5rem}.tono-grid h3{margin-top:1rem}
 .principios{background:var(--color-ink);color:#fff;padding:4rem 0}.principios>.contenedor>div{display:grid;grid-template-columns:repeat(3,1fr);margin-top:2rem}.principios article{border-left:1px solid rgb(255 255 255 / 20%);padding:0 1.5rem}.principios h3{font-size:1.5rem;margin:0 0 .6rem}.principios span{color:#d8d5e5;line-height:1.5}.autor-nebula{display:grid;grid-template-columns:220px 1fr;padding-bottom:6rem;padding-top:6rem}.autor-nebula img{height:100%;object-fit:cover;width:100%}.autor-nebula>div{background:var(--color-ink);color:#fff;padding:clamp(2rem,5vw,4rem)}.autor-nebula h2{font-size:clamp(2.3rem,5vw,4rem);margin:.8rem 0 1rem}.autor-nebula span{color:#d8d5e5;display:block;line-height:1.65;max-width:650px}.autor-nebula a{display:inline-block;font:600 11px var(--font-mono);margin-top:1.5rem}
 @media(max-width:980px){.valores-grid,.voz-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:760px){.identidad header,.valores header,.contenidos header,.voz header,.origen-grid,.autor-nebula{grid-template-columns:1fr}.identidad-grid,.tipos,.tono-grid,.principios>.contenedor>div{grid-template-columns:1fr}.identidad-grid article,.tipos article,.tono-grid article,.principios article{border-left-color:var(--color-accent);border-top:1px solid var(--color-border)}.tono-grid article{padding:1.5rem}.autor-nebula img{aspect-ratio:16/9;object-position:50% 42%}}@media(max-width:520px){.valores-grid,.voz-grid{grid-template-columns:1fr}}
+/* Estructura editorial compartida con el archivo de Actualidad. */
+.sobre-hero{padding:clamp(3rem,8vw,6rem) 0 2.5rem}
+.sobre-hero h1{font-size:clamp(3rem,8vw,6.5rem);line-height:1;margin:1rem 0 1.5rem}
+.identidad,.valores,.contenidos{padding-top:clamp(3rem,6vw,5rem);padding-bottom:clamp(3rem,6vw,5rem)}
+.origen,.principios,.voz{background:var(--color-bg);color:var(--color-ink);border-top:1px solid var(--color-border);padding:clamp(3rem,6vw,5rem) 0}
+.origen .origen-grid>div:first-child p,.principios.principios>.contenedor>p{color:var(--color-accent)}
+.origen-grid>div:last-child p,.principios span{color:var(--color-secondary-text)}
+.principios article{border-color:var(--color-border)}
+.autor-nebula>div{background:#fff;color:var(--color-ink);border:1px solid var(--color-border)}
+.autor-nebula span{color:var(--color-secondary-text)}
+.autor-nebula a{color:var(--color-accent)}
 </style>

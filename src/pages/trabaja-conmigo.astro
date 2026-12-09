@@ -65,7 +65,7 @@ const datosEstructurados = {
     />
     <script type="application/ld+json" set:html={JSON.stringify(datosEstructurados)} />
   </head>
-  <body>
+  <body class="pagina-institucional">
     <Cabecera activa="perfil" />
 
     <main>
@@ -437,4 +437,11 @@ const datosEstructurados = {
   @media (prefers-reduced-motion: reduce) {
     .caso-imagen img { transition: none; }
   }
+/* La misma base clara y los mismos separadores que Actualidad. */
+.perfil-hero{padding-top:clamp(3rem,8vw,6rem);padding-bottom:2.5rem}
+.trayectoria,.contacto{background:var(--color-bg);color:var(--color-ink);border-top:1px solid var(--color-border);padding:clamp(3rem,6vw,5rem) 0}
+.trayectoria .indice-claro,.contacto .indice-claro{color:var(--color-accent)}
+.trayectoria-texto>p{color:var(--color-secondary-text)}
+.medios,.contacto-enlaces a{border-color:var(--color-border)}
+.contacto-enlaces a{color:var(--color-accent)}
 </style>
