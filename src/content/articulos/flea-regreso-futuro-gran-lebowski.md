@@ -22,12 +22,6 @@ Marty McFly y Doc Brown viajan por el tiempo en una saga dirigida por Robert Zem
 
 *El gran Lebowski* llegó en 1998, de la mano de los hermanos Coen. Jeff Bridges interpreta a Jeffrey Lebowski, el Nota: un hombre aficionado a los bolos que acaba metido en un enredo después de que lo confundan con otro Lebowski.
 
-<figure class="trama-fechas" aria-label="Regreso al futuro II: 1989. Regreso al futuro III: 1990. El gran Lebowski: 1998.">
-  <figcaption>Tres estrenos, una cara conocida</figcaption>
-  <div><span><strong>1989</strong>Regreso al futuro II</span><span><strong>1990</strong>Regreso al futuro III</span><span><strong>1998</strong>El gran Lebowski</span></div>
-  <p>Años de estreno originales. Entre la tercera película y la de los Coen hay ocho años.</p>
-</figure>
-
 Una tiene viajes temporales y otra confusiones, alfombras y bolos. Comparten humor, sí, pero eso no bastaría para convertirlas en una conexión especial. La pista está delante de la cámara.
 
 ## Una cara en tres películas
@@ -36,10 +30,7 @@ En la segunda entrega de la saga aparece Needles, un conocido de Marty que conta
 
 En *El gran Lebowski*, en cambio, el mismo intérprete es uno de los nihilistas que complican la vida del Nota. La ropa, el peinado y el ambiente cambian tanto que reconocerlo puede llevar un momento. Su aparición no convierte a Needles y al nihilista en la misma persona: son personajes distintos, interpretados por el mismo actor.
 
-<details class="trama-revelacion">
-<summary>Descubrir quién conecta las películas</summary>
-<p>Es <strong>Flea, bajista de Red Hot Chili Peppers</strong>. El reparto de <a href="https://www.backtothefuture.com/movies/credits-1989">Regreso al futuro II</a> y el de <a href="https://www.backtothefuture.com/movies/credits-1990">la tercera parte</a> lo incluyen como Needles. El <a href="https://bfidatadigipres.github.io/pdf/2021-08-06-big-lebowski.pdf">British Film Institute</a> también lo identifica entre los nihilistas de <em>El gran Lebowski</em>.</p>
-</details>
+Es **Flea, bajista de Red Hot Chili Peppers**. Los créditos de [*Regreso al futuro II*](https://www.backtothefuture.com/movies/credits-1989) y [la tercera parte](https://www.backtothefuture.com/movies/credits-1990) lo incluyen como Needles. El [British Film Institute](https://bfidatadigipres.github.io/pdf/2021-08-06-big-lebowski.pdf) también lo identifica entre los nihilistas de *El gran Lebowski*.
 
 Hay un matiz que importa: Flea no aparece en la primera película de *Regreso al futuro*, la de 1985. El vínculo es con **la segunda y la tercera entregas**. Es una conexión con la saga, pero no con cada una de sus películas.
 
