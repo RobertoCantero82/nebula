@@ -14,18 +14,20 @@ const fechaVisible = (fecha: string) => new Intl.DateTimeFormat('es-ES', { timeZ
 ---
 <section class:list={['cosme', { 'cosme-archivo': archivo }]} data-cosme data-archivo={String(archivo)} hidden={!archivo && descanso} aria-label={archivo ? 'Archivo de Cosme' : 'Cosme contra la actualidad'}>
   <div class="cosme-marco">
-  {!archivo && <header class="cosme-cabecera"><h2 class="cosme-sticker">Cosme <span>contra la actualidad</span></h2></header>}
   <div class="cosme-entregas" data-cosme-entregas>
     {entregas.map((tira, i) => <article class="cosme-entrega" data-cosme-fecha={tira.fecha} data-cosme-publicacion={instanteTira(tira)} hidden={instanteTira(tira) > Date.now() || (!archivo && tira !== ultima)}>
       {archivo && <h2 class="cosme-fecha"><time datetime={tira.fecha}>{fechaVisible(tira.fecha)}</time></h2>}
+      {!archivo && <div class="cosme-comentario"><h2>Cosme contra la actualidad</h2><p>{('textoPortada' in tira && tira.textoPortada) || 'La actualidad, vista por Cosme.'}</p><a href="/mas-cosme/">Más Cosme <span aria-hidden="true">→</span></a></div>}
+      <div class="cosme-ilustraciones">
       <img class="cosme-horizontal" src={tira.imagen} alt={tira.vinetas.join(' ')} width={tira.ancho} height={tira.alto} loading="lazy" decoding="async" />
       <div class="cosme-vertical">{tira.vinetas.map((texto, indice) => <div class="cosme-panel" style={`--panel:${indice};--ratio:${tira.ancho / 3}/${tira.alto}`}><img src={tira.imagen} alt={`Viñeta ${indice + 1} de 3. ${texto}`} width={tira.ancho} height={tira.alto} loading="lazy" decoding="async" /></div>)}</div>
+      </div>
     </article>)}
   </div>
   </div>
 
   <p class="cosme-vacio" data-cosme-vacio hidden={disponibles.length > 0}>La primera aventura de Cosme llegará pronto.</p>
-  {!archivo && <div class="cosme-pie"><p class="cosme-aviso" data-cosme-aviso hidden={!ultima || ultima.fecha === hoy} role="status">Esta es la anterior tira publicada, la próxima aventura de Cosme está por llegar...</p><a class="cosme-mas" href="/mas-cosme/">Más Cosme <span aria-hidden="true">→</span></a></div>}
+  {!archivo && <div class="cosme-pie"><p class="cosme-aviso" data-cosme-aviso hidden={!ultima || ultima.fecha === hoy} role="status">Esta es la anterior tira publicada, la próxima aventura de Cosme está por llegar...</p></div>}
 </section>
 <style>
   .cosme{margin-top:2.25rem;padding-top:0;border-top:0}
@@ -96,6 +98,8 @@ alCargarPagina((escuchar, alSalir) => {
         let entrega = [...contenedor.querySelectorAll<HTMLElement>('[data-cosme-fecha]')].find(e => e.dataset.cosmeFecha === tira.fecha);
         if (!entrega) { entrega = modelo.cloneNode(true) as HTMLElement; entrega.hidden = true; entrega.dataset.cosmeFecha = tira.fecha; contenedor.append(entrega); }
         entrega.dataset.cosmePublicacion = String(instante);
+        const comentario = entrega.querySelector<HTMLElement>('.cosme-comentario p');
+        if (comentario) comentario.textContent = typeof tira.textoPortada === 'string' && tira.textoPortada.trim() ? tira.textoPortada : 'La actualidad, vista por Cosme.';
         const imagen = entrega.querySelector<HTMLImageElement>('.cosme-horizontal')!;
         if (imagen.getAttribute('src') !== tira.imagen) imagen.src = tira.imagen;
         imagen.alt = tira.vinetas.join(' '); imagen.width = tira.ancho; imagen.height = tira.alto;
