@@ -262,7 +262,7 @@ const fechaCarpeta = pieza.id.split('/')[0];
               </figure>
             )}
 
-            <div class:list={['texto-ritmo', { 'texto-ritmo--interactivo-datos': pantalla.tipo === 'interactivo-datos' }]}>{pantalla.texto.map((parrafo) => <p><Fragment set:html={formatoTexto(parrafo)} /></p>)}</div>
+            <div class:list={['texto-ritmo', { 'texto-ritmo--interactivo-datos': pantalla.tipo === 'interactivo-datos', 'texto-ritmo--video': pantalla.tipo === 'video-youtube' || pantalla.tipo === 'video-x' }]}>{pantalla.texto.map((parrafo) => <p><Fragment set:html={formatoTexto(parrafo)} /></p>)}</div>
 
             {pantalla.tipo === 'cierre' && (
               <div class="fuentes">
@@ -398,7 +398,7 @@ const pantallas = [...document.querySelectorAll('[data-pantalla]')];
   .pantalla .ceja { font-size:12px; }
   .visual-recorrido { justify-content:center; }
   .texto-ritmo, .fuentes, .cambios-ocultos, .sistema-xpeng, .visual-hospital, .video-x-actualidad { text-align:left; }
-  .texto-ritmo.texto-ritmo--interactivo-datos { text-align:center; }
+  .texto-ritmo.texto-ritmo--interactivo-datos, .texto-ritmo.texto-ritmo--video { text-align:center; }
   .pantalla h1, :global(.formato-visual) .pantalla h1 { font-size:clamp(2.4rem,4.6vw,4.6rem); line-height:1.04; letter-spacing:-.04em; max-width:23ch; }
   .pantalla h2, :global(.formato-visual) .pantalla h2 { font-size:clamp(1.9rem,3.2vw,3.15rem); line-height:1.08; letter-spacing:-.04em; max-width:23ch; }
   :global(.formato-visual) .pantalla .ceja, :global(.formato-visual) .pantalla h1, :global(.formato-visual) .pantalla h2 { max-width:760px; }
