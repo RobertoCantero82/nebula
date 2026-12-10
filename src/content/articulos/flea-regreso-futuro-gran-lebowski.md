@@ -34,6 +34,27 @@ Es **Flea, bajista de Red Hot Chili Peppers**. Los créditos de [*Regreso al fut
 
 Hay un matiz que importa: Flea no aparece en la primera película de *Regreso al futuro*, la de 1985. El vínculo es con **la segunda y la tercera entregas**. Es una conexión con la saga, pero no con cada una de sus películas.
 
+<div class="flea-cartelera" role="group" aria-labelledby="flea-cartelera-titulo">
+  <p class="flea-cartelera__ceja">TRAMA · CUATRO PELÍCULAS</p>
+  <h3 id="flea-cartelera-titulo">¿Dónde aparece Flea?</h3>
+  <p class="flea-cartelera__instruccion">Elige una película para descubrir su papel.</p>
+  <input type="radio" name="flea-pelicula" id="flea-1985" checked>
+  <label for="flea-1985"><span>1985</span><strong>Regreso al futuro</strong></label>
+  <input type="radio" name="flea-pelicula" id="flea-1989">
+  <label for="flea-1989"><span>1989</span><strong>Regreso al futuro II</strong></label>
+  <input type="radio" name="flea-pelicula" id="flea-1990">
+  <label for="flea-1990"><span>1990</span><strong>Regreso al futuro III</strong></label>
+  <input type="radio" name="flea-pelicula" id="flea-1998">
+  <label for="flea-1998"><span>1998</span><strong>El gran Lebowski</strong></label>
+  <div class="flea-cartelera__resultados">
+    <div class="flea-cartelera__respuesta flea-cartelera__respuesta--1985"><b>No aparece</b><p>La primera aventura de Marty y Doc no incluye a Flea en el reparto.</p></div>
+    <div class="flea-cartelera__respuesta flea-cartelera__respuesta--1989"><b>Needles</b><p>En el futuro, Needles llama por vídeo a Marty y le propone un negocio.</p></div>
+    <div class="flea-cartelera__respuesta flea-cartelera__respuesta--1990"><b>Needles</b><p>De vuelta en 1985, Needles reta a Marty a una carrera en la calle.</p></div>
+    <div class="flea-cartelera__respuesta flea-cartelera__respuesta--1998"><b>Un nihilista</b><p>Flea interpreta a uno de los hombres que se cruzan en el camino del Nota.</p></div>
+  </div>
+  <p class="flea-cartelera__fuente">Créditos: <a href="https://www.backtothefuture.com/movies/credits-1989">Regreso al futuro II</a>, <a href="https://www.backtothefuture.com/movies/credits-1990">III</a> y <a href="https://bfidatadigipres.github.io/pdf/2021-08-06-big-lebowski.pdf">British Film Institute</a>.</p>
+</div>
+
 ## El semáforo que cambia el futuro
 
 **Aviso: a partir de aquí contamos una escena del final de *Regreso al futuro III*.**
@@ -58,3 +79,12 @@ La próxima vez que llegues al semáforo con Marty, fíjate en el conductor que 
 - [Ficha de Regreso al futuro III, American Film Institute](https://catalog.afi.com/Film/58401-BACK-TOTHEFUTUREPARTIII?cp=1&cxt=Filmography2&pos=8&sid=5d38cd83-ac6a-4623-8642-420f359a9a54&sr=0.0983688).
 - [Ficha de El gran Lebowski, British Film Institute](https://bfidatadigipres.github.io/pdf/2021-08-06-big-lebowski.pdf).
 
+
+
+<style>
+.flea-cartelera{margin:2.5rem auto;padding:clamp(1.3rem,4vw,2.4rem);background:#eef4fb;border-radius:16px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem;color:#1b1836}.flea-cartelera__ceja,.flea-cartelera h3,.flea-cartelera__instruccion,.flea-cartelera__resultados,.flea-cartelera__fuente{grid-column:1/-1}.flea-cartelera__ceja{margin:0;color:#3153ad;font:700 .7rem/1.3 var(--font-mono);letter-spacing:.1em}.flea-cartelera h3{margin:.25rem 0 0;font:700 clamp(1.5rem,3vw,2rem)/1.15 var(--font-heading)}.flea-cartelera__instruccion{margin:0 0 .65rem;font-size:.95rem;line-height:1.45}.flea-cartelera input{position:absolute;opacity:0;width:1px;height:1px}.flea-cartelera label{display:flex;flex-direction:column;gap:.45rem;min-height:8rem;padding:1rem .75rem;box-sizing:border-box;border:1px solid #aebfe2;border-radius:10px;background:#fff;cursor:pointer;line-height:1.25}.flea-cartelera label span{font:700 .85rem/1.2 var(--font-mono);color:#3153ad}.flea-cartelera label strong{font:600 .94rem/1.3 var(--font-body)}.flea-cartelera input:checked+label{background:#3153ad;border-color:#3153ad;color:white}.flea-cartelera input:checked+label span{color:white}.flea-cartelera input:focus-visible+label{outline:3px solid #e95d30;outline-offset:3px}.flea-cartelera__resultados{padding:1.1rem 1.2rem;background:#fff;border-radius:10px;min-height:5.7rem}.flea-cartelera__respuesta{display:none}.flea-cartelera__respuesta b{color:#3153ad;font:700 1rem/1.3 var(--font-mono)}.flea-cartelera__respuesta p{margin:.35rem 0 0;line-height:1.45;font-size:.95rem}#flea-1985:checked~.flea-cartelera__resultados .flea-cartelera__respuesta--1985,#flea-1989:checked~.flea-cartelera__resultados .flea-cartelera__respuesta--1989,#flea-1990:checked~.flea-cartelera__resultados .flea-cartelera__respuesta--1990,#flea-1998:checked~.flea-cartelera__resultados .flea-cartelera__respuesta--1998{display:block}.flea-cartelera__fuente{margin:.25rem 0 0;font-size:.75rem;line-height:1.5;color:#505a70}@media(max-width:600px){.flea-cartelera{grid-template-columns:repeat(2,minmax(0,1fr))}.flea-cartelera label{min-height:6.5rem}}
+</style>
+
+<style>
+.flea-cartelera input:checked+label strong{color:#fff!important}
+</style>
