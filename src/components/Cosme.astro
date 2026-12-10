@@ -18,11 +18,8 @@ const fechaVisible = (fecha: string) => new Intl.DateTimeFormat('es-ES', { timeZ
   <div class="cosme-entregas" data-cosme-entregas>
     {entregas.map((tira, i) => <article class="cosme-entrega" data-cosme-fecha={tira.fecha} data-cosme-publicacion={instanteTira(tira)} hidden={instanteTira(tira) > Date.now() || (!archivo && tira !== ultima)}>
       {archivo && <h2 class="cosme-fecha"><time datetime={tira.fecha}>{fechaVisible(tira.fecha)}</time></h2>}
-      {!archivo && <div class="cosme-comentario"><p>COSME Y LA ACTUALIDAD</p><h3>{('textoPortada' in tira && tira.textoPortada) || 'La actualidad, vista por Cosme.'}</h3></div>}
-      <div class="cosme-ilustraciones">
       <img class="cosme-horizontal" src={tira.imagen} alt={tira.vinetas.join(' ')} width={tira.ancho} height={tira.alto} loading="lazy" decoding="async" />
       <div class="cosme-vertical">{tira.vinetas.map((texto, indice) => <div class="cosme-panel" style={`--panel:${indice};--ratio:${tira.ancho / 3}/${tira.alto}`}><img src={tira.imagen} alt={`Viñeta ${indice + 1} de 3. ${texto}`} width={tira.ancho} height={tira.alto} loading="lazy" decoding="async" /></div>)}</div>
-      </div>
     </article>)}
   </div>
   </div>
@@ -99,8 +96,6 @@ alCargarPagina((escuchar, alSalir) => {
         let entrega = [...contenedor.querySelectorAll<HTMLElement>('[data-cosme-fecha]')].find(e => e.dataset.cosmeFecha === tira.fecha);
         if (!entrega) { entrega = modelo.cloneNode(true) as HTMLElement; entrega.hidden = true; entrega.dataset.cosmeFecha = tira.fecha; contenedor.append(entrega); }
         entrega.dataset.cosmePublicacion = String(instante);
-        const comentario = entrega.querySelector<HTMLElement>('.cosme-comentario h3');
-        if (comentario) comentario.textContent = typeof tira.textoPortada === 'string' && tira.textoPortada.trim() ? tira.textoPortada : 'La actualidad, vista por Cosme.';
         const imagen = entrega.querySelector<HTMLImageElement>('.cosme-horizontal')!;
         if (imagen.getAttribute('src') !== tira.imagen) imagen.src = tira.imagen;
         imagen.alt = tira.vinetas.join(' '); imagen.width = tira.ancho; imagen.height = tira.alto;
