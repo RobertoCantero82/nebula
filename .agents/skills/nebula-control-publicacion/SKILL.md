@@ -22,7 +22,7 @@ Audita la pieza y sus archivos relacionados. Si el usuario pidió crear o correg
 1. Lee `src/content.config.ts` y valida el frontmatter contra el esquema actual.
 2. Comprueba que fecha, carpeta y slug corresponden a la URL prevista.
 3. Revisa que cada ruta local referenciada exista. En el cuerpo publicado, conserva el prefijo público `/nebula/` cuando lo exija la base del sitio; en `imagenPortada`, sigue la convención que consumen los layouts actuales.
-4. Verifica textos alternativos, pies, identificadores únicos, unidades, escalas y notas de gráficos.
+4. Verifica textos alternativos, pies, identificadores únicos, unidades, escalas y notas de gráficos. Comprueba visualmente en escritorio y móvil que cada vídeo esté centrado respecto a la columna de lectura, conserve su proporción y no se desborde; revisa también los reproductores insertados directamente, sin contenedor.
 5. Si hay notebook, confirma que está en `public/analisis/`, que dispone de los datos locales permitidos o de una descarga reproducible y que el artículo lo enlaza.
 6. En artículos de datos, confirma que la portada original existe en `public/imagenes/`, está declarada en `imagenPortada` y no contiene texto, logotipos ni marcas de agua. En Actualidad, comprueba la procedencia y el crédito enlazado de la imagen real. Si la imagen y su procedencia las facilita el usuario, úsala según sus instrucciones; para imágenes buscadas por tu cuenta, verifica el permiso de publicación. Comprueba su presentación como miniatura y fondo ligeramente desenfocado del titular, legible en escritorio y móvil.
 
