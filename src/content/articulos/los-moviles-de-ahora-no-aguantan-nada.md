@@ -143,7 +143,7 @@ Por eso no enfrento los once días anunciados del Nokia con las horas de navegac
   </iframe>
 </div>  
 
-## La prueba que sí podemos compartir
+## La prueba que sí puedo compartir
 
 He reunido doce resultados de [Notebookcheck](https://www.notebookcheck.net/How-does-Notebookcheck-test-laptops-and-smartphones-A-behind-the-scenes-look-into-our-review-process.15394.0.html): cuatro generaciones de **iPhone, Galaxy S y Moto G**, entre 2015 y 2025. Es una selección de tres familias, no todo el mercado. Elijo 2025 como último año completo y añado 2018 y 2021 para no quedarme solo con los extremos.
 

@@ -42,7 +42,7 @@ pantallas:
     texto:
       - "En agosto de 2026, Barandes, Mahmudul Hasan y David Kagan publicaron otra demostración del límite de Tsirelson: el máximo de ciertas correlaciones cuánticas en un escenario concreto."
       - "Su formulación permite superar el límite clásico de Bell sin superar el máximo cuántico. Recuperar ese resultado respalda la coherencia matemática del enfoque; no demuestra por sí solo que sea la interpretación correcta de la naturaleza."
-  - etiqueta: "05 | Lo que sabemos"
+  - etiqueta: "05 | Lo que se sabe"
     titulo: "Otra explicación de la física cuántica no equivale a demostrar que estaba equivocada."
     tipo: cierre
     texto:

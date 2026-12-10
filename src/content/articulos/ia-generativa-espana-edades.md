@@ -43,11 +43,11 @@ Entre las personas **de 25 a 34 años**, ¿qué **porcentaje** utilizó IA gener
 
 <details style="padding:1rem;border:1px solid #d5ddf3;border-radius:16px;background:#f8faff"><summary style="cursor:pointer;font-weight:bold">Descubrir la respuesta</summary><p><strong>El 45 %.</strong> Es el porcentaje más alto de los seis grupos de edad de la tabla. Se refiere a todas las personas de 25 a 34 años, trabajen o no.</p></details>
 
-Este detalle cambia la lectura. **No significa que el 45 % de los trabajadores de esa edad use IA** en el empleo. Para saberlo necesitaríamos una cifra calculada solo sobre las personas ocupadas. Aquí el denominador, es decir, el grupo completo con el que comparamos, incluye también a quienes no trabajan.
+Este detalle cambia la lectura. **No significa que el 45 % de los trabajadores de esa edad use IA** en el empleo. Para saberlo necesitaría una cifra calculada solo sobre las personas ocupadas. Aquí el denominador, es decir, el grupo completo con el que comparo, incluye también a quienes no trabajan.
 
 ## En clase, en el trabajo y en casa
 
-El mapa cambia cuando miramos para qué se utiliza. El **uso privado** alcanza su **valor más alto entre los 25 y los 34 años**: 70,1 %. En el mismo grupo, el uso profesional llega al 45 %.
+El mapa cambia cuando miro para qué se utiliza. El **uso privado** alcanza su **valor más alto entre los 25 y los 34 años**: 70,1 %. En el mismo grupo, el uso profesional llega al 45 %.
 
 <section style="margin:2rem 0;padding:1.5rem;background:#f5f7ff;border:1px solid #dce4fa;border-radius:18px;" aria-labelledby="grafico-ia-titulo">
 <h3 id="grafico-ia-titulo" style="margin:0 0 .5rem;color:#233a78;">¿Para qué usa cada generación la inteligencia artificial?</h3>

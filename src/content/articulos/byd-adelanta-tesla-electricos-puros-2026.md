@@ -1,6 +1,6 @@
 ---
 titulo: "Tesla ganó septiembre. BYD puede quedarse con todo el año"
-descripcion: "BYD llega al último trimestre con 746 eléctricos de ventaja. Analizamos 6,8 millones de registros para calcular si Tesla todavía puede remontar."
+descripcion: "BYD llega al último trimestre con 746 eléctricos de ventaja. Analizo 6,8 millones de registros para calcular si Tesla todavía puede remontar."
 tema: "TECNOLOGÍA"
 categoriaClub: tecnologia
 fecha: 2026-10-15T09:00:00+02:00

@@ -13,7 +13,7 @@ metodologia: 'Predicción retrospectiva con 1.594 conjuntos de elementos orbital
 
 El 16 de octubre, m**i modelo creía que al observatorio Swift le quedaban 23 días y medio en órbita**. En realidad, le quedaban 19. Se equivocaba por más de cuatro días. Dos semanas después, el error había bajado a menos de dos horas. El reloj parecía estar aprendiendo a toda velocidad.
 
-Swift terminó cayendo sobre la atmósfera el 4 de noviembre de 2026 a las 12:39 UTC, después de casi 22 años observando [estallidos de rayos gamma, algunas de las explosiones más violentas del universo](/articulos/estallidos-rayos-gamma-cielo/), y otros fenómenos fugaces. La mayor parte del satélite se quemó durante la entrada. Su final dejó una pregunta bastante terrenal: ¿cuándo podemos saber que una máquina que gira alrededor del planeta está a punto de caer?
+Swift terminó cayendo sobre la atmósfera el 4 de noviembre de 2026 a las 12:39 UTC, después de casi 22 años observando [estallidos de rayos gamma, algunas de las explosiones más violentas del universo](/articulos/estallidos-rayos-gamma-cielo/), y otros fenómenos fugaces. La mayor parte del satélite se quemó durante la entrada. Su final dejó una pregunta bastante terrenal: ¿cuándo puedo saber que una máquina que gira alrededor del planeta está a punto de caer?
 
 He intentado responderla con **1.594 observaciones orbitales** publicadas entre enero de 2025 y la víspera de la reentrada.
 

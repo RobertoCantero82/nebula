@@ -50,7 +50,7 @@ pantallas:
     titulo: "Una pista sobre el vacío, no la respuesta al origen de la materia."
     tipo: cierre
     texto:
-      - "El universo contiene mucha más materia que antimateria y todavía no sabemos explicar del todo por qué. Los instantones de QCD **no cambian ese equilibrio**."
+      - "El universo contiene mucha más materia que antimateria y todavía no se sabe explicar del todo por qué. Los instantones de QCD **no cambian ese equilibrio**."
       - "Si se confirman, permitirían estudiar propiedades de los campos relacionadas con otros procesos teóricos que sí podrían alterar el balance. Por ahora, el origen de esa diferencia sigue siendo una pregunta abierta."
 fuentes:
   - nombre: "ATLAS | Estudio original"

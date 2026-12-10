@@ -48,7 +48,7 @@ pantallas:
     tipo: cierre
     texto:
       - "La tercera temporada mantiene a **Noah Wyle** junto a intérpretes como **Patrick Ball, Katherine LaNasa y Fiona Dourif**, según el reparto publicado por Variety."
-      - "El regreso ya tiene **mes, fecha estadounidense y ritmo de estreno**. Ahora falta comprobar qué trae esa nueva jornada en urgencias. De momento, podemos apuntar enero sin llevarnos por delante las sorpresas."
+      - "El regreso ya tiene **mes, fecha estadounidense y ritmo de estreno**. Ahora falta comprobar qué trae esa nueva jornada en urgencias. De momento, apunto enero sin adelantar las sorpresas."
 fuentes:
   - nombre: "HBO Max España | Teaser oficial de la temporada 3"
     url: "https://www.youtube.com/watch?v=jn2vdM6me7Y"

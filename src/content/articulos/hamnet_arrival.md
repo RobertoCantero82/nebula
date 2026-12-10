@@ -59,9 +59,9 @@ Las dos películas nacen de textos anteriores. *Hamnet* adapta una novela; *Arri
   ></iframe>
 </div>
 
-Para Louise, entender un signo puede ser más útil que cualquier despliegue militar. En el entorno de Agnes, las palabras forman parte del trabajo de un hombre que escribe para el teatro. Podemos acercar ambas historias desde ahí: personas que buscan cómo expresar algo que otras todavía no entienden.
+Para Louise, entender un signo puede ser más útil que cualquier despliegue militar. En el entorno de Agnes, las palabras forman parte del trabajo de un hombre que escribe para el teatro. Puedo acercar ambas historias desde ahí: personas que buscan cómo expresar algo que otras todavía no entienden.
 
-Es una lectura sugerente. También insuficiente. Hay muchas películas sobre comunicación y muchísimas adaptaciones literarias. **Compartir una preocupación no demuestra que exista un elemento común dentro de las dos obras**. Necesitamos una prueba más concreta.
+Es una lectura sugerente. También insuficiente. Hay muchas películas sobre comunicación y muchísimas adaptaciones literarias. **Compartir una preocupación no demuestra que exista un elemento común dentro de las dos obras**. Necesito una prueba más concreta.
 
 ## Parecerse no es lo mismo que estar conectadas
 
@@ -69,7 +69,7 @@ Tampoco basta con decir que emocionan. Eso depende de cada espectador. No he con
 
 Lo que **sí puedo comparar** son sus **créditos**. Cambian la dirección y quienes firman el guion: Zhao y O'Farrell en *Hamnet*; Eric Heisserer en *Arrival*, a partir de Chiang. Los caminos más evidentes no nos dan la respuesta.
 
-Podríamos seguir buscando parecidos en el tiempo, la familia o la dificultad de entender a otra persona. Pero cuanto más amplia es una idea, más fácil resulta encontrarla en cualquier pareja de películas. **La conexión que buscamos tiene nombre propio y una presencia comprobable**.
+Podría seguir buscando parecidos en el tiempo, la familia o la dificultad de entender a otra persona. Pero cuanto más amplia es una idea, más fácil resulta encontrarla en cualquier pareja de películas. **La conexión que busco tiene nombre propio y una presencia comprobable**.
 
 <aside class="trama-aviso"><strong>Antes de seguir:</strong> la última pista revela un detalle musical compartido. No describe escenas ni giros argumentales. Si prefieres descubrirlo por tu cuenta, puedes dejar la lectura aquí.</aside>
 
@@ -82,9 +82,9 @@ Podríamos seguir buscando parecidos en el tiempo, la familia o la dificultad de
 
 <p>Conviene distinguir los trabajos. Richter firma la música original de <em>Hamnet</em>; la partitura original de <em>Arrival</em> es de <strong>Jóhann Jóhannsson</strong>. Incorporar una pieza anterior no convierte a su autor en compositor de toda una película.</p>
 
-<p>Philip Sheppard, solista en la grabación utilizada en <em>Arrival</em>, confirma su presencia en el filme. En <em>Hamnet</em>, la discográfica la incluye en el álbum oficial. Además, Richter contó a The Credits que Buckley se la envió a Zhao y que escucharla influyó en una revisión del cierre. No necesitamos describirlo para entender el alcance de esa decisión.</p>
+<p>Philip Sheppard, solista en la grabación utilizada en <em>Arrival</em>, confirma su presencia en el filme. En <em>Hamnet</em>, la discográfica la incluye en el álbum oficial. Además, Richter contó a The Credits que Buckley se la envió a Zhao y que escucharla influyó en una revisión del cierre. No necesito describirlo para entender el alcance de esa decisión.</p>
 
-<p>Aquí termina la búsqueda: las semejanzas nos han acercado, pero la prueba es una obra que podemos identificar. **Dos películas pueden llegar desde lugares muy distintos y encontrarse en una misma música**. Quizá tu oído había reconocido el camino antes de que supieras ponerle nombre.</p>
+<p>Aquí termina la búsqueda: las semejanzas nos han acercado, pero la prueba es una obra que puedo identificar. **Dos películas pueden llegar desde lugares muy distintos y encontrarse en una misma música**. Quizá tu oído había reconocido el camino antes de que supieras ponerle nombre.</p>
 
 <div class="trama-video"><iframe src="https://www.youtube-nocookie.com/embed/_Gd96mSMHfI" title="Max Richter: On the Nature of Daylight, audio oficial del álbum de Hamnet" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; fullscreen" allowfullscreen></iframe></div>
 

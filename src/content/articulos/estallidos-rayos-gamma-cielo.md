@@ -15,7 +15,7 @@ metodologia: 'EDA del catálogo FERMIGBRST de NASA HEASARC, actualizado el 28 de
 
 Son fogonazos de la luz más energética que conocemos. Algunos duran menos que un parpadeo. Otros, varios minutos. Pueden nacer cuando muere una estrella enorme o cuando chocan dos objetos tan densos como las estrellas de neutrones. El reciente GRB 260310A llamó la atención porque su primer destello pareció modesto y su resplandor posterior acabó entre los más brillantes observados.
 
-Sin embargo, ese caso extraordinario forma parte de una lluvia mucho mayor. He reunido **4.408 estallidos clasificados por el monitor GBM del telescopio espacial Fermi**, desde julio de 2008 hasta el 29 de octubre de 2026, para responder a una pregunta más sencilla: ¿con qué frecuencia los vemos y de qué parte del cielo llegan?
+Sin embargo, ese caso extraordinario forma parte de una lluvia mucho mayor. He reunido **4.408 estallidos clasificados por el monitor GBM del telescopio espacial Fermi**, desde julio de 2008 hasta el 29 de octubre de 2026, para responder a una pregunta más sencilla: ¿con qué frecuencia se detectan y de qué parte del cielo llegan?
 
 <figure class="video-rayos-gamma">
   <div class="video-rayos-gamma__marco">

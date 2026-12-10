@@ -262,7 +262,7 @@ En el conjunto completo, el número de fragmentos y el tamaño de la corrección
 
 El máximo de 122,4 dB ocurrió. El campanero de garganta desnuda produjo además un pico instantáneo de 130,9 dB. Los datos no borran esos registros.
 
-Lo que cambia es la pregunta. Si preguntamos “¿cuál fue el fragmento más intenso encontrado?”, gana el campanero. Si preguntamos “¿qué especie obtiene el máximo más alto con las mismas oportunidades?”, gana la seriema.
+Lo que cambia es la pregunta. Si pregunto “¿cuál fue el fragmento más intenso encontrado?”, gana el campanero. Si pregunto “¿qué especie obtiene el máximo más alto con las mismas oportunidades?”, gana la seriema.
 
 <div class="video-youtube">
   <iframe

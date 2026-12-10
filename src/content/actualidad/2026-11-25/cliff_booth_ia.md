@@ -25,7 +25,7 @@ pantallas:
       - "'Las nuevas desventuras de Cliff Booth' tiene **guion de Quentin Tarantino** y sitúa al personaje en Los Ángeles, en 1977, ocho años después de la primera película."
       - "**Netflix** anuncia su llegada a IMAX el 25 de noviembre y a su plataforma el **23 de diciembre**. Estas son las fechas comunicadas por la distribuidora, aunque la cartelera depende de cada cine."
   - etiqueta: "03 | Cuatro claves"
-    titulo: "¿Qué sabemos y qué sigue sin demostrarse?"
+    titulo: "¿Qué se sabe y qué sigue sin demostrarse?"
     tipo: interactivo-datos
     datos: ["La acusación", "La imagen", "La herramienta", "La prueba"]
     respuestas:

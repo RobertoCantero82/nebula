@@ -57,7 +57,7 @@ El Alvia de Angrois podía circular a 250 kilómetros por hora y la Agencia Ferr
 
 La selección de nueve grandes siniestros utilizada por [*El País*](https://elpais.com/internacional/2026-11-01/espana-concentra-el-54-de-las-victimas-mortales-en-los-accidentes-de-la-historia-de-la-alta-velocidad.html) deja el porcentaje en **54,3 %**. Si empezamos a contar en el año 2000, alcanza el **70,1 %**. Y si exigimos que el accidente suceda en una línea de alta velocidad abierta al servicio comercial, España suma 115 de 158 fallecidos: **72,8 %**. Este último criterio deja fuera Angrois, pero también muchos accidentes extranjeros ocurridos en vías normales.
 
-Ninguna calculadora está fallando. **Ha cambiado el denominador**, la cantidad total con la que comparamos España.
+Ninguna calculadora está fallando. **Ha cambiado el denominador**, la cantidad total con la que comparo España.
 
 ## Angrois mueve casi trece puntos
 
@@ -65,7 +65,7 @@ El caso gallego demuestra la fragilidad del titular. Si retiro únicamente Angro
 
 No es una razón para borrar aquel accidente. Es una [prueba de sensibilidad](/articulos/colegios-oscuridad-horario-verano/): permite medir cuánto depende la conclusión de una sola decisión discutible. Si una frase cambia de verdadera a falsa al mover una fila, necesita explicar esa fila.
 
-También hay otro problema. «Víctimas» puede significar fallecidos y heridos. Las declaraciones y los cálculos publicados comparan muertes. No existe una cifra mundial homogénea de heridos para los mismos quince casos, así que llamar víctimas a ese resultado ensancha lo que realmente sabemos.
+También hay otro problema. «Víctimas» puede significar fallecidos y heridos. Las declaraciones y los cálculos publicados comparan muertes. No existe una cifra mundial homogénea de heridos para los mismos quince casos, así que llamar víctimas a ese resultado ensancha lo que realmente puedo saber.
 
 ## Una suma histórica no mide el riesgo de viajar
 

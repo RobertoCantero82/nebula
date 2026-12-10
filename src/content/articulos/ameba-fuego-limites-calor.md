@@ -303,7 +303,7 @@ La criatura, de hecho, no vive sola. Se alimenta de bacterias termófilas. Encon
 
 ## 7. El récord
 
-La ameba de fuego sí ha superado un hito. Es el eucariota conocido capaz de reproducirse a mayor temperatura: 63 °C. Pero la cifra solo se entiende cuando observamos lo que sucede alrededor.
+La ameba de fuego sí ha superado un hito. Es el eucariota conocido capaz de reproducirse a mayor temperatura: 63 °C. Pero la cifra solo se entiende cuando observo lo que sucede alrededor.
 
 A 57 °C se duplica con rapidez. A 63 tarda más de cuatro días. A 64 conserva movimiento, aunque la población cae. A 66 apenas mantiene actividad mientras cambia de forma. A 70 resiste durante cinco minutos dentro de un quiste. A 80 ya no regresa.
 

@@ -36,7 +36,7 @@ pantallas:
     texto:
       - "Steinfeld debutó como la joven arquera en la serie 'Ojo de Halcón', junto a Jeremy Renner. Después reapareció en una escena tras los créditos de 'The Marvels'."
       - "Allí, Kamala Khan la visitaba para proponerle formar un equipo. Su vuelta permite retomar ese encuentro, aunque el anuncio no explica si la película lo hará."
-  - etiqueta: "04 | Lo que sabemos"
+  - etiqueta: "04 | Lo que se sabe"
     titulo: "Un regreso confirmado no confirma también un nuevo equipo."
     tipo: contraste
     datos: ["Kate Bishop: regreso confirmado", "Jóvenes Vengadores: reunión sin confirmar"]

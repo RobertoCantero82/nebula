@@ -15,7 +15,7 @@ metodologia: "EDA de los 79 partidos de temporada regular disputados por Malik B
 
 La Fiscalía federal de Nueva York sostiene que esa jugada del 10 de marzo de 2024 permitió **superar una línea de 3,5 rebotes** pactada de antemano. Beasley, que inicialmente negó los cargos, tiene previsto declararse culpable el próximo 9 de diciembre. Todavía no se conocen los cargos concretos ni las condiciones del acuerdo.
 
-La acusación describe cuatro partidos de su temporada con Milwaukee Bucks. La pregunta para los datos es más modesta que la del tribunal: **si borramos las fechas y miramos solo las estadísticas, ¿podemos reconocerlos?**
+La acusación describe cuatro partidos de su temporada con Milwaukee Bucks. La pregunta para los datos es más modesta que la del tribunal: **si borro las fechas y miro solo las estadísticas, ¿puedo reconocerlos?**
 
 ## Elige el partido que más te llama la atención
 

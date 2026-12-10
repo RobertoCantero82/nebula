@@ -1,5 +1,5 @@
 ---
-titulo: "Tus músculos liberan una molécula al entrenar. Ahora sabemos mejor para qué sirve"
+titulo: "Tus músculos liberan una molécula al entrenar. Un estudio explica mejor para qué sirve"
 descripcion: "Un equipo de Leeds identifica una señal que ayuda al músculo a adaptarse al esfuerzo. Los resultados en ratones abren una vía de investigación frente al daño muscular de la diabetes."
 categoria: ciencia
 fecha: 2026-11-19

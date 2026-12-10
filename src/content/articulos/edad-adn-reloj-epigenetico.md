@@ -86,7 +86,7 @@ metodologia: "Machine learning con GSE40279: 656 personas y 23.734 marcas candid
 
     const mensajes = {
       rejuvenecer:
-        'Ese dato no demuestra rejuvenecimiento. Sabemos que el modelo ha calculado una edad menor, pero la diferencia también puede deberse a sus errores.',
+        'Ese dato no demuestra rejuvenecimiento. El modelo ha calculado una edad menor, pero la diferencia también puede deberse a sus errores.',
 
       vivir:
         'Este modelo intenta calcular la edad, no los años que te quedan de vida. Una predicción más joven no permite concluir que vivirás más.',
@@ -112,13 +112,13 @@ metodologia: "Machine learning con GSE40279: 656 personas y 23.734 marcas candid
   });
 </script>
 
-La [portada de noviembre de National Geographic](https://www.nationalgeographic.com.es/edicion-impresa/national-geographic-noviembre-2026_29672) dedica su tema principal a la reprogramación celular y la búsqueda de la eterna juventud. Esa promesa me hace plantearme una pregunta: **¿cómo sabemos que hemos conseguido dar marcha atrás al reloj?**
+La [portada de noviembre de National Geographic](https://www.nationalgeographic.com.es/edicion-impresa/national-geographic-noviembre-2026_29672) dedica su tema principal a la reprogramación celular y la búsqueda de la eterna juventud. Esa promesa me hace plantearme una pregunta: **¿cómo puedo saber si se ha conseguido dar marcha atrás al reloj?**
 
 Mi experimento aborda algo más pequeño. Intento predecir cuántos años tiene una persona leyendo unas señales de su sangre. No hay tratamientos ni seguimiento de su salud. Hay cumpleaños conocidos y un modelo que debe intentar acertarlos.
 
 ## Las marcas del ADN que dan pistas sobre tu edad
 
-El ADN conserva instrucciones, pero además tiene pequeñas marcas químicas. Algunas cambian con la edad. Se llaman marcas de metilación: podemos imaginarlas como anotaciones sobre un libro, aunque esa comparación no explica todo su funcionamiento.
+El ADN conserva instrucciones, pero además tiene pequeñas marcas químicas. Algunas cambian con la edad. Se llaman marcas de metilación: me gusta imaginarlas como anotaciones sobre un libro, aunque esa comparación no explica todo su funcionamiento.
 
 Entrené un modelo para relacionar las marcas del ADN con la edad de cada persona. Después lo puse a prueba con muestras de otras personas que había reservado. Su tarea era calcular cuántos años tenían sin conocer la respuesta.
 

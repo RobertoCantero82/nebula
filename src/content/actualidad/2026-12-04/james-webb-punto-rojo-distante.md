@@ -34,7 +34,7 @@ pantallas:
       - "El Webb encontró un objeto muy compacto y rojizo al combinar imágenes de dos instrumentos que captan luz infrarroja. Su color es una de las pistas que lo convierten en candidato a pequeño punto rojo."
       - "Mientras la luz viaja, la expansión del universo estira sus ondas. Es como si sus colores se desplazaran hacia el rojo y, más allá de lo que ven nuestros ojos, hacia el infrarrojo."
       - "El equipo separó la luz del objeto para estudiar sus señales, como si la pasara por un prisma. Una caída marcada en esa luz permitió calcular cuánto se había estirado durante el viaje."
-      - "La medida indica que vemos el objeto como era cuando el universo tenía unos 450 millones de años. Su distancia está medida, aunque todavía falta confirmar qué es exactamente."
+      - "La medida indica que el objeto se observa como era cuando el universo tenía unos 450 millones de años. Su distancia está medida, aunque todavía falta confirmar qué es exactamente."
     texto:
       - "Pulsa cada pieza para descubrir cómo la luz revela la distancia y la edad del objeto."
 

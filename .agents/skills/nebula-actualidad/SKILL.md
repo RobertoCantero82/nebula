@@ -33,6 +33,8 @@ Para `hazlo-facil`, escribe pasos accionables en orden real, explica el resultad
 
 ## Redacta e integra
 
+Usa la primera persona singular para la voz del autor y evita el plural editorial. Conserva las citas y atribuciones y no presentes logros de equipos o de la humanidad como acciones personales.
+
 Si el usuario no facilita una imagen, intenta encontrar una fotografía gratuita y pertinente en Unsplash; comprueba su licencia y acredita al autor con enlace a la imagen. Si no encuentras una adecuada, busca en otras fuentes con derechos verificables.
 
 Para las piezas de Actualidad, elige una imagen real relacionada con la noticia, como una fotografía o material oficial, en lugar de generar una ilustración. Si el usuario aporta una imagen e indica su procedencia, úsala y acredita al autor o titular identificable con un enlace a la fuente, sin inventar atribuciones ni pedir una confirmación adicional. Para imágenes buscadas por tu cuenta, comprueba que pueden publicarse y acredita su procedencia; si no se pueden confirmar los derechos, no las publiques. La imagen de portada debe medir exactamente 1280 × 720 píxeles (formato 16:9); adapta la imagen mediante recorte y redimensionado sin deformarla y comprueba las dimensiones del archivo final. Usa la misma imagen como miniatura en portada y como fondo de la apertura del artículo: ocupa toda la pantalla del titular, con el texto encima y un desenfoque suave que permita reconocer la imagen. Ajusta la capa de contraste para que el titular se lea bien. Comprueba el encuadre, la legibilidad y el crédito en escritorio y móvil. Sigue los campos y las capacidades del esquema y el layout vigentes; si faltan, adapta la implementación antes de dar el diseño por terminado.

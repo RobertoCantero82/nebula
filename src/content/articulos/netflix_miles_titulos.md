@@ -62,7 +62,7 @@ Hay un detalle importante en el total. Netflix añade dos agrupaciones llamadas 
 
 Además, no todas las obras han estado disponibles los mismos días ni en los mismos países. Este análisis describe el reparto observado durante seis meses. No mide la calidad, el rendimiento económico o qué habría ocurrido con idénticas oportunidades de exposición.
 
-Y, sobre todo, no demuestra que cada suscriptor vea poca variedad o que las recomendaciones funcionen mal. Para saberlo necesitaríamos datos individuales que este informe no ofrece. Lo que sí permite ver es algo concreto: **miles de opciones conviven con un consumo muy desigual, y el top 10 explica una parte pequeña del tiempo total.** Para entender lo que vemos, hay que seguir bajando bastante más en la lista.
+Y, sobre todo, no demuestra que cada suscriptor vea poca variedad o que las recomendaciones funcionen mal. Para saberlo necesitaría datos individuales que este informe no ofrece. Lo que sí permite ver es algo concreto: **miles de opciones conviven con un consumo muy desigual, y el top 10 explica una parte pequeña del tiempo total.** Para entender lo que vemos, hay que seguir bajando bastante más en la lista.
 
 ## Fuentes y archivos
 

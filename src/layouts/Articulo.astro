@@ -169,6 +169,7 @@ const datosEstructurados = {
   .articulo-seccion-interior > :global(iframe[src*="youtube"]), .articulo-seccion-interior > :global(iframe[src*="vimeo"]) { display:block; width:min(100%, 760px); height:auto; aspect-ratio:16 / 9; margin:2rem auto; border:0; }
   .articulo-seccion-interior :global(video) { display:block; max-width:min(100%,760px); height:auto; margin-left:auto; margin-right:auto; }
   .articulo-seccion-interior > :global(ul), .articulo-seccion-interior > :global(ol) { box-sizing:border-box; max-width:760px; margin-left:auto; margin-right:auto; padding-left:1.5em; }
+  .articulo-seccion-interior:has(> :global(h2[id="fuentes"])) > :global(ul), .articulo-seccion-interior:has(> :global(h2[id="fuentes"])) > :global(ol) { list-style:none; padding-left:0; text-align:center; }
   .articulo-seccion-interior > :global(h3), .articulo-seccion-interior > :global(h4) { max-width:760px; margin-left:auto; margin-right:auto; }
   .contenido-articulo > details, .compartir-articulo, .contenido-articulo > :global(.autor-perfil), .articulo-principal > :global(.relacionados) { max-width:980px; margin-left:auto; margin-right:auto; }
   @media(max-width:720px) { .articulo-portada { min-height:65svh; } .articulo-portada h1 { font-size:clamp(2.35rem,9vw,3.5rem); } }

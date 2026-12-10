@@ -56,7 +56,7 @@ pantallas:
     tipo: cierre
     texto:
       - "La investigación permite asomarse a una **negociación que normalmente ocurre lejos del público**. La tabla relaciona el precio con el historial comercial del artista, aunque la canción elegida fuera otra."
-      - "Pero **la cifra de millones es una estimación** y no revela el coste de cada acuerdo ni el presupuesto completo de la música original. Tampoco sabemos cuánto pudo recibir cada persona después de repartir los derechos."
+      - "Pero **la cifra de millones es una estimación** y no revela el coste de cada acuerdo ni el presupuesto completo de la música original. Tampoco se sabe cuánto pudo recibir cada persona después de repartir los derechos."
 
 fuentes:
   - nombre: "The Ankler | Investigación de Robert Levine"

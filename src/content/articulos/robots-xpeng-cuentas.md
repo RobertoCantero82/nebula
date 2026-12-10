@@ -79,7 +79,7 @@ Según las declaraciones recogidas por Bloomberg, **el humanoide IRON costaría 
 
 Para empezar a jugar con las cuentas he usado 41.395,30 euros como referencia orientativa, aunque está por debajo del precio anunciado, y un margen bruto hipotético del 20 %. Eso equivaldría a **8.279 euros por robot** después de costes directos. Con esas condiciones, harían falta unos **47.226 robots en un trimestre** para alcanzar el beneficio bruto que he estimado para los coches entre julio y septiembre de 2026.
 
-No sabemos si ese margen será posible. Si fuese del 10 %, el cálculo subiría a 94.451 robots; si alcanzase el 30 %, bajaría a 31.484. Son ejemplos aritméticos, no previsiones de XPeng ni cifras de ventas esperadas.
+No sé si ese margen será posible. Si fuese del 10 %, el cálculo subiría a 94.451 robots; si alcanzase el 30 %, bajaría a 31.484. Son ejemplos aritméticos, no previsiones de XPeng ni cifras de ventas esperadas.
 
 ## Cambia las piezas del cálculo
 
@@ -109,7 +109,7 @@ La cifra cambia también cuando se mueve el objetivo. XPeng ingresó aproximadam
 
 Para entender la escala, la Federación Internacional de Robótica calcula que en 2025 se vendieron unos **7.000 humanoides de más de 1,40 metros** para aplicaciones comerciales y profesionales en todo el mundo. Esa cifra no incluye necesariamente todos los humanoides y corresponde a un año, mientras que los ejemplos de la calculadora corresponden a un trimestre. La comparación solo ayuda a situar órdenes de magnitud, no mide la cuota futura de XPeng.
 
-Además, igualar el beneficio bruto de los coches no equivale a superar el beneficio final de ambos negocios. El desarrollo del robot, el mantenimiento, las posibles suscripciones y otros gastos e ingresos pueden cambiar la cuenta. Tampoco sabemos cómo evolucionarán las ventas de coches ni el precio real de cada robot.
+Además, igualar el beneficio bruto de los coches no equivale a superar el beneficio final de ambos negocios. El desarrollo del robot, el mantenimiento, las posibles suscripciones y otros gastos e ingresos pueden cambiar la cuenta. Tampoco sé cómo evolucionarán las ventas de coches ni el precio real de cada robot.
 
 **La afirmación de XPeng dibuja una ambición**. Las cuentas permiten ver cuánto depende de los supuestos: cuando se conozcan los costes y las ventas de IRON, podremos empezar a comprobar si esa ambición encuentra compradores.
 

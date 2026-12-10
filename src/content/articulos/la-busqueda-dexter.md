@@ -68,7 +68,7 @@ Para *Dexter*, la plataforma muestra una **media del 71 %** entre las valoracion
 
 Si apostaste por *La búsqueda*, has acertado: **en esta comparación es la que presenta una mayor distancia entre crítica y público**.
 
-Conviene no sacar más conclusiones de las que permiten los datos. No sabemos si las mismas personas valoraron las dos obras ni si quienes puntuaron la primera temporada de *Dexter* llegaron hasta la última. Además, estamos comparando una película con una serie dividida en temporadas.
+Conviene no sacar más conclusiones de las que permiten los datos. No sé si las mismas personas valoraron las dos obras ni si quienes puntuaron la primera temporada de *Dexter* llegaron hasta la última. Además, comparo una película con una serie dividida en temporadas.
 
 Aun así, el gráfico ayuda a entender algo: **estas dos historias encontraron espectadores dispuestos a acompañar a sus protagonistas**, aunque quienes escribieron las críticas no siempre respondieran con el mismo entusiasmo.
 
@@ -76,7 +76,7 @@ Aun así, el gráfico ayuda a entender algo: **estas dos historias encontraron e
 <iframe src="https://www.youtube-nocookie.com/embed/mjXccGxvxhU" title="Vídeo de YouTube" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
 
-Y ahora que hemos mirado sus fichas, toca buscar la **pista** en un lugar más concreto: **el reparto**.
+Y ahora que he mirado sus fichas, toca buscar la **pista** en un lugar más concreto: **el reparto**.
 
 ## Alguien sigue los pasos de Nicolas Cage
 
@@ -156,7 +156,7 @@ Ese policía y el agente Colfax no son la misma persona. Tampoco hay una histori
   </p>
 
   <p>
-    Esa escena solo existe en nuestra imaginación. Lo que sí podemos
+    Esa escena solo existe en mi imaginación. Lo que sí puedo
     comprobar es que el mismo actor pasó de perseguir pistas junto al FBI
     a vigilar muy de cerca a Dexter Morgan.
   </p>

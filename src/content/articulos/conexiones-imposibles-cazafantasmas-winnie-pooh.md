@@ -47,7 +47,7 @@ El cruce deja **277 espectadores que puntuaron ambas**. Son apenas el 2,72% de q
 
 Pooh se impone en 179 casos. *Cazafantasmas 2*, en 46. Hay 52 empates. Las notas solo muestran una relación débil: una correlación de 0,257. Dicho sin jerga, saber cuánto le gustó una no permite adivinar bien la opinión sobre la otra.
 
-Ya tenemos un pequeño público común, pero no la respuesta.
+Ya he encontrado un pequeño público común, pero no la respuesta.
 
 ## Cinco caminos que dan un rodeo
 

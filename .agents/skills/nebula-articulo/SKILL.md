@@ -37,6 +37,8 @@ No llames predicción a una extrapolación sin validación ni conviertas una pun
 
 ## Escribe para personas
 
+Usa siempre la primera persona singular para la voz del autor: «he analizado», «explico» o «he comprobado». Evita el plural editorial; conserva las citas y atribuciones y no conviertas logros colectivos en acciones personales.
+
 - Mantén la extensión editorial habitual de 700 a 800 palabras, salvo que el usuario pida otra.
 - Abre con una escena, contradicción o pregunta concreta que conduzca a la idea principal.
 - Usa párrafos y frases cortos. Explica cada tecnicismo dentro del relato con palabras cotidianas.
@@ -55,7 +57,7 @@ No llames predicción a una extrapolación sin validación ni conviertas una pun
 - Incorpora al menos una interacción visible y fácil de reconocer cuando permita al lector explorar una relación, hacer una apuesta o comparar escenarios relevantes; un simple desplegable informativo no sustituye una interacción útil. Identifica los supuestos y distingue hechos, simulaciones y predicciones. Si no ayuda a comprender el tema, explica esa decisión en la entrega.
 - Busca un vídeo pertinente y accesible que amplíe el contexto, de una fuente identificada; intégralo de forma visible con reproductor, título, crédito y enlace directo. Comprueba en el navegador la carga y, si es posible, la reproducción; informa de cualquier comprobación pendiente. Si no existe uno adecuado, indícalo en la entrega, sin incorporar material de relleno.
 - Distribuye los recursos a lo largo del relato y evita desvelar el giro en la cifra destacada cuando el artículo busque mantener la sorpresa. Da a cada elemento un identificador único y cuida teclado, contraste, texto alternativo y adaptación móvil; comprueba el resultado en escritorio y móvil.
-- Los recuadros editoriales y contenedores de gráficos e interacciones comparten el estilo de referencia: fondo azul suave #eef4fb, esquinas de 16 px y sin borde visible ni sombra; reutiliza la regla común del layout. Conserva bordes y foco visibles en botones y otros controles cuando sean necesarios para usarlos. Alinea la lista de fuentes con la columna de lectura, centrando el bloque sin obligar a centrar el texto de cada enlace. Comprueba ambos detalles en escritorio y móvil.
+- Los recuadros editoriales y contenedores de gráficos e interacciones comparten el estilo de referencia: fondo azul suave #eef4fb, esquinas de 16 px y sin borde visible ni sombra; reutiliza la regla común del layout. Conserva bordes y foco visibles en botones y otros controles cuando sean necesarios para usarlos. Centra la lista de fuentes y el texto de cada enlace bajo el título, sin viñetas y dentro de la columna de lectura. Comprueba ambos detalles en escritorio y móvil.
 - No inventes cifras para completar una visualización. Las etiquetas, unidades, escalas y notas deben permitir interpretar el gráfico sin adivinar.
 
 ## Conserva la reproducibilidad

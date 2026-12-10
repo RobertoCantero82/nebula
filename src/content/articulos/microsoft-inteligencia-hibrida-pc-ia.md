@@ -1,6 +1,6 @@
 ---
 titulo: "Microsoft quiere ejecutar la IA en tu ordenador. El problema es el ordenador"
-descripcion: "Los AI PC se multiplican, pero muchos no alcanzan el nivel exigido por Copilot+. Analizamos las cifras detrás de la nueva estrategia de Windows."
+descripcion: "Los AI PC se multiplican, pero muchos no alcanzan el nivel exigido por Copilot+. Analizo las cifras detrás de la nueva estrategia de Windows."
 tema: "INTELIGENCIA ARTIFICIAL"
 categoriaClub: tecnologia
 fecha: 2026-10-08T09:00:00+02:00
@@ -75,7 +75,7 @@ En otras palabras: un ordenador puede venderse como preparado para IA y quedarse
 
 [Gartner esperaba inicialmente](https://www.gartner.com/en/newsroom/press-releases/2024-09-25-gartner-forecasts-worldwide-shipments-of-artificial-intelligence-pcs-to-account-for-43-percent-of-all-pcs-in-2025) que los AI PC alcanzaran el 43% del mercado mundial en 2025. [Después redujo la cifra al 31%](https://www.gartner.com/en/newsroom/press-releases/2025-08-28-gartner-says-artificial-intelligence-pcs-will-represent-31-percent-of-worldwide-pc-market-by-the-end-of-2025). Para 2026 bajó su cálculo del 55% al 49%. No es un detalle pequeño: demuestra que incluso una tendencia clara puede avanzar más despacio de lo esperado.
 
-Las diferencias crecen cuando miramos a 2028. Una [estimación de Morgan Stanley](https://advisor.morganstanley.com/the-wbs-group/documents/field/w/wb/wbs-group/Q2_2024_Commentary.pdf) sitúa la cuota en el 64%, mientras que [una cifra de IDC citada por ITPro](https://www.itpro.com/hardware/global-pc-shipments-surge-in-q3-2025-fueled-by-ai-and-windows-10-refresh-cycles) llega al 93%. Hay **29 puntos de distancia** entre ambas. No conviene escoger la cifra más alta y presentarla como destino inevitable. Son escenarios construidos con supuestos distintos.
+Las diferencias crecen cuando miro a 2028. Una [estimación de Morgan Stanley](https://advisor.morganstanley.com/the-wbs-group/documents/field/w/wb/wbs-group/Q2_2024_Commentary.pdf) sitúa la cuota en el 64%, mientras que [una cifra de IDC citada por ITPro](https://www.itpro.com/hardware/global-pc-shipments-surge-in-q3-2025-fueled-by-ai-and-windows-10-refresh-cycles) llega al 93%. Hay **29 puntos de distancia** entre ambas. No conviene escoger la cifra más alta y presentarla como destino inevitable. Son escenarios construidos con supuestos distintos.
 
 ## Qué cambia para el consumidor normal
 

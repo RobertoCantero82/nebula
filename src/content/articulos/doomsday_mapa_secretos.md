@@ -10,7 +10,7 @@ etiquetaCifra: "para explorar los secretos"
 metodologia: "EDA de una muestra dirigida de seis páginas consultadas el 24/11/2026. La unidad es una afirmación, no un plano. 24 fichas: 16 detalles reportados por terceros, 6 hipótesis y 2 contextos oficiales. Vídeo oficial y algunos fotogramas comprobados; revisión completa y tiempos de las fichas pendientes. No exhaustivo. No mido consenso de Internet, duración en pantalla ni probabilidades."
 ---
 
-Un rostro en segundo plano. Un relámpago de otro color. Una visita que interrumpe una conversación familiar. **Un tráiler de Marvel puede convertirse en una búsqueda de pistas** en cuanto termina la primera reproducción. El problema llega después: recordar qué hemos visto, qué nos han contado y qué hemos añadido nosotros al intentar encajar las piezas.
+Un rostro en segundo plano. Un relámpago de otro color. Una visita que interrumpe una conversación familiar. **Un tráiler de Marvel puede convertirse en una búsqueda de pistas** en cuanto termina la primera reproducción. El problema llega después: recordar qué he visto, qué me han contado y qué he añadido yo al intentar encajar las piezas.
 
 Con el nuevo avance de Vengadores: Doomsday he querido ordenar esa búsqueda en un mapa del tesoro. La pregunta es sencilla: **¿qué detalles han señalado los análisis publicados y hasta dónde permiten llegar sus pruebas?** Cada parada abre una afirmación, su origen y la pregunta que todavía deja sin resolver. El recorrido contiene spoilers del material promocional y de las interpretaciones recogidas.
 

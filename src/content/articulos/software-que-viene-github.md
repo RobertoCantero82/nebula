@@ -11,7 +11,7 @@ textoContinuo: "9 de 13 proyectos analizados en GitHub permiten usar programas s
 metodologia: "Análisis de los metadatos públicos de trece repositorios de GitHub consultados el 25 de septiembre de 2026. Las estrellas, forks, licencias y fechas proceden de la API de GitHub; las categorías de producto, autoalojamiento e inteligencia artificial son una clasificación editorial propia basada en la documentación de cada proyecto."
 ---
 
-*GitHub ya no es solo el lugar donde los programadores guardan código. Una selección de trece repositorios revela algo más interesante: herramientas abiertas que quieren sustituir productos completos, devolver el control al usuario y convertir la inteligencia artificial en un sistema de trabajo. Todavía no sabemos cuáles sobrevivirán, pero juntos permiten observar hacia dónde se mueve el software.*
+*GitHub ya no es solo el lugar donde los programadores guardan código. Una selección de trece repositorios revela algo más interesante: herramientas abiertas que quieren sustituir productos completos, devolver el control al usuario y convertir la inteligencia artificial en un sistema de trabajo. Todavía no sé cuáles sobrevivirán, pero juntos permiten observar hacia dónde se mueve el software.*
 
 Una lista de repositorios puede convertirse fácilmente en una colección de enlaces sin conexión. Para evitarlo, he comparado trece proyectos que había ido guardando durante los últimos meses. Nueve ya funcionan como productos autoalojables y diez han recibido alguna actualización en los últimos 90 días.
 

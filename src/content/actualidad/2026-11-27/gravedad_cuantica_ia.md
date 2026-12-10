@@ -30,7 +30,7 @@ pantallas:
     datos: ["El punto de partida", "El agujero negro", "La comprobación", "La ayuda de la IA"]
     respuestas:
       - "Estudia la gravedad en un espacio-tiempo de cuatro dimensiones, sin materia, usando fronteras trazadas por la luz."
-      - "Obtiene la relación de Bekenstein y Hawking entre la entropía de un agujero negro y el área de su horizonte. La entropía mide cuántas configuraciones internas pueden corresponder a lo que observamos desde fuera."
+      - "Obtiene la relación de Bekenstein y Hawking entre la entropía de un agujero negro y el área de su horizonte. La entropía mide cuántas configuraciones internas pueden corresponder a lo que se observa desde fuera."
       - "También recupera las ecuaciones de Einstein a bajas energías, con una corrección cuántica. Son resultados que el autor presenta como comprobaciones de su construcción."
       - "En los agradecimientos, el físico dice que desarrolló varios cálculos y demostraciones durante meses de colaboración con GPT-6 Astra, con unos 400 millones de tokens: las unidades de texto que procesa el modelo."
     texto:
@@ -40,7 +40,7 @@ pantallas:
     tipo: contraste
     datos: ["En el papel: recuperar resultados conocidos", "En la naturaleza: contrastar predicciones"]
     texto:
-      - "Que las cuentas den un **resultado conocido** es una **buena señal**. El siguiente paso es comprobar si la propuesta acierta al explicar algo que todavía no sabemos."
+      - "Que las cuentas den un **resultado conocido** es una **buena señal**. El siguiente paso es comprobar si la propuesta acierta al explicar algo que todavía no se sabe."
   - etiqueta: "05 | Lo que viene"
     titulo: "La pregunta sigue abierta, aunque ahora haya una propuesta más."
     tipo: cierre

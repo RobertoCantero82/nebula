@@ -14,7 +14,7 @@ Llegas al sofá, coges el mando y buscas una película. Está en una aplicación
 
 Pero hay **dos preguntas** distintas escondidas en ese gesto. Una es **cuántas casas usan plataformas de pago**. La otra, **cuántas plataformas usan las casas** que ya entraron en ese mundo. Los datos de la CNMC apuntan a que la primera cifra ha crecido más claramente que la segunda.
 
-Para comprobarlo hemos comparado los **resultados publicados del Panel de Hogares**. Es un análisis exploratorio: describe respuestas de una encuesta, no intenta predecir el futuro ni demostrar por qué elegimos un servicio.
+Para comprobarlo he comparado los **resultados publicados del Panel de Hogares**. Es un análisis exploratorio: describe respuestas de una encuesta, no intenta predecir el futuro ni demostrar por qué elegimos un servicio.
 
 ## Cada vez entran más casas
 
@@ -53,9 +53,9 @@ En **2026**, el reparto fue **34,2 %, 25,8 % y 40 %**, respectivamente. La fotog
 <p>Las barras abarcan de 0 a 100 %. Tres o más suma las categorías publicadas. Fuente: CNMC.</p>
 </figure>
 
-La hipótesis inicial resiste*en el tramo que hemos podido contrastar: **el acceso se extendió** y el reparto entre usuarios cambió poco entre 2024 y 2026. Eso no demuestra que siempre haya sido así. A finales de 2023, la CNMC ya situaba en el 64,2 % a quienes usaban dos o más, pero corresponde al cuarto trimestre y no lo mezclamos con la comparación anual de primavera.
+La hipótesis inicial resiste*en el tramo que he podido contrastar: **el acceso se extendió** y el reparto entre usuarios cambió poco entre 2024 y 2026. Eso no demuestra que siempre haya sido así. A finales de 2023, la CNMC ya situaba en el 64,2 % a quienes usaban dos o más, pero corresponde al cuarto trimestre y no lo mezclo con la comparación anual de primavera.
 
-Tampoco podemos señalar el año exacto en que varias plataformas superaron a una. **No hemos podido comprobar la serie histórica completa** ni los posibles cambios en las preguntas. Una mayoría observada en 2023 no dice cuándo apareció por primera vez.
+Tampoco puedo señalar el año exacto en que varias plataformas superaron a una. **No he podido comprobar la serie histórica completa** ni los posibles cambios en las preguntas. Una mayoría observada en 2023 no dice cuándo apareció por primera vez.
 
 <div class="comparador-plataformas">
   <h3>Comprueba el cambio: elige qué quieres comparar</h3>
@@ -73,7 +73,7 @@ Tampoco podemos señalar el año exacto en que varias plataformas superaron a un
 
 Hay otro detalle que cambia la imagen del sofá. En **2026**, el **61,6 % de los hogares usuarios dijo contratar directamente con una plataforma**. El 44 % accedía mediante un paquete de su proveedor de Internet y el 12,5 % utilizaba claves de familiares o amigos. Un hogar podía dar más de una respuesta.
 
-Por eso **usar tres plataformas no demuestra que ese hogar pague tres cuotas por separado**. Una puede venir en un paquete y otra llegar mediante una clave compartida. Tampoco sabemos, con estas cifras, cuánto dinero dedica cada casa a esos servicios ni si los utiliza todos con la misma frecuencia.
+Por eso **usar tres plataformas no demuestra que ese hogar pague tres cuotas por separado**. Una puede venir en un paquete y otra llegar mediante una clave compartida. Tampoco puedo saber, con estas cifras, cuánto dinero dedica cada casa a esos servicios ni si los utiliza todos con la misma frecuencia.
 
 El siguiente **vídeo de RTVE aporta contexto** sobre la extensión de las suscripciones a distintos servicios; sus ejemplos van más allá de las plataformas audiovisuales.
 

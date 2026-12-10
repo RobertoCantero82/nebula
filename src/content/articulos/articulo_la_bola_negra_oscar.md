@@ -180,7 +180,7 @@ El premio del público de Toronto refuerza el relato de una película que llega 
 
 Un único caso no permite aprender una relación fiable. Si se añadiera la variable, el algoritmo podría interpretar de forma absurda que ganar en Toronto es una señal negativa. El galardón de *La bola negra* es periodísticamente relevante, pero no existe una muestra histórica suficiente para convertirlo en evidencia estadística.
 
-**Esta exclusión también evita contaminar la predicción** con la propia noticia que queremos analizar. El 74,7 % y el 62 % proceden del historial de España y de Cannes, no del reciente triunfo en Toronto.
+**Esta exclusión también evita contaminar la predicción** con la propia noticia que quiero analizar. El 74,7 % y el 62 % proceden del historial de España y de Cannes, no del reciente triunfo en Toronto.
 
 ## Qué puede decir el modelo y qué no
 

@@ -169,7 +169,7 @@ Ese es el verdadero calendario del pesimismo: preocuparse tras dos jornadas es h
 
 ## Empezar 0-2 no significa quedarse fuera
 
-La muestra contiene 44 equipos que comenzaron su temporada con dos derrotas. Su porcentaje final medio de victorias fue del **41,6%**. Y un **27,3%** terminó dentro de nuestra aproximación homogénea al Top 8.
+La muestra contiene 44 equipos que comenzaron su temporada con dos derrotas. Su porcentaje final medio de victorias fue del **41,6%**. Y un **27,3%** terminó dentro de la aproximación homogénea que he usado para el Top 8.
 
 | Balance inicial | Casos históricos | % medio final de victorias | Top 8 aproximado |
 |---|---:|---:|---:|

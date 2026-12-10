@@ -31,7 +31,7 @@ Si uno conserva el cráneo y otro las patas, juntos permiten conocer más partes
   </iframe>
 </div>
 
-El estudio expresa esa cobertura con un **porcentaje llamado SCM2**. Cuanto más alto es, más completo es el esqueleto que podemos reunir. No basta con contar huesos: también importa qué parte del esqueleto representa cada uno. Y ese porcentaje solo habla de los huesos, no del color, la piel o el comportamiento del dinosaurio.
+El estudio expresa esa cobertura con un **porcentaje llamado SCM2**. Cuanto más alto es, más completo es el esqueleto que se puede reunir. No basta con contar huesos: también importa qué parte del esqueleto representa cada uno. Y ese porcentaje solo habla de los huesos, no del color, la piel o el comportamiento del dinosaurio.
 
 En la mitad de las 401 especies apenas se conserva una quinta parte del esqueleto, o incluso menos. Y en 302 no llegamos a tener la mitad, ni siquiera reuniendo los restos de todos sus ejemplares.
 
@@ -65,7 +65,7 @@ En el explorador **puedes elegir una especie y comparar su puntuación conjunta 
 
 **Compartir nombre de género tampoco garantiza compartir una buena colección de restos**. *Velociraptor mongoliensis* aparece con diez ejemplares y una puntuación conjunta del 98,3 %. *Velociraptor osmolskae* tiene uno y se queda en el 0,57 %.
 
-La descripción de este último recoge partes de los dos maxilares, dientes y un hueso situado delante del ojo. Eso es lo que **sostiene su puntuación** en esta base. Asociar automáticamente todo lo que sabemos de una especie con otra de nombre parecido borraría una diferencia enorme en los restos disponibles.
+La descripción de este último recoge partes de los dos maxilares, dientes y un hueso situado delante del ojo. Eso es lo que **sostiene su puntuación** en esta base. Asociar automáticamente todo lo que se sabe de una especie con otra de nombre parecido borraría una diferencia enorme en los restos disponibles.
 
 También puedo **ampliar la mirada a las 455 unidades del estudio**, que incluyen géneros y restos sin identificación completa. En ese conjunto hay 270 con un solo ejemplar registrado, el 59,3 %. La proporción baja al exigir una especie válida, pero sigue superando la mitad. Mantengo ambas versiones para que la elección del grupo quede a la vista.
 

@@ -27,7 +27,7 @@ pantallas:
     pieImagen: "Vídeo del inicio de la producción de The Hunt for Gollum. Los subtítulos dependen de su disponibilidad en YouTube."
     texto:
       - "El vídeo muestra el **inicio de la producción** de la película. Andy Serkis, que vuelve a interpretar a Gollum, también se sienta esta vez en la silla de director."
-      - "La grabación es una mirada al rodaje, no un resumen completo de la historia. Hemos activado la preferencia de subtítulos en español, si YouTube los ofrece."
+      - "La grabación es una mirada al rodaje, no un resumen completo de la historia. He activado la preferencia de subtítulos en español, si YouTube los ofrece."
   - etiqueta: "03 | Cuatro claves"
     titulo: "Una búsqueda, un secreto y un viejo conocido."
     tipo: interactivo-datos

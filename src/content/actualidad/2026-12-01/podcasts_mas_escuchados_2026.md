@@ -1,7 +1,7 @@
 ---
 titulo: "Los pódcast más escuchados de España cambian según dónde mires: solo dos repiten en tres listas"
 palabraDestacada: "pódcast más escuchados de España"
-descripcion: "Spotify, Apple Podcasts e iVoox no coronan al mismo programa. Comparamos sus listas a 1 de diciembre y explicamos qué mide cada una."
+descripcion: "Spotify, Apple Podcasts e iVoox no coronan al mismo programa. Comparo sus listas a 1 de diciembre y explico qué mide cada una."
 categoria: extra
 fecha: 2026-12-01
 hora: "11:00"

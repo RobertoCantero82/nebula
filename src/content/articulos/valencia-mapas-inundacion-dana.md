@@ -71,7 +71,7 @@ metodologia: "EDA de los agregados municipales publicados por EasyxLab a partir 
 }
 </style>
 
-Para comprobarlo necesitamos una fotografía de lo que ocurrió. La proporciona **Copernicus**, el servicio de emergencias de la Unión Europea. Cuando sucede una catástrofe, analiza imágenes de satélite y fotografías aéreas para ayudar a los equipos que trabajan sobre el terreno. En este caso dibujó la **huella de la inundación**: la superficie donde las imágenes mostraban agua o señales de que había pasado.
+Para comprobarlo necesito una fotografía de lo que ocurrió. La proporciona **Copernicus**, el servicio de emergencias de la Unión Europea. Cuando sucede una catástrofe, analiza imágenes de satélite y fotografías aéreas para ayudar a los equipos que trabajan sobre el terreno. En este caso dibujó la **huella de la inundación**: la superficie donde las imágenes mostraban agua o señales de que había pasado.
 
 La pregunta es sencilla: ¿cuántas viviendas situadas dentro de esa huella aparecían también en alguna zona oficial de peligro? La respuesta central es incómoda. De **84.789 viviendas**, **43.359 quedaron fuera de todas las zonas consultadas**. Son el **51,1 %**.
 
@@ -85,7 +85,7 @@ Mi análisis parte de los resultados municipales publicados para responder otra 
 
 No. La cifra provincial mezcla municipios con historias opuestas. En Sedaví, las 1.878 viviendas contabilizadas dentro de la huella quedaron fuera de las zonas oficiales. En Picanya fueron el 95,8 % y en Alberic, el 93,7 %.
 
-En Paiporta, el porcentaje bajó al 71,9 %, pero el tamaño del golpe lo cambia todo: hablamos de **8.619 viviendas**. Es la misma precaución que necesitaba [la supuesta concentración mundial de muertes en la alta velocidad española](/articulos/accidentes-alta-velocidad-espana-mitad/): un porcentaje puede cambiar de significado cuando miramos cuántos casos hay detrás.
+En Paiporta, el porcentaje bajó al 71,9 %, pero el tamaño del golpe lo cambia todo: hablamos de **8.619 viviendas**. Es la misma precaución que necesitaba [la supuesta concentración mundial de muertes en la alta velocidad española](/articulos/accidentes-alta-velocidad-espana-mitad/): un porcentaje puede cambiar de significado cuando miro cuántos casos hay detrás.
 
 En el extremo contrario, Massanassa y Beniparrell tenían prácticamente todas las viviendas de la huella dentro de una zona estatal de peligro. Albalat de la Ribera y Alcàntera de Xúquer tampoco registran viviendas fuera en los datos publicados.
 
@@ -126,7 +126,7 @@ El **51,1 %** no debe leerse como si alguien hubiera contado casas con una libre
 
 La primera es **dónde termina la inundación**. Copernicus reconstruyó su huella con imágenes tomadas en distintos días. La Generalitat hizo otra delimitación con fuentes y criterios diferentes. Ninguna línea puede capturar a la perfección un fenómeno que cambia con las horas.
 
-La segunda es **qué hacemos con una casa atravesada por el borde**. Podemos contarla cuando cualquier parte del edificio toca la zona de peligro o exigir que su punto central quede dentro. Parece un detalle, pero miles de edificios están cerca de esas fronteras.
+La segunda es **qué hago con una casa atravesada por el borde**. Puedo contarla cuando cualquier parte del edificio toca la zona de peligro o exigir que su punto central quede dentro. Parece un detalle, pero miles de edificios están cerca de esas fronteras.
 
 Al combinar dos huellas y tres reglas razonables, el resultado se mueve entre **el 38,9 % y el 61,9 %**. No es un margen de error estadístico. Es una [prueba de sensibilidad, como la utilizada para comparar los horarios escolares](/articulos/colegios-oscuridad-horario-verano/): repetimos la cuenta con decisiones distintas para comprobar cuánto depende de ellas la conclusión.
 

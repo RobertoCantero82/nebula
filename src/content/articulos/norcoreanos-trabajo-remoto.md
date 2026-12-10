@@ -134,7 +134,7 @@ La operación anunciada el 13 de octubre de 2026 vuelve a mostrar ese engranaje.
 
 Aquí aparece la **primera trampa** para quien lee deprisa: 187 dispositivos no significan 187 infiltrados.
 
-Entre los aparatos había portátiles y dispositivos para controlar teclado, pantalla y ratón desde otro lugar. Contarlos como personas sería como calcular cuántos cocineros tiene un restaurante sumando sus sartenes. Sabemos qué se intervino; no podemos convertirlo automáticamente en una plantilla.
+Entre los aparatos había portátiles y dispositivos para controlar teclado, pantalla y ratón desde otro lugar. Contarlos como personas sería como calcular cuántos cocineros tiene un restaurante sumando sus sartenes. Sé qué se intervino; no puedo convertirlo automáticamente en una plantilla.
 
 ## La casa que conectaba con cientos de empresas
 
@@ -142,7 +142,7 @@ La historia ya tenía un capítulo llamativo en mayo de 2024. El caso alrededor 
 
 El detalle inquietante es que el ordenador podía estar exactamente donde la empresa esperaba encontrarlo. Comprobar su ubicación no resolvía quién estaba detrás del teclado. Una dirección auténtica podía sostener una identidad que no lo era.
 
-He comparado ese expediente con el caso Wang y el anuncio de Texas. El gráfico muestra que hubo más de 300, 100 y 70 empresas afectadas en cada caso, pero no sabemos cuántas exactamente.
+He comparado ese expediente con el caso Wang y el anuncio de Texas. El gráfico muestra que hubo más de 300, 100 y 70 empresas afectadas en cada caso, pero no sé cuántas exactamente.
 
 <div class="grafico-interactivo">
   <canvas id="grafico-empresas-norcoreanos" height="300" role="img" aria-label="Umbrales publicados de empresas afectadas: más de 300 en Chapman, más de 100 en Wang y más de 70 en Texas. No son recuentos exactos ni una serie temporal."></canvas>
@@ -196,7 +196,7 @@ En junio de 2025 se anunciaron acusaciones en una red donde figuraban Kejia Wang
 
 Una noticia anunciaba las acusaciones y otra, las condenas del mismo caso. Si sumamos las empresas mencionadas en ambas, las contamos dos veces.
 
-Al sumar las cifras de las cuatro noticias salen 570. Al quitar la repetida, quedan 470. Pero tampoco podemos afirmar que sean 470 empresas distintas: algunas podrían aparecer en varios casos. Con estos datos no sabemos cuántas fueron afectadas en total.
+Al sumar las cifras de las cuatro noticias salen 570. Al quitar la repetida, quedan 470. Pero tampoco puedo afirmar que sean 470 empresas distintas: algunas podrían aparecer en varios casos. Con estos datos no puedo saber cuántas fueron afectadas en total.
 
 ## El sueldo también abre una puerta
 

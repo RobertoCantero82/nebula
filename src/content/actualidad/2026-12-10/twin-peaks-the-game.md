@@ -28,7 +28,7 @@ pantallas:
       - "El tráiler presenta el **regreso a ese universo** en forma de videojuego. La ficha oficial propone investigar escenas, recoger pistas e interrogar a sospechosos."
       - "Detrás del regreso a Twin Peaks están **Observer Interactive y Radical Forge**, los dos estudios que desarrollan la aventura. **PM Studios** figura como editora, la empresa encargada de llevar el juego al público."
   - etiqueta: "03 | Cuatro pistas"
-    titulo: "Qué sabemos de la aventura"
+    titulo: "Qué se sabe de la aventura"
     tipo: interactivo-datos
     datos: ["El protagonista", "El momento", "La investigación", "Los lugares"]
     respuestas:
@@ -50,7 +50,7 @@ pantallas:
     tipo: cierre
     texto:
       - "El **misterio de Twin Peaks** podrá investigarse en distintas plataformas. El juego está previsto para **PC, PlayStation 5, Xbox Series X y S y Nintendo Switch 2**. Los jugadores acompañarán a Cooper en su búsqueda de respuestas sobre lo ocurrido en el pueblo."
-      - "Por ahora, tal y como aparece en la ficha de Steam, solo sabemos que la **fecha de lanzamiento está por anunciar**. Así que habrá que esperar para saber cuándo podrá regresar el agente Cooper al pueblo que le marcó de por vida."
+      - "Por ahora, tal y como aparece en la ficha de Steam, solo consta que la **fecha de lanzamiento está por anunciar**. Así que habrá que esperar para saber cuándo podrá regresar el agente Cooper al pueblo que le marcó de por vida."
 fuentes:
   - nombre: "Steam | Twin Peaks: The Game"
     url: "https://store.steampowered.com/app/3886550/Twin_Peaks_The_Game/"

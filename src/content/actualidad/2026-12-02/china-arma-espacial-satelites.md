@@ -28,7 +28,7 @@ pantallas:
       - "En esa zona viajan muchos satélites, aparatos que giran alrededor de la Tierra y realizan tareas como enviar comunicaciones u observar el planeta, además de la Estación Espacial Internacional."
 
   - etiqueta: "03 | Cuatro claves"
-    titulo: "¿Qué sabemos sobre el arma y qué sigue sin estar claro?"
+    titulo: "¿Qué se sabe sobre el arma y qué sigue sin estar claro?"
     tipo: interactivo-datos
     datos: ["La prueba", "El posible ataque", "Los restos", "Las incógnitas"]
     respuestas:
@@ -52,7 +52,7 @@ pantallas:
     titulo: "La prueba apunta a una competencia militar que también alcanza el espacio."
     tipo: cierre
     texto:
-      - "Todavía no sabemos cómo funciona exactamente el sistema chino ni qué ocurrió durante el ensayo. La información disponible procede de fuentes anónimas y de la respuesta del Pentágono. **China no ha confirmado la prueba**."
+      - "Todavía no se sabe cómo funciona exactamente el sistema chino ni qué ocurrió durante el ensayo. La información disponible procede de fuentes anónimas y de la respuesta del Pentágono. **China no ha confirmado la prueba**."
       - "Lo que sí muestra esta noticia es hasta qué punto **los satélites se han convertido en piezas importantes** para las comunicaciones, la observación y la seguridad. Y también por qué **proteger el espacio** donde trabajan preocupa cada vez más."
 
 fuentes:

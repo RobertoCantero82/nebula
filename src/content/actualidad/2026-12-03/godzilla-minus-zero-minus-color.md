@@ -37,7 +37,7 @@ pantallas:
       - "*Godzilla Minus One* también tuvo una versión llamada *Minus Color*. La nueva edición recupera esa idea para su **continuación**."
       - "El 11 de diciembre es la fecha anunciada para los cines de Norteamérica. Eso no significa que vaya a estrenarse ese mismo día en España."
     texto:
-      - "**Pulsa cada clave** para descubrir qué cambia, de dónde viene la idea y qué sabemos sobre su llegada a los cines."
+      - "**Pulsa cada clave** para descubrir qué cambia, de dónde viene la idea y qué se sabe sobre su llegada a los cines."
 
   - etiqueta: "04 | Una mirada al pasado"
     titulo: "El blanco y negro conecta la nueva película con el primer Godzilla."

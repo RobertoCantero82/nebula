@@ -47,7 +47,7 @@ Para comparar con algo más de sentido, agrupé los casos por tipo de vía y tra
 
 Eso no demuestra que sus recorridos nunca se parezcan. Demuestra que esta pequeña muestra no ofrece la comparación que necesitábamos. Además, una calle con peatones puede plantear problemas muy distintos de una autopista despejada. El nombre de la vía tampoco mide por sí solo su dificultad.
 
-Prueba a filtrar los incidentes por entorno y velocidad. Verás qué casos quedan y qué sabemos de sus consecuencias. Si desaparece un grupo, no significa que conduzca sin accidentes: significa que no hay registros de ese grupo dentro de tu selección.
+Prueba a filtrar los incidentes por entorno y velocidad. Verás qué casos quedan y qué se sabe de sus consecuencias. Si desaparece un grupo, no significa que conduzca sin accidentes: significa que no hay registros de ese grupo dentro de tu selección.
 
 <section class="cybercab-explora" aria-labelledby="cybercab-titulo">
   <h3 id="cybercab-titulo">¿Estamos comparando situaciones parecidas?</h3>

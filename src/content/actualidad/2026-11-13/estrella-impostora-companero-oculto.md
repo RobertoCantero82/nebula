@@ -45,7 +45,7 @@ pantallas:
       - "AT 2016blu conserva muchísima masa y expulsa capas de gas por su propia inestabilidad. Su compañero nació cuando otra estrella del sistema explotó de verdad."
       - "La pareja forma una binaria de rayos X de gran masa. La interacción podría ayudar a explicar también algunas fuentes ultraluminosas de rayos X, aunque un solo caso no basta para generalizar."
   - etiqueta: "05 | El culpable"
-    titulo: "El compañero oculto es un agujero negro o una estrella de neutrones. Todavía no sabemos cuál."
+    titulo: "El compañero oculto es un agujero negro o una estrella de neutrones. Todavía no se sabe cuál."
     tipo: cierre
     texto:
       - "Los rayos X demuestran que hay un objeto compacto robando materia, pero las observaciones actuales no distinguen entre los dos candidatos. Presentarlo ya como un agujero negro iría más lejos que los datos."

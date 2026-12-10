@@ -14,7 +14,7 @@ De cada cien coches nuevos matriculados en España en noviembre, **18 eran eléc
 
 La distancia todavía es grande. Sin embargo, hace un año los eléctricos puros no llegaban a diez de cada cien. ¿Cuánto tendría que seguir creciendo su cuota para que hubiera más eléctricos nuevos que coches con motor de combustión?
 
-He construido un modelo sencillo con los datos mensuales de la DGT. Si prolongamos en línea recta el ritmo de los últimos dos años, podemos dibujar un posible momento de cruce. Pero hay una letra pequeña decisiva: **no hemos comprobado que el modelo pueda acertar a nueve años vista**. La fecha es un escenario basado en una tendencia, no una cita cerrada en el calendario.
+He construido un modelo sencillo con los datos mensuales de la DGT. Si prolongo en línea recta el ritmo de los últimos dos años, puedo dibujar un posible momento de cruce. Pero hay una letra pequeña decisiva: **no he comprobado que el modelo pueda acertar a nueve años vista**. La fecha es un escenario basado en una tendencia, no una cita cerrada en el calendario.
 
 ## El salto de noviembre
 
@@ -63,7 +63,7 @@ Al entrenar de nuevo con la información disponible hasta octubre de 2026, el mo
 
 El 50 % es una aproximación: podrían matricularse tecnologías sin motor de combustión distintas del eléctrico de batería, como vehículos de hidrógeno. Si crecieran, habría que calcular el cruce entre ambos grupos de forma directa.
 
-Además, la prueba solo llega **a doce meses**. El cruce proyectado está a más de nueve años. Haber fallado unos tres puntos a un año no nos dice cuánto fallará la línea al final de ese recorrido. Ni siquiera sabemos si mantendrá su dirección: ayudas, precios, puntos de recarga, oferta y decisiones de los compradores pueden cambiarla.
+Además, la prueba solo llega **a doce meses**. El cruce proyectado está a más de nueve años. Haber fallado unos tres puntos a un año no me dice cuánto fallará la línea al final de ese recorrido. Ni siquiera sé si mantendrá su dirección: ayudas, precios, puntos de recarga, oferta y decisiones de los compradores pueden cambiarla.
 
 También importa desde dónde trazamos la línea. Dos años recogen el impulso reciente, pero no incluyen todas las sacudidas que puede vivir el mercado. Un mes especialmente fuerte puede empujar la estimación hacia delante. Una ralentización sostenida puede retrasarla.
 

@@ -51,7 +51,7 @@ pantallas:
     titulo: "El siguiente paso es intentar ver el techo y el suelo."
     tipo: cierre
     texto:
-      - "Un radar capaz de penetrar el terreno y otras mediciones geofísicas podrían comprobar si las anomalías esconden cavidades. Hasta entonces, **no sabemos si están huecas, si continúan abiertas ni si sería posible entrar en ellas**."
+      - "Un radar capaz de penetrar el terreno y otras mediciones geofísicas podrían comprobar si las anomalías esconden cavidades. Hasta entonces, **no se sabe si están huecas, si continúan abiertas ni si sería posible entrar en ellas**."
       - "Si se confirman, estos tubos guardarían parte de la historia volcánica de la Luna y podrían ofrecer protección frente a la radiación, los micrometeoritos y los cambios extremos de temperatura. De momento, el hallazgo más sólido son **cuatro lugares donde merece la pena mirar mejor**."
 
 fuentes:

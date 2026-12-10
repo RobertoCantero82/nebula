@@ -171,7 +171,7 @@ Eso no demuestra que tenga mejor calidad global. El cálculo ignora comodidad, s
 
 El [nuevo Megane Techno](https://prensa.renault.es/nuevo-renault-megane-e-tech-electrico-mas-autonomia-equipamiento-y-tecnologia-desde-28670-eur/?lang=spa) documenta Google integrado, planificador de rutas y preacondicionamiento de batería. Deepal añade conectividad, actualizaciones y V2L, que permite alimentar aparatos externos. Son funciones útiles para necesidades distintas, no pruebas de superioridad del software.
 
-La muestra incorpora BYD, MG, Leapmotor, XPENG, Omoda, Jaecoo, Changan y GAC. Sin embargo, no todas las marcas son recién llegadas. MG, por ejemplo, es de origen británico, aunque pertenece a un grupo chino. Conviene compararlas sin prejuicios, pero también sin regalarles fiabilidad o servicio posventa que no hemos medido.
+La muestra incorpora BYD, MG, Leapmotor, XPENG, Omoda, Jaecoo, Changan y GAC. Sin embargo, no todas las marcas son recién llegadas. MG, por ejemplo, es de origen británico, aunque pertenece a un grupo chino. Conviene compararlas sin prejuicios, pero también sin regalarles fiabilidad o servicio posventa que no he medido.
 
 ## El mejor eléctrico no tiene una única respuesta
 

@@ -25,7 +25,7 @@ pantallas:
     texto:
       - "Era la primera misión de Amazon Leo a bordo de Vulcan y su mayor lote de satélites en un solo lanzamiento. ULA ya había realizado ocho misiones de despliegue para la red con otro cohete, el Atlas V."
   - etiqueta: "03 | Las preguntas"
-    titulo: "Sabemos cuándo ocurrió. Todavía no sabemos por qué."
+    titulo: "Se sabe cuándo ocurrió, pero todavía no por qué."
     tipo: interactivo-datos
     datos: ["El momento", "La carga", "La causa", "La investigación"]
     respuestas:

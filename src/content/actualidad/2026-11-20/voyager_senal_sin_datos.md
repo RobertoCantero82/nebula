@@ -24,7 +24,7 @@ pantallas:
       - "La NASA confirmó el hito el 19 de noviembre: la sonda había alcanzado un día luz de la Tierra el día anterior, unos 25.900 millones de kilómetros."
       - "La señal y los cálculos de su trayectoria permitieron comprobarlo pese a la avería."
   - etiqueta: "03 | Las pistas"
-    titulo: "¿Qué sabemos de lo que está fallando?"
+    titulo: "¿Qué se sabe de lo que está fallando?"
     tipo: interactivo-datos
     datos: ["La señal", "El ordenador", "El diagnóstico"]
     respuestas:

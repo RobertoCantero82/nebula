@@ -10,7 +10,7 @@ etiquetaCifra: "Cybercab al año de capacidad instalada declarada, no coches fab
 metodologia: "EDA de ocho registros seleccionados de cuatro informes trimestrales de Tesla, del cierre de 2025 al tercer trimestre de 2026. La cronología recoge anuncios de la empresa, no una auditoría independiente ni todas sus declaraciones. Capacidad, planes y producción son medidas distintas. Sin predicciones."
 ---
 
-Un coche sin volante sale de una fábrica. Al otro lado de Estados Unidos, una línea empieza a montar robots con forma humana. Tesla dice que ambas cosas ya han comenzado. Pero cuando buscamos cuántas unidades han salido, los números grandes empiezan a contar otra historia.
+Un coche sin volante sale de una fábrica. Al otro lado de Estados Unidos, una línea empieza a montar robots con forma humana. Tesla dice que ambas cosas ya han comenzado. Pero cuando busco cuántas unidades han salido, los números grandes empiezan a contar otra historia.
 
 He revisado cuatro informes trimestrales de la compañía, desde el cierre de 2025 hasta septiembre de 2026, para seguir dos proyectos: el taxi autónomo **Cybercab** y el robot **Optimus**. La conclusión no es que no existan. Es que **saber que una línea funciona no equivale a saber cuánto produce**.
 
@@ -52,7 +52,7 @@ La cifra de 125.000 es fácil de confundir con una cuenta de coches. No lo es. T
 
 La propia compañía advierte de que **esa capacidad no es el ritmo de producción actual**. La disponibilidad de componentes, las paradas para mejorar la fábrica y otros factores pueden limitar el resultado. En el informe del tercer trimestre, además, señala que el suministro de baterías sigue frenando el aumento de producción de vehículos.
 
-En la tabla de capacidad no aparece una cifra de Cybercab fabricados. Y los comunicados generales de producción y entregas de Tesla se refieren a vehículos de pasajeros vendidos a clientes: no sirven para deducir cuántos Cybercab tiene su propia flota. La diferencia entre ambos datos no es un detalle: **no podemos calcular qué parte de la capacidad se ha utilizado** con esas tablas.
+En la tabla de capacidad no aparece una cifra de Cybercab fabricados. Y los comunicados generales de producción y entregas de Tesla se refieren a vehículos de pasajeros vendidos a clientes: no sirven para deducir cuántos Cybercab tiene su propia flota. La diferencia entre ambos datos no es un detalle: **no puedo calcular qué parte de la capacidad se ha utilizado** con esas tablas.
 
 ## El robot del millón
 

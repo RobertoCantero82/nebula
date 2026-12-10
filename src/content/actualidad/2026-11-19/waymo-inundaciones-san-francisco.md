@@ -23,7 +23,7 @@ pantallas:
     pieImagen: "Vídeo compartido por James Reichert el 18 de noviembre. La publicación atribuye la grabación a @medriscoll."
     texto:
       - "La publicación muestra un Waymo detenido en una intersección inundada mientras otros vehículos pasan a su alrededor. Permite ver el obstáculo que genera, pero no saber qué detectó el sistema ni por qué decidió parar."
-  - etiqueta: "03 | Lo que sabemos"
+  - etiqueta: "03 | Lo que se sabe"
     titulo: "¿Qué demuestra realmente este bloqueo?"
     tipo: interactivo-datos
     datos: ["Las imágenes", "La suspensión", "La causa técnica"]
