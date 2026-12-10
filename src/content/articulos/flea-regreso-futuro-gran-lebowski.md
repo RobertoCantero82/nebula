@@ -59,11 +59,9 @@ Hay un matiz que importa: Flea no aparece en la primera película de *Regreso al
 
 **Aviso: a partir de aquí contamos una escena del final de *Regreso al futuro III*.**
 
-Needles se detiene junto a Marty y Jennifer y le propone una carrera. Sabe cómo apretarle: lo provoca para que acepte, igual que otros personajes han hecho durante la historia. Marty parece dispuesto a responder. Llega el momento de arrancar y Needles sale disparado.
+Needles se detiene junto a Marty y Jennifer y le propone una carrera. Sabe cómo apretarle: lo provoca para que acepte, igual que otros personajes han hecho durante la historia. Marty parece dispuesto a responder. El semáforo está a punto de cambiar.
 
-Pero Marty hace algo inesperado: mete marcha atrás. Se aparta de la carrera. Un coche cruza por delante de Needles y Marty comprende que, de haber seguido adelante, habría chocado con él. El [catálogo del American Film Institute](https://catalog.afi.com/Film/58401-BACK-TOTHEFUTUREPARTIII?cp=1&cxt=Filmography2&pos=8&sid=5d38cd83-ac6a-4623-8642-420f359a9a54&sr=0.0983688) recoge ese encuentro en su resumen de la película.
-
-La gracia de la escena no está en quién gana. Está en que Marty deja de jugar. Después de tantos saltos temporales, su futuro cambia por una decisión muy pequeña: no aceptar una provocación. La presencia de Flea le da al momento una energía nerviosa que hace funcionar el contraste con la calma final de Marty.
+La escena concentra en unos segundos una de las preguntas que acompañan a Marty durante la saga: ¿hasta dónde está dispuesto a llegar cuando alguien le provoca? Flea aporta la energía de quien disfruta tensando la cuerda. Para saber cómo responde Marty, mejor verla.
 
 ## Del volante a la alfombra
 
