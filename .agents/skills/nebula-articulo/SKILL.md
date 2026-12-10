@@ -41,12 +41,14 @@ No llames predicción a una extrapolación sin validación ni conviertas una pun
 - Abre con una escena, contradicción o pregunta concreta que conduzca a la idea principal.
 - Usa párrafos y frases cortos. Explica cada tecnicismo dentro del relato con palabras cotidianas.
 - Cuenta el resultado y por qué importa; no conviertas el artículo en un diario del análisis.
+- Evita repetir nombres de medios y fuentes en cada frase. Conserva la atribución explícita cuando sea necesaria para distinguir afirmaciones, incertidumbre u opiniones de hechos comprobados, y mantén las fuentes enlazadas y documentadas.
 - Redacta el titular, la descripción, la cifra destacada, su etiqueta, la metodología y los textos de gráficos con el mismo lenguaje sencillo.
 - Cierra resolviendo la promesa del titular sin ocultar incertidumbre.
 
 ## Integra el artículo
 
 - Guarda la pieza en `src/content/articulos/<slug>.md`. El slug debe ser corto, descriptivo y estable.
+- Integra de forma natural en el texto enlaces a otros artículos o noticias pertinentes de Nebula, sobre palabras que tengan sentido en la frase. No los sustituyas por un bloque independiente de lecturas relacionadas. Verifica que sus rutas existan y estén publicadas a la fecha de la pieza.
 - Ajusta el frontmatter al esquema vigente. Como mínimo, incluye `titulo`, `descripcion`, `tema` y `fecha`; usa `imagenPortada` para la portada requerida.
 - Escribe `imagenPortada` como ruta pública del recurso, siguiendo la convención vigente de los artículos comparables.
 - Los artículos de análisis de Nebula cuentan los datos también de forma visual. Planifica e integra gráficos que ayuden a entender los hallazgos, comparaciones o evolución, en lugar de limitar la pieza a párrafos de texto.

@@ -21,7 +21,10 @@ function formatoTexto(valor: unknown): string {
         return '<em class="enfasis-editorial">' + enfasis(cursiva ?? cursivaGuion) + '</em>';
       });
   }
-  return enfasis(texto);
+  return texto.split(/(\[[^\]\n]+\]\(\/(?!\/)[a-zA-Z0-9/_-]+\))/g).map(fragmento => {
+    const enlace = fragmento.match(/^\[([^\]\n]+)\]\((\/(?!\/)[a-zA-Z0-9/_-]+)\)$/);
+    return enlace ? `<a href="${enlace[2]}">${enfasis(enlace[1])}</a>` : enfasis(fragmento);
+  }).join('');
 }
 function textoPlano(valor: unknown): string {
   return formatoTexto(valor).replace(/<[^>]*>/g, '').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');

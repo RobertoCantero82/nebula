@@ -469,3 +469,14 @@ a:any-link:is(:hover, :focus-visible, :active):has(:is(h1, h2, h3, strong, .cont
   outline: 2px solid currentColor;
   outline-offset: 3px;
 }
+
+/* En Actualidad, los enlaces que forman parte del relato se distinguen a primera vista. */
+:is(.actualidad .texto-ritmo, .actualidad .cambios-ocultos__revelacion, .guia-interior) :is(p, li, figcaption, blockquote) a:any-link {
+  color: #284da8;
+  font-style: italic;
+  text-decoration-line: none !important;
+}
+:is(.actualidad .texto-ritmo, .actualidad .cambios-ocultos__revelacion, .guia-interior) :is(p, li, figcaption, blockquote) a:any-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
