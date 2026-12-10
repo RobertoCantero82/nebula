@@ -19,7 +19,7 @@ Guarda la imagen final en el proyecto con un nombre descriptivo y sin sobrescrib
 
 ## Formato
 
-Sigue esta estructura, con párrafos separados y una viñeta breve por historia:
+Sigue esta estructura, con párrafos separados y una viñeta breve por historia. Usa siempre el guion simple - como viñeta:
 
 > Hoy en la actualidad de Nebula:
 >
@@ -36,6 +36,6 @@ Adapta los hashtags temáticos a los asuntos reales del día, manteniendo los ob
 
 ## Menciones
 
-Integra en las viñetas menciones relevantes de las personas y organizaciones protagonistas, como en el ejemplo: nombre de la persona y, cuando aporte contexto, su institución. No fuerces una mención en cada historia ni menciones cuentas sin relación directa. Comprueba los perfiles de LinkedIn antes de ofrecer enlaces; no inventes cuentas ni identificaciones. Entrega los nombres y los enlaces verificados de forma que el usuario pueda identificarlos, y aclara que debe seleccionarlos en el desplegable de LinkedIn para convertirlos en menciones reales. Si no puedes verificar algún perfil, omite su enlace o indica la incertidumbre.
+Incluye siempre que sea posible menciones pertinentes de personas y organizaciones protagonistas en las viñetas: nombre de la persona y, cuando aporte contexto, su institución. Identifica y verifica sus perfiles; no fuerces menciones sin relación directa ni inventes cuentas. Comprueba los perfiles de LinkedIn antes de ofrecer enlaces; no inventes cuentas ni identificaciones. Entrega los nombres y los enlaces verificados de forma que el usuario pueda identificarlos, y aclara que debe seleccionarlos en el desplegable de LinkedIn para convertirlos en menciones reales. Si no puedes verificar algún perfil, omite su enlace o indica la incertidumbre.
 
-Entrega una única versión lista para copiar y una lista breve de perfiles para etiquetar cuando corresponda. Redactar el post no autoriza a publicarlo ni a modificar las noticias.
+Entrega una única versión lista para copiar dentro de un bloque de texto sin formato, para que los guiones iniciales sean caracteres visibles y se conserven al copiar; no uses una lista Markdown renderizada. Después, fuera del bloque, entrega una lista breve de perfiles para etiquetar cuando corresponda. Redactar el post no autoriza a publicarlo ni a modificar las noticias.
