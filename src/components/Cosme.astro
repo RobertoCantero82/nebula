@@ -1,18 +1,14 @@
 ---
 import tiras from '../../public/cosme/tiras.json';
 import { fechaPublicacion } from '../utils/publicacion';
-import { esDiaDeDescanso } from '../utils/descanso';
 const instanteTira = (tira: { fecha: string; hora?: string }) => fechaPublicacion({ fecha: new Date(`${tira.fecha}T00:00:00Z`), hora: tira.hora || '00:00' }).getTime();
 const { archivo = false } = Astro.props;
-const dia = (fecha: Date) => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' }).format(fecha);
-const hoy = dia(new Date());
-const descanso = esDiaDeDescanso(new Date());
 const entregas = [...tiras].sort((a, b) => instanteTira(b) - instanteTira(a));
 const disponibles = entregas.filter(t => instanteTira(t) <= Date.now());
 const ultima = disponibles[0];
 const fechaVisible = (fecha: string) => new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/Madrid', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${fecha}T12:00:00Z`));
 ---
-<section class:list={['cosme', { 'cosme-archivo': archivo }]} data-cosme data-archivo={String(archivo)} hidden={!archivo && descanso} aria-label={archivo ? 'Archivo de Cosme' : 'Cosme contra la actualidad'}>
+<section class:list={['cosme', { 'cosme-archivo': archivo }]} data-cosme data-archivo={String(archivo)} aria-label={archivo ? 'Archivo de Cosme' : 'Cosme contra la actualidad'}>
   <div class="cosme-marco">
   <div class="cosme-entregas" data-cosme-entregas>
     {entregas.map((tira, i) => <article class="cosme-entrega" data-cosme-fecha={tira.fecha} data-cosme-publicacion={instanteTira(tira)} hidden={instanteTira(tira) > Date.now() || (!archivo && tira !== ultima)}>
@@ -27,7 +23,6 @@ const fechaVisible = (fecha: string) => new Intl.DateTimeFormat('es-ES', { timeZ
   </div>
 
   <p class="cosme-vacio" data-cosme-vacio hidden={disponibles.length > 0}>La primera aventura de Cosme llegará pronto.</p>
-  {!archivo && <div class="cosme-pie"><p class="cosme-aviso" data-cosme-aviso hidden={!ultima || ultima.fecha === hoy} role="status">Esta es la anterior tira publicada, la próxima aventura de Cosme está por llegar...</p></div>}
 </section>
 <style>
   .cosme{margin-top:2.25rem;padding-top:0;border-top:0}
@@ -57,16 +52,12 @@ const fechaVisible = (fecha: string) => new Intl.DateTimeFormat('es-ES', { timeZ
 <script>
 import { alCargarPagina } from '../scripts/ciclo-pagina';
 import { fechaPublicacion } from '../utils/publicacion';
-import { esDiaDeDescanso } from '../utils/descanso';
 alCargarPagina((escuchar, alSalir) => {
   const raiz = document.querySelector<HTMLElement>('[data-cosme]');
   if (!raiz) return;
   const archivo = raiz.dataset.archivo === 'true';
-  const diaMadrid = (fecha: Date) => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' }).format(fecha);
   const actualizar = () => {
     const ahora = new Date();
-    const hoy = diaMadrid(ahora);
-    raiz.hidden = !archivo && esDiaDeDescanso(ahora);
     let visible = false;
     const entregas = [...raiz.querySelectorAll<HTMLElement>('[data-cosme-fecha]')].sort((a, b) => Number(b.dataset.cosmePublicacion) - Number(a.dataset.cosmePublicacion));
     for (const entrega of entregas) {
@@ -74,9 +65,6 @@ alCargarPagina((escuchar, alSalir) => {
       entrega.hidden = !disponible || (!archivo && visible);
       if (disponible) visible = true;
     }
-    const aviso = raiz.querySelector<HTMLElement>('[data-cosme-aviso]');
-    const ultima = entregas.find(e => !e.hidden);
-    if (aviso) aviso.hidden = !ultima || ultima.dataset.cosmeFecha === hoy;
     const vacio = raiz.querySelector<HTMLElement>('[data-cosme-vacio]');
     if (vacio) vacio.hidden = visible;
   };

@@ -75,3 +75,11 @@ Cada artículo necesita una portada original en `public/imagenes/`, coherente co
 ## Entrega
 
 Antes de terminar, ejecuta la skill `$nebula-control-publicacion` si está disponible. Como mínimo, ejecuta `npm run build`, confirma que el artículo y la portada aparecen en `dist/` y prueba todos los enlaces locales añadidos. No hagas commit, push ni publiques sin una petición explícita.
+
+## Prueba de claridad y recursos
+
+Antes de entregar una Historia, releo juntos el titular, la descripción y el primer párrafo como si no conociera el tema. Deben explicar quién hace qué, dónde está la sorpresa y por qué importa, con palabras cotidianas. Defino cualquier término necesario antes de utilizarlo y evito cifras o siglas sin contexto. Si la apertura solo se entiende después de leer todo el artículo, la reescribo.
+
+Reviso el artículo completo buscando frases densas, lenguaje administrativo y párrafos que expliquen el método en lugar de contar la historia. Mantengo el rigor y explico sus límites de forma sencilla. La lectura debe ser ágil y entretenida, sin inventar escenas ni exagerar los datos.
+
+Planeo desde el principio al menos un gráfico y una interacción que ayuden a comprender o explorar los datos, y busco un vídeo pertinente con fuente, contexto y crédito. No incorporo recursos decorativos o sin relación; si no existen datos o vídeo adecuados, lo explico al entregar. Las instrucciones explícitas del usuario sobre el formato prevalecen. Compruebo la experiencia en móvil y escritorio, el teclado y el funcionamiento real de los recursos.

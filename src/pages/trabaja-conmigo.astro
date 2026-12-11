@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { estaPublicada } from '../utils/publicacion';
 import '../styles/global.css';
 import Cabecera from '../components/Cabecera.astro';
 import Seo from '../components/Seo.astro';
@@ -13,7 +14,7 @@ const ordenDestacados = [
 
 const ahora = new Date();
 const articulos = (await getCollection('articulos')).filter(
-  (articulo) => articulo.data.fecha <= ahora
+  (articulo) => estaPublicada(articulo.data, ahora)
 );
 const destacados = ordenDestacados
   .map((id) => articulos.find((articulo) => articulo.id === id))

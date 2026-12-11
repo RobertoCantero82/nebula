@@ -9,6 +9,7 @@ const articulos = defineCollection({
     tema: z.string(),
     categoriaClub: z.enum(['tecnologia', 'ciencia', 'extra']).optional(),
     fecha: z.date(),
+    hora: z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/).optional(),
     serie: z.enum(['trama']).optional(),
     cifraDestacada: z.string().optional(),
     etiquetaCifra: z.string().optional(),

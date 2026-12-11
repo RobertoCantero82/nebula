@@ -1,13 +1,12 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Articulo from '../../layouts/Articulo.astro';
+import { estaPublicada, fechaPublicacion } from '../../utils/publicacion';
 
 export async function getStaticPaths() {
   const ahora = new Date();
 
-  const articulos = (await getCollection('articulos')).filter(
-    (articulo) => articulo.data.fecha <= ahora
-  );
+  const articulos = await getCollection('articulos');
   const palabrasComunes = new Set(['para', 'como', 'pero', 'esta', 'este', 'esto', 'entre', 'desde', 'hasta', 'sobre', 'cuando', 'donde', 'tiene', 'tienen', 'puede', 'datos', 'historia', 'despues', 'mundo', 'anos', 'porque', 'cambia', 'todos', 'todas']);
   const palabras = (texto: string) => new Set(
     (texto.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [])
@@ -16,7 +15,7 @@ export async function getStaticPaths() {
 
   const seleccionarRelacionados = (articuloActual: (typeof articulos)[number]) => {
     const candidatos = articulos.filter(
-      (candidato) => candidato.id !== articuloActual.id && candidato.data.serie === articuloActual.data.serie
+      (candidato) => candidato.id !== articuloActual.id && candidato.data.serie === articuloActual.data.serie && estaPublicada(candidato.data, ahora)
     );
     const terminos = palabras(`${articuloActual.data.titulo} ${articuloActual.data.descripcion}`);
     return candidatos.map(candidato => {
@@ -47,7 +46,7 @@ const { Content } = await render(articulo);
   descripcion={articulo.data.descripcion}
   tema={articulo.data.tema}
   serie={articulo.data.serie}
-  fecha={articulo.data.fecha}
+  fecha={fechaPublicacion(articulo.data)}
   cifraDestacada={articulo.data.cifraDestacada}
   etiquetaCifra={articulo.data.etiquetaCifra}
   metodologia={articulo.data.metodologia}

@@ -14,7 +14,7 @@ const articulos = await getCollection('articulos');
 const noticias = await getCollection('actualidad');
 const piezas = [
   ...noticias.map(p => ({ id: p.id, tipo: 'actualidad', categoria: temaPrincipal(p.data), titulo: p.data.titulo, palabraDestacada: p.data.palabraDestacada, imagen: p.data.imagenPortada, fecha: fechaPublicacion(p.data), ruta: `/actualidad/${p.id}/` })),
-  ...articulos.map(p => ({ id: p.id, tipo: p.data.serie === 'trama' ? 'trama' : 'historia', categoria: '', titulo: p.data.titulo, imagen: p.data.imagenPortada, fecha: p.data.fecha, ruta: `/articulos/${p.id}/` })),
+  ...articulos.map(p => ({ id: p.id, tipo: p.data.serie === 'trama' ? 'trama' : 'historia', categoria: '', titulo: p.data.titulo, imagen: p.data.imagenPortada, fecha: fechaPublicacion(p.data), ruta: `/articulos/${p.id}/` })),
 ].sort((a, b) => b.fecha.getTime() - a.fecha.getTime());
 const ahora = Date.now();
 const publicadas = piezas.filter(p => p.fecha.getTime() <= ahora);
