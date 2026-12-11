@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { fragmentarTitular } from '../utils/titularActualidad';
 import { nombreCategoria as obtenerNombreCategoria } from '../utils/temas';
 import { fechaPublicacion } from '../utils/publicacion';
 import RelojActualidad from '../components/RelojActualidad.astro';
@@ -31,6 +32,7 @@ function textoPlano(valor: unknown): string {
 }
 
 const { pieza } = Astro.props;
+const titular = fragmentarTitular(pieza.data.titulo, pieza.data.palabraDestacada);
 const { titulo, descripcion, categoria, fecha, cifraDestacada, etiquetaCifra, fondoPortada, imagenApertura, altImagenApertura, creditoImagenApertura, enlaceImagenApertura, mostrarCifraInterior, formato = 'base', pantallas, fuentes } = pieza.data;
 const nombreCategoria = obtenerNombreCategoria(categoria);
 const fechaLarga = new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'long', year: 'numeric' }).format(fecha);
@@ -76,7 +78,7 @@ const fechaCarpeta = pieza.id.split('/')[0];
         </figure>}
         <div class="contenido portada-contenido">
           <p class="ceja">{nombreCategoria}</p>
-          <h1><Fragment set:html={formatoTexto(titulo)} /></h1>
+          <h1><Fragment set:html={formatoTexto(titular.antes)} /><span class="titular-destacado"><Fragment set:html={formatoTexto(titular.palabra)} /></span><Fragment set:html={formatoTexto(titular.despues)} /></h1>
           {formato !== 'visual' && <p class="descripcion"><Fragment set:html={formatoTexto(descripcion)} /></p>}
           <FirmaAutor />
         </div>
@@ -328,6 +330,7 @@ const pantallas = [...document.querySelectorAll('[data-pantalla]')];
 </html>
 
 <style>
+  .titular-destacado { color: #446ddf; }
   :global(.enfasis-editorial){color:inherit;font-family:inherit;font-size:inherit;line-height:inherit;letter-spacing:inherit}
   :global(em.enfasis-editorial){font-style:italic}
   :global(strong.enfasis-editorial){font-weight:800}

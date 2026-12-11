@@ -11,7 +11,7 @@ Produce una pieza breve, visual y comprobada para la colección `actualidad`. La
 
 1. Lee el `AGENTS.md` de la raíz y aplica su norma de lenguaje coloquial y rigor periodístico.
 2. Lee `src/content.config.ts` antes de editar: sus campos, enumeraciones y validaciones son la fuente de verdad.
-3. Revisa las dos piezas más recientes del mismo formato y categoría.
+3. Revisa las dos piezas más recientes del mismo formato y categoría. Observa cómo utilizan las negritas para aprender su estilo y aplica ese criterio a la nueva pieza.
 4. Verifica los hechos actuales en la web. Prioriza el estudio, documento, registro o anuncio original; añade una segunda fuente independiente cuando sea útil para contextualizar o cuestionar una afirmación.
 5. Distingue entre `hazlo-facil`, para una tarea que el lector puede completar siguiendo pasos, y el formato narrativo, para explicar una noticia en exactamente cinco pantallas conforme al esquema vigente.
 
@@ -40,6 +40,7 @@ Si el usuario no facilita una imagen, intenta encontrar una fotografía gratuita
 Para las piezas de Actualidad, elige una imagen real relacionada con la noticia, como una fotografía o material oficial, en lugar de generar una ilustración. Si el usuario aporta una imagen e indica su procedencia, úsala y acredita al autor o titular identificable con un enlace a la fuente, sin inventar atribuciones ni pedir una confirmación adicional. Para imágenes buscadas por tu cuenta, comprueba que pueden publicarse y acredita su procedencia; si no se pueden confirmar los derechos, no las publiques. La imagen de portada debe medir exactamente 1280 × 720 píxeles (formato 16:9); adapta la imagen mediante recorte y redimensionado sin deformarla y comprueba las dimensiones del archivo final. Usa la misma imagen como miniatura en portada y como fondo de la apertura del artículo: ocupa toda la pantalla del titular, con el texto encima y un desenfoque suave que permita reconocer la imagen. Ajusta la capa de contraste para que el titular se lea bien. Comprueba el encuadre, la legibilidad y el crédito en escritorio y móvil. Sigue los campos y las capacidades del esquema y el layout vigentes; si faltan, adapta la implementación antes de dar el diseño por terminado.
 
 - Usa un titular claro con una tensión honesta; la descripción debe aportar contexto, no repetirlo.
+- Destaca en el titular interior el mismo fragmento y color que en la portada, tanto en noticias como en guías. Elige `palabraDestacada` como texto literal del titular y comprueba la coincidencia y la legibilidad en escritorio y móvil.
 - Los títulos de las pantallas no llevan punto final. Conserva los signos de interrogación y exclamación cuando correspondan.
 - No utilices nunca el signo de punto y coma en los textos editoriales de Actualidad.
 - Explica cada idea con rigor y de forma sencilla para que pueda entenderla cualquier lector, sin conocimientos previos. Usa palabras cotidianas, frases cortas y ejemplos claros. Si un tecnicismo es necesario, explícalo dentro de la narración. Aplica este criterio también al titular, la descripción, los interactivos y los textos de gráficos. Evita el lenguaje promocional.

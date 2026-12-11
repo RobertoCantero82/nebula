@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { fragmentarTitular } from '../utils/titularActualidad';
 import Cabecera from '../components/Cabecera.astro';
 import PausaNebula from '../components/PausaNebula.astro';
 import CompartirCosme from '../components/CompartirCosme.astro';
@@ -34,6 +35,7 @@ function textoPlano(valor: unknown): string {
 }
 
 const { pieza } = Astro.props;
+const titular = fragmentarTitular(pieza.data.titulo, pieza.data.palabraDestacada);
 const { titulo, descripcion, fecha, pasos, antesDeEmpezar, resultado, consejo, fuentes } = pieza.data;
 const tituloAntesDeEmpezar = pieza.data.tituloAntesDeEmpezar?.trim() || 'Antes de empezar';
 const tituloPasos = pieza.data.tituloPasos?.trim() || 'Paso a paso';
@@ -66,7 +68,7 @@ const instante = fechaPublicacion(pieza.data).getTime();
           {pieza.data.imagenPortada && <div class="guia-portada-fondo"><img src={pieza.data.imagenPortada} alt="" /></div>}
           <div class="guia-titular">
             <p class="guia-ceja">HAZLO FÁCIL</p>
-            <h1><Fragment set:html={formatoTexto(titulo)} /></h1>
+            <h1><Fragment set:html={formatoTexto(titular.antes)} /><span class="titular-destacado"><Fragment set:html={formatoTexto(titular.palabra)} /></span><Fragment set:html={formatoTexto(titular.despues)} /></h1>
             <p class="guia-descripcion"><Fragment set:html={formatoTexto(descripcion)} /></p>
             <FirmaAutor />
           </div>
@@ -122,6 +124,7 @@ const instante = fechaPublicacion(pieza.data).getTime();
   });
 </script>
 <style>
+  .titular-destacado { color: #446ddf; }
   .guia :global(strong),.guia :global(em) { color:#d85a30; font-family:inherit; font-size:inherit; line-height:inherit; letter-spacing:inherit; }
   .guia :global(strong) { font-weight:700; }
   .guia :global(em) { font-style:italic; }
