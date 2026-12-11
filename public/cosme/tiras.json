@@ -142,5 +142,17 @@
       "En el juego, el detective se encuentra con una mujer pixelada. Cosme se gira al oír música que llega de fuera de escena.",
       "Cosme espía por una puerta entreabierta y descubre, asombrado, a la mujer del videojuego todavía pixelada en la habitación."
     ]
+  },
+  {
+    "fecha": "2026-12-11",
+    "textoPortada": "En casa de Cosme, cuando empieza una inspección, nadie se libra.",
+    "imagen": "/imagenes/cosme/2026-12-11.png",
+    "ancho": 2163,
+    "alto": 727,
+    "vinetas": [
+      "Cosme observa su patinete eléctrico buscando la placa de certificación.",
+      "Cosme inspecciona el patinete con una lupa mientras Dina lo mira con una sonrisa traviesa.",
+      "Dina examina con la lupa la suela de una zapatilla de Cosme, que la mira sorprendido."
+    ]
   }
 ]
