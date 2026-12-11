@@ -41,8 +41,8 @@ const fechaCarpeta = pieza.id.split('/')[0];
 <html lang="es">
   <head>
     <meta charset="utf-8" />
-    <script is:inline define:vars={{ instante: fechaPublicacion(pieza.data).getTime() }}>
-      if (Date.now() < instante) document.documentElement.dataset.noticiaPendiente = 'true';
+    <script is:inline define:vars={{ instante: fechaPublicacion(pieza.data).getTime(), modoDesarrollo: import.meta.env.DEV }}>
+      if (!modoDesarrollo && Date.now() < instante) document.documentElement.dataset.noticiaPendiente = 'true';
     </script>
     <style is:global>
       html[data-noticia-pendiente] body > :not([data-aviso-programada]):not(script) { display: none !important; }

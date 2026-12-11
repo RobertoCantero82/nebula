@@ -57,7 +57,7 @@
     if (total) total.textContent = `${enlaces.filter(e => !e.hidden).length} noticias breves publicadas en Nebula.`;
     const bloqueo = document.querySelector<HTMLElement>('[data-desbloquear]');
     if (bloqueo) {
-      document.documentElement.toggleAttribute('data-noticia-pendiente', instante < Number(bloqueo.dataset.desbloquear));
+      document.documentElement.toggleAttribute('data-noticia-pendiente', !import.meta.env.DEV && instante < Number(bloqueo.dataset.desbloquear));
     }
     if (!bloqueo) document.documentElement.removeAttribute('data-noticia-pendiente');
     const firma = `${hoy}|${enlaces.filter(e => !e.hidden).length}|${[...document.querySelectorAll<HTMLElement>('[data-noticia-plantilla]')].filter(e => Number(e.dataset.instante) <= instante).length}`;
