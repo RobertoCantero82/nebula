@@ -139,6 +139,7 @@ const instante = fechaPublicacion(pieza.data).getTime();
   h2 { font-size:clamp(1.4rem,3vw,1.8rem); line-height:1.2; margin:0 0 .8rem; }
   p,li { font-size:clamp(1.125rem,1.6vw,1.35rem); line-height:1.75; }
   .guia-ampliacion :global(p),.guia-ampliacion :global(li) { font-size:clamp(1.125rem,1.6vw,1.35rem); line-height:1.75; }
+  .guia-ampliacion :global(figure:has(iframe, video) > figcaption) { text-align:center; }
   .guia-ampliacion :global(a:focus-visible) { outline:3px solid #446ddf; outline-offset:4px; }
   .guia-interior :global(div:has(iframe[src*="youtube"])), .guia-interior :global(figure:has(iframe[src*="youtube"])), .guia-interior :global(p:has(iframe[src*="youtube"])), .guia-interior :global(div:has(iframe[src*="vimeo"])), .guia-interior :global(figure:has(iframe[src*="vimeo"])), .guia-interior :global(div:has(video)), .guia-interior :global(figure:has(video)) { max-width:760px; margin-left:auto !important; margin-right:auto !important; }
   .guia-interior :global(iframe[src*="youtube"]), .guia-interior :global(iframe[src*="vimeo"]) { max-width:min(100%,760px); }
@@ -180,7 +181,7 @@ const instante = fechaPublicacion(pieza.data).getTime();
   .guia-interior { max-width:760px; margin:auto; }
   .guia-ceja { color:#355bc2; font:600 12px var(--font-mono); letter-spacing:.12em; text-transform:uppercase; text-align:center; margin:0 0 1.1rem; }
   .guia-interior > h2 { color:#1b1836; text-align:center; font-size:clamp(1.9rem,3.2vw,3.15rem); line-height:1.08; letter-spacing:-.04em; margin:0 0 1.75rem; }
-  .guia-interior > p:not(.guia-ceja), .guia-pasos p, .guia-ampliacion :global(p) { text-align:justify; hyphens:auto; }
+  .guia-interior > p:not(.guia-ceja), .guia-pasos p, .guia-ampliacion :global(p) { text-align:justify; hyphens:none; }
   .guia-pasos>li { border-top:1px solid #d5beb1; }
   .guia-pasos h3 { margin:0 0 .8rem; font-size:1.35rem; }
   .guia-fuentes h3 { font-size:1.1rem; }
