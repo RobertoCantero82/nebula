@@ -13,12 +13,12 @@ import TarjetaPortada from '../components/TarjetaPortada.astro';
 const articulos = await getCollection('articulos');
 const noticias = await getCollection('actualidad');
 const piezas = [
-  ...noticias.map(p => ({ id: p.id, tipo: 'actualidad', categoria: temaPrincipal(p.data), titulo: p.data.titulo, imagen: p.data.imagenPortada, fecha: fechaPublicacion(p.data), ruta: `/actualidad/${p.id}/` })),
+  ...noticias.map(p => ({ id: p.id, tipo: 'actualidad', categoria: temaPrincipal(p.data), titulo: p.data.titulo, palabraDestacada: p.data.palabraDestacada, imagen: p.data.imagenPortada, fecha: fechaPublicacion(p.data), ruta: `/actualidad/${p.id}/` })),
   ...articulos.map(p => ({ id: p.id, tipo: p.data.serie === 'trama' ? 'trama' : 'historia', categoria: '', titulo: p.data.titulo, imagen: p.data.imagenPortada, fecha: p.data.fecha, ruta: `/articulos/${p.id}/` })),
 ].sort((a, b) => b.fecha.getTime() - a.fecha.getTime());
 const ahora = Date.now();
 const publicadas = piezas.filter(p => p.fecha.getTime() <= ahora);
-const novedades = publicadas.slice(0, 6);
+const novedades = publicadas.slice(0, 8);
 const historias = publicadas.filter(p => p.tipo === 'historia').slice(0, 12);
 const tramas = publicadas.filter(p => p.tipo === 'trama').slice(0, 12);
 ---
@@ -45,7 +45,7 @@ alCargarPagina((escuchar, alSalir) => {
   const plantillas = [...document.querySelectorAll<HTMLTemplateElement>('[data-plantillas] template')];
   const actualizar = () => {
     const disponibles = plantillas.filter(t => Number(t.dataset.fecha) <= Date.now());
-    const elegidos = disponibles.slice(0,6);
+    const elegidos = disponibles.slice(0,8);
     const grupos: Record<string, HTMLTemplateElement[]> = {ultimos:elegidos, historias:disponibles.filter(t => t.dataset.tipo === 'historia').slice(0,12), tramas:disponibles.filter(t => t.dataset.tipo === 'trama').slice(0,12)};
     Object.entries(grupos).forEach(([nombre,plantillas]) => { const carril=document.querySelector<HTMLElement>(`[data-carrusel="${nombre}"] [data-carril]`); if (!carril) return; const firma=plantillas.map(t => `${t.dataset.tipo}:${t.dataset.fecha}:${t.content.textContent?.trim()}`).join('|'); if(carril.dataset.firma===firma)return; carril.replaceChildren(...plantillas.map(t => t.content.cloneNode(true))); carril.dataset.firma=firma; carril.dispatchEvent(new Event("carrusel:actualizado")); });
   };
@@ -75,11 +75,20 @@ alCargarPagina((escuchar, alSalir) => {
       carril.scrollLeft=carril.scrollLeft*nueva/distancia;
       distancia=nueva;
     });
-    escuchar(carril,'scroll',()=>{
+    let esperaFin=0;
+    const centrarBucle=()=>{
       if(!distancia)return;
-      if(carril.scrollLeft<distancia/2)carril.scrollLeft+=distancia;
-      else if(carril.scrollLeft>=distancia*1.5)carril.scrollLeft-=distancia;
+      const posicion=carril.scrollLeft;
+      if(posicion>=distancia && posicion<distancia*2)return;
+      const equivalente=((posicion-distancia)%distancia+distancia)%distancia+distancia;
+      carril.scrollTo({left:equivalente,behavior:'instant'});
+    };
+    escuchar(carril,'scrollend',centrarBucle);
+    escuchar(carril,'scroll',()=>{
+      window.clearTimeout(esperaFin);
+      esperaFin=window.setTimeout(centrarBucle,180);
     });
+    alSalir(()=>window.clearTimeout(esperaFin));
     const desplazar=(direccion: number) => {const tarjeta=carril.querySelector<HTMLElement>('.tarjeta-portada'); if(tarjeta){const espacio=parseFloat(getComputedStyle(carril).columnGap)||0;carril.scrollBy({left:direccion*(tarjeta.offsetWidth+espacio),behavior:reducido.matches?'instant':'smooth'});}};
     const atras=seccion.querySelector<HTMLButtonElement>('[data-anterior]'), adelante=seccion.querySelector<HTMLButtonElement>('[data-siguiente]'), pausa=seccion.querySelector<HTMLButtonElement>('[data-pausa]');
     if(atras)escuchar(atras,'click',()=>desplazar(-1)); if(adelante)escuchar(adelante,'click',()=>desplazar(1));
