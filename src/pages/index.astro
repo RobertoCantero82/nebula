@@ -1,6 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
-import { fechaPublicacion } from '../utils/publicacion';
+import { fechaPublicacion, estaPublicada } from '../utils/publicacion';
 import { temaPrincipal } from '../utils/temas';
 import '../styles/global.css';
 import Cabecera from '../components/Cabecera.astro';
@@ -10,7 +10,7 @@ import TrabajaConmigoBanner from '../components/TrabajaConmigoBanner.astro';
 import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
 import TarjetaPortada from '../components/TarjetaPortada.astro';
 
-const articulos = await getCollection('articulos');
+const articulos = (await getCollection('articulos')).filter(p => estaPublicada(p.data));
 const noticias = await getCollection('actualidad');
 const piezas = [
   ...noticias.map(p => ({ id: p.id, tipo: 'actualidad', categoria: temaPrincipal(p.data), titulo: p.data.titulo, palabraDestacada: p.data.palabraDestacada, imagen: p.data.imagenPortada, fecha: fechaPublicacion(p.data), ruta: `/actualidad/${p.id}/` })),

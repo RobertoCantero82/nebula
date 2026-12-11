@@ -6,9 +6,9 @@ on:
   schedule:
     # GitHub ejecuta los cron en UTC. Se usan minutos alejados de :00 para
     # reducir retrasos y ejecuciones omitidas en las horas de mayor carga.
-    # De 08:03 a 17:58 UTC, cada cinco minutos, de lunes a viernes.
+    # De 08:03 a 17:58 UTC, cada cinco minutos, todos los días.
     # Cubre el horario editorial de Nebula tanto en invierno como en verano.
-    - cron: "3-58/5 8-17 * * 1-5"
+    - cron: "3-58/5 8-17 * * *"
     # Reconstrucción nocturna para el cambio de día.
     - cron: "5 23 * * *"
   workflow_dispatch:

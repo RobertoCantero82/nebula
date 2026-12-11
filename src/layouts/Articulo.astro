@@ -62,16 +62,6 @@ const datosEstructurados = {
 <html lang="es">
   <head>
     <meta charset="utf-8" />
-    <script is:inline define:vars={{ instante: fecha.getTime(), modoDesarrollo: import.meta.env.DEV }}>
-      if (!modoDesarrollo && Date.now() < instante) document.documentElement.dataset.articuloPendiente = 'true';
-      const actualizarPublicacion = () => document.documentElement.toggleAttribute('data-articulo-pendiente', !modoDesarrollo && Date.now() < instante);
-      window.setInterval(actualizarPublicacion, 1000);
-    </script>
-    <style is:global>
-      html[data-articulo-pendiente] body > :not([data-aviso-articulo]):not(script) { display:none !important; }
-      [data-aviso-articulo] { display:none; }
-      html[data-articulo-pendiente] [data-aviso-articulo] { display:block; padding:4rem 2rem; font:1.2rem/1.6 Georgia,serif; }
-    </style>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=5" />
     <meta name="theme-color" content="#1B1836" />
@@ -86,7 +76,6 @@ const datosEstructurados = {
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   </head>
   <body>
-    <aside data-aviso-articulo><p>Este artículo estará disponible cuando llegue su hora de publicación.</p><a href="/">Volver a Nebula</a></aside>
     <Cabecera activa={serie === 'trama' ? 'trama' : 'analisis'} />
 
     <header class="articulo-portada">
