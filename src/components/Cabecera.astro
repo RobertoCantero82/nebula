@@ -4,7 +4,7 @@ import { getCollection } from 'astro:content';
 import { temas, nombreCategoria } from '../utils/temas';
 import { fechaPublicacion, estaPublicada } from '../utils/publicacion';
 
-const { activa = '' } = Astro.props;
+const { activa = '', estiloPortada = false } = Astro.props;
 const esPortada = Astro.url.pathname.replace(/\/+$/, '') === import.meta.env.BASE_URL.replace(/\/+$/, '');
 const gruposMenu = [
   { id: 'secciones', nombre: 'Secciones', enlaces: [
@@ -67,10 +67,10 @@ const indiceSeguro = JSON.stringify(indiceBusqueda).replace(/</g, '\\u003c');
 ---
 
 <AnaliticaNebula />
-<header class="cabecera contenedor">
+<header class:list={["cabecera", "contenedor", { "cabecera-actualidad": estiloPortada }]}>
   <div class="cabecera-superior">
     <a class="cabecera-logo" href="/" aria-label="Ir a la portada de Nebula"><img src="/imagenes/logo-nebula-v2-optimizada.webp" width="172" height="57" alt="Nebula" /></a>
-    {!esPortada && <p class="cabecera-ayuda">Pulsa el logo para volver a la portada</p>}
+    {!esPortada && !estiloPortada && <p class="cabecera-ayuda">Pulsa el logo para volver a la portada</p>}
     <time class="cabecera-reloj" data-cabecera-reloj aria-label="Fecha en Madrid"></time>
     <nav class="cabecera-redes" aria-label="Redes sociales de Nebula">
       <a href="https://x.com/radarnebula" target="_blank" rel="noopener noreferrer" aria-label="Radar Nebula en X (se abre en una pestaña nueva)">X</a>
@@ -152,6 +152,14 @@ const indiceSeguro = JSON.stringify(indiceBusqueda).replace(/</g, '\\u003c');
   .menu-correo-direccion { overflow-wrap:anywhere; color:#1b1836; font:12px/1.6 var(--font-body); margin:0 0 .5rem; user-select:text; }
   .menu-correo-opciones a { min-height:44px; display:flex; align-items:center; box-sizing:border-box; padding:.5rem 0; color:#3558bd; font:600 12px/1.5 var(--font-body); text-decoration:underline; text-underline-offset:3px; border:0; }
   .marca-logo { display: block; height: auto; width: clamp(150px, 14vw, 172px); }
+  .cabecera-actualidad.contenedor { max-width:calc(1120px + 2 * clamp(20px,3vw,56px)); padding-inline:clamp(20px,3vw,56px); }
+  .cabecera-actualidad { display:grid; grid-template-columns:auto minmax(0,1fr); column-gap:20px; align-items:center; }
+  .cabecera-actualidad .cabecera-superior { grid-column:1/-1; }
+  .cabecera-actualidad .cabecera-logo { width:clamp(180px,16vw,205px); }
+  .cabecera-actualidad .menu-nebula { width:auto; justify-self:start; text-align:left; }
+  .cabecera-actualidad .menu-disparador { padding:.5rem 0; font-size:17px; }
+  .cabecera-actualidad .menu-panel { left:0; transform:none; width:min(680px,calc(100vw - 40px)); }
+  .cabecera-actualidad .buscador-nebula { width:100%; max-width:none; justify-self:stretch; }
 </style>
 
 <script type="application/json" id="indice-busqueda-nebula" set:html={indiceSeguro}></script>
