@@ -17,13 +17,13 @@ pantallas:
     tipo: recorrido
     datos: ["Diseñado por Tensor", "Fabricado por VinFast", "Entregas previstas en 2027"]
     texto:
-      - "Un coche particular capaz de conducir por sí mismo y esconder el volante ya no es solo una presentación. **Tensor anuncia que los primeros Robocar de producción en serie salieron de la fábrica de VinFast el 28 de noviembre**, en Hai Phong, Vietnam."
-      - "La empresa quiere venderlo tanto a particulares como a empresas de robotaxis. Pero fabricarlo no significa que pueda circular sin conductor en cualquier calle."
+      - "Un coche particular capaz de conducir por sí mismo y esconder el volante ya no es solo una presentación. Tensor anuncia que los **primeros Robocar** de producción en serie **salieron de la fábrica de VinFast el 28 de noviembre**, en Hai Phong, Vietnam."
+      - "La empresa quiere venderlo tanto a **particulares** como a **empresas de robotaxis**. Pero fabricarlo no significa que pueda circular sin conductor en cualquier calle."
   - etiqueta: "02 | En vídeo"
     titulo: "Así presenta Tensor su Robocar"
     tipo: video-youtube
     videoId: "CZIMx2Iy60U"
-    pieImagen: "Vídeo de presentación del Tensor Robocar facilitado para esta noticia."
+    pieImagen: "Vídeo de presentación del Tensor Robocar."
     texto:
       - "Tensor muestra su propuesta de coche autónomo para uso particular. La compañía ha diseñado el vehículo y su sistema de conducción, mientras que **VinFast se encarga de fabricarlo**."
   - etiqueta: "03 | Cuatro claves"
@@ -31,10 +31,10 @@ pantallas:
     tipo: interactivo-datos
     datos: ["La conducción", "El volante", "Los sensores", "El uso"]
     respuestas:
-      - "Tensor describe el Robocar como un vehículo de nivel 4. Eso significa que puede encargarse de la conducción sin intervención humana dentro de unas condiciones determinadas, no en cualquier lugar o circunstancia."
-      - "El volante se puede plegar cuando el coche circula en modo autónomo y desplegar para la conducción manual, según Tensor."
-      - "Cámaras, radares y otros sensores ayudan al sistema a detectar lo que ocurre alrededor. Tensor explica que los sensores se calibran antes de que el coche salga de fábrica."
-      - "Tensor plantea dos destinos para el vehículo: propiedad particular y flotas de robotaxis. Sus capacidades y su uso efectivo dependerán de las condiciones y permisos de cada lugar."
+      - "Tensor describe el Robocar como un **vehículo de nivel 4**. Eso significa que puede encargarse de la conducción sin intervención humana dentro de unas condiciones determinadas, no en cualquier lugar o circunstancia."
+      - "El **volante se puede plegar** cuando el coche circula en modo autónomo y desplegar para la conducción manual, según Tensor."
+      - "Cámaras, radares y otros sensores ayudan al sistema a detectar lo que ocurre alrededor. Tensor explica que **los sensores se calibran antes de que el coche salga de fábrica**."
+      - "Tensor plantea **dos destinos** para el vehículo: propiedad particular y flotas de robotaxis. Sus capacidades y su uso efectivo dependerán de las condiciones y permisos de cada lugar."
     texto:
       - "Pulsa cada opción para descubrir las claves del coche."
   - etiqueta: "04 | La llegada"
@@ -42,14 +42,14 @@ pantallas:
     tipo: contraste
     datos: ["Emiratos: principios de 2027", "Europa: después, sin fecha concreta"]
     texto:
-      - "Según Tensor, las entregas a clientes comenzarán **a principios de 2027 en Emiratos Árabes Unidos**. Después espera llegar a Estados Unidos y la Unión Europea, sin concretar una fecha europea en su anuncio."
-      - "En octubre, un responsable de Tensor explicó a Cadena SER que la empresa trabajaba en la homologación europea y esperaba terminarla en 2027. **La llegada depende también de los permisos**."
+      - "Según Tensor, las **entregas** a clientes comenzarán **a principios de 2027 en Emiratos Árabes Unidos**. Después espera llegar a Estados Unidos y la Unión Europea, sin concretar una fecha europea en su anuncio."
+      - "En octubre, un responsable de Tensor explicó que la empresa trabajaba en la **homologación europea** y esperaba terminarla en 2027. La llegada depende también de los permisos."
   - etiqueta: "05 | El matiz"
     titulo: "Salir de la fábrica no equivale a circular en todas partes"
     tipo: cierre
     texto:
-      - "El inicio de producción es un paso tangible, pero las entregas y la conducción autónoma siguen sujetas a planes y autorizaciones. El nivel 4 describe una capacidad dentro de límites, no una conducción sin restricciones."
-      - "Es una carrera con propuestas distintas. El [Cybercab de Tesla](/actualidad/2026-11-20/cybercab_suscripcion/) también plantea un coche autónomo, aunque su oferta incluye condiciones propias. Queda por ver dónde y cuándo podrá usarse el Robocar de Tensor."
+      - "El inicio de producción es un paso tangible, pero **las entregas y la conducción autónoma siguen sujetas a planes y autorizaciones**. El nivel 4 describe una capacidad dentro de límites, no una conducción sin restricciones."
+      - "Es una carrera con propuestas distintas. El [Cybercab de Tesla](/actualidad/2026-11-20/cybercab_suscripcion/) también plantea un coche autónomo, aunque su oferta incluye condiciones propias. Queda por ver **dónde y cuándo podrá usarse el Robocar** de Tensor."
 fuentes:
   - nombre: "Tensor | Inicio de producción"
     url: "https://www.tensor.auto/press/tensor-robocar-sop"
