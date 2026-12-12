@@ -1,24 +1,24 @@
 <section class="oportunidad" aria-labelledby="titulo-oportunidad">
-  <a class="oportunidad-enlace" href="/trabaja-conmigo/">
+  <div class="oportunidad-contenido">
     <img src="/imagenes/cosme-saluda.png" alt="" width="72" height="92" loading="lazy" decoding="async" />
     <div class="oportunidad-texto">
       <p>ROBERTO CANTERO</p>
       <h2 id="titulo-oportunidad">Periodismo con experiencia, criterio y datos.</h2>
       <span>Tengo casi una década de experiencia contando tecnología y ciencia. Ahora sumo análisis de datos e inteligencia artificial.</span>
     </div>
-    <span class="oportunidad-cta">Conoce mi perfil <span aria-hidden="true">→</span></span>
-  </a>
+    <a class="oportunidad-cta" href="/trabaja-conmigo/">Conoce mi perfil <span aria-hidden="true">→</span></a>
+  </div>
 </section>
 <style>
   .oportunidad{max-width:1120px;margin:2.5rem auto 0;background:#eeece7;border:1px solid #d9d5c8;border-radius:6px}
-  .oportunidad-enlace{display:flex;align-items:center;gap:18px;padding:12px 20px;color:#1b1836;text-decoration:none}
-  .oportunidad-enlace img{width:63px;height:80px;object-fit:contain;flex:none}
+  .oportunidad-contenido{display:flex;align-items:center;gap:18px;padding:12px 20px;color:#1b1836}
+  .oportunidad-contenido img{width:63px;height:80px;object-fit:contain;flex:none}
   .oportunidad-texto{flex:1;min-width:0}
   .oportunidad-texto p{margin:0 0 .25rem;font:600 10px/1.5 var(--font-mono);letter-spacing:.08em}
   .oportunidad-texto h2{margin:0 0 .3rem;font-size:clamp(1.3rem,2vw,1.7rem);line-height:1.15}
   .oportunidad-texto>span{display:block;font-size:14px;line-height:1.4}
   .oportunidad-cta{flex:none;color:#3558bd;font:600 13px/1.5 var(--font-mono);white-space:nowrap}
-  .oportunidad-enlace:hover .oportunidad-cta{text-decoration:underline;text-underline-offset:4px}
-  .oportunidad-enlace:focus-visible{outline:3px solid #446ddf;outline-offset:3px}
-  @media(max-width:700px){.oportunidad-enlace{flex-wrap:wrap;gap:12px}.oportunidad-texto{flex-basis:calc(100% - 81px)}.oportunidad-cta{margin-left:auto}}
+  a.oportunidad-cta:any-link{text-decoration-line:underline !important;text-underline-offset:4px}
+  .oportunidad-cta:focus-visible{outline:3px solid #446ddf;outline-offset:3px}
+  @media(max-width:700px){.oportunidad-contenido{flex-wrap:wrap;gap:12px}.oportunidad-texto{flex-basis:calc(100% - 81px)}.oportunidad-cta{margin-left:auto}}
 </style>
