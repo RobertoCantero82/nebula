@@ -18,7 +18,11 @@ const piezas = [
 ].sort((a, b) => b.fecha.getTime() - a.fecha.getTime());
 const ahora = Date.now();
 const publicadas = piezas.filter(p => p.fecha.getTime() <= ahora);
-const destacado = publicadas.find(p => p.tipo === 'historia' && p.imagen);
+const candidatosDestacados = publicadas.filter(p => p.tipo !== 'actualidad' && p.imagen);
+const relojMadrid = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' });
+const partesMadrid = Object.fromEntries(relojMadrid.formatToParts(ahora).map(p => [p.type, p.value]));
+const turno = Math.floor(Date.UTC(+partesMadrid.year, +partesMadrid.month - 1, +partesMadrid.day) / 86400000) * 3 + Math.floor(+partesMadrid.hour / 8);
+const destacado = candidatosDestacados[turno % candidatosDestacados.length];
 const novedades = publicadas.slice(0, 8);
 const historias = publicadas.filter(p => p.tipo === 'historia').slice(0, 12);
 const tramas = publicadas.filter(p => p.tipo === 'trama').slice(0, 12);
@@ -30,11 +34,12 @@ const tramas = publicadas.filter(p => p.tipo === 'trama').slice(0, 12);
 <main>
   <aside class="club-invitacion" aria-label="Club 101"><img src="/imagenes/cosme-club-101-optimizada.webp" alt="" width="72" height="72"/><strong>Club 101</strong><span>Elige tus temas favoritos de Nebula y recíbelos en tu correo.</span><a href="/club-101/">Descubre el club →</a></aside>
   {destacado && <section class="destacado-portada" aria-label="Artículo destacado">
-    <a class="destacado-enlace" href={destacado.ruta}>
+    <a class="destacado-enlace" href={destacado.ruta} data-destacado>
       <img src={destacado.imagen} alt="" fetchpriority="high" />
       <div class="destacado-texto"><span class="destacado-etiqueta">Artículo destacado</span><h2>{destacado.titulo}</h2><span class="destacado-leer">Leer el artículo <span aria-hidden="true">↗</span></span></div>
     </a>
   </section>}
+  <div hidden data-destacados>{candidatosDestacados.map(p => <span data-ruta={p.ruta} data-imagen={p.imagen} data-titulo={p.titulo}></span>)}</div>
   <section class="bloque-portada" aria-labelledby="titulo-ultimos" data-carrusel="ultimos">
     <div class="bloque-cabecera"><div><h1 id="titulo-ultimos">Lo último</h1><p>Estos son los artículos más recientes</p><div class="leyenda" aria-label="Colores de las secciones"><span><i class="punto actualidad"></i>Actualidad</span><span><i class="punto historia"></i>Historias con datos</span><span><i class="punto trama"></i>Trama</span></div></div><div class="controles"><button type="button" class="pausa" data-pausa aria-label="Pausar carrusel" aria-pressed="false">❚❚</button><button type="button" data-anterior aria-label="Publicaciones anteriores">←</button><button type="button" data-siguiente aria-label="Más publicaciones">→</button></div></div>
     <div class="carril" data-carril>{novedades.map(p => p && <TarjetaPortada pieza={p}/>)}</div>
@@ -51,6 +56,20 @@ import { alCargarPagina } from '../scripts/ciclo-pagina';
 alCargarPagina((escuchar, alSalir) => {
   const plantillas = [...document.querySelectorAll<HTMLTemplateElement>('[data-plantillas] template')];
   const actualizar = () => {
+    const destacados = [...document.querySelectorAll<HTMLElement>('[data-destacados] [data-ruta]')];
+    const enlace = document.querySelector<HTMLAnchorElement>('[data-destacado]');
+    if (enlace && destacados.length) {
+      const partes = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(Date.now()).map(p => [p.type, p.value]));
+      const turno = Math.floor(Date.UTC(+partes.year, +partes.month - 1, +partes.day) / 86400000) * 3 + Math.floor(+partes.hour / 8);
+      const elegido = destacados[turno % destacados.length];
+      const imagen = enlace.querySelector('img');
+      const titulo = enlace.querySelector('h2');
+      if (elegido.dataset.ruta && elegido.dataset.imagen && elegido.dataset.titulo && imagen && titulo) {
+        enlace.href = elegido.dataset.ruta;
+        if (imagen.getAttribute('src') !== elegido.dataset.imagen) imagen.src = elegido.dataset.imagen;
+        titulo.textContent = elegido.dataset.titulo;
+      }
+    }
     const disponibles = plantillas.filter(t => Number(t.dataset.fecha) <= Date.now());
     const elegidos = disponibles.slice(0,8);
     const grupos: Record<string, HTMLTemplateElement[]> = {ultimos:elegidos, historias:disponibles.filter(t => t.dataset.tipo === 'historia').slice(0,12), tramas:disponibles.filter(t => t.dataset.tipo === 'trama').slice(0,12)};
