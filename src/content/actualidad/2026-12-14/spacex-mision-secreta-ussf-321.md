@@ -4,7 +4,7 @@ palabraDestacada: "misión militar secreta"
 descripcion: "Un Falcon 9 despegó de California para la Fuerza Espacial de Estados Unidos. El lanzamiento es público, pero su carga sigue clasificada."
 categoria: tecnologia
 fecha: 2026-12-14
-hora: "00:00"
+hora: "09:00"
 imagenPortada: "/imagenes/actualidad/spacex-ussf-321.jpg"
 imagenApertura: "/imagenes/actualidad/spacex-ussf-321.jpg"
 altImagenApertura: "Cohete de SpaceX en vuelo sobre un cielo azul."
