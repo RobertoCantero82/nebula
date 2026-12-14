@@ -52,7 +52,7 @@ Para las piezas de Actualidad, elige una imagen real relacionada con la noticia,
 - Incluye al menos una fuente válida, según el esquema. Cada `detalle` debe explicar qué respalda esa fuente.
 - Integra de forma natural en el texto enlaces a otros artículos o noticias pertinentes de Nebula, sobre palabras que tengan sentido en la frase. No los sustituyas por un bloque independiente de lecturas relacionadas. Comprueba que las rutas existan y estén publicadas a la fecha de la pieza; en noticias visuales utiliza enlaces Markdown internos en el texto de las pantallas. Los enlaces integrados en el relato deben verse azules y en cursiva, sin subrayado, también en móvil, con foco visible al usar teclado.
 - Toda imagen necesita una ruta pública válida y un texto alternativo informativo. Usa un pie para procedencia, licencia o contexto cuando corresponda.
-- Cada vídeo debe llevar una frase breve y concreta que describa su contenido, con atribución cuando corresponda. Evita pies genéricos como «Vídeo facilitado para acompañar la noticia» y no inventes detalles que no puedas verificar.
+- Debajo de cada vídeo incluye siempre un pie breve y concreto que describa lo que ocurre o se muestra en él, con atribución cuando corresponda. Consulta la descripción de YouTube para elaborar ese pie cuando permita verificar el contenido. Nunca uses pies genéricos como «Vídeo de YouTube facilitado para esta noticia» o «Vídeo facilitado para acompañar la noticia». No inventes detalles que no puedas verificar.
 - Para las imágenes que busques por tu cuenta, confirma que pueden publicarse. No inventes capturas ni atribuciones.
 
 ## Verifica
