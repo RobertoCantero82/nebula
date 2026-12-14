@@ -11,6 +11,7 @@ const articulos = defineCollection({
     fecha: z.date(),
     hora: z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/).optional(),
     serie: z.enum(['trama']).optional(),
+    etiquetasSecciones: z.array(z.string().trim().min(1)).optional(),
     cifraDestacada: z.string().optional(),
     etiquetaCifra: z.string().optional(),
     metodologia: z.string().optional(),

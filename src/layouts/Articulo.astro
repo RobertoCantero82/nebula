@@ -105,7 +105,7 @@ const datosEstructurados = {
           {secciones.map((seccion, indice) => <>
             <section class:list={['articulo-seccion', { 'articulo-seccion-calida': indice % 2 === 1 }]}>
               <div class="articulo-seccion-interior">
-                <p class="articulo-ceja">{String(indice + 1).padStart(2, '0')} | {serie === 'trama' ? 'TRAMA' : 'HISTORIAS CON DATOS'}</p>
+                <p class="articulo-ceja">{String(indice + 1).padStart(2, '0')} | {actual?.data.etiquetasSecciones?.[indice] ?? (serie === 'trama' ? 'TRAMA' : 'HISTORIAS CON DATOS')}</p>
                 {seccion.titulo && <h2>{seccion.titulo}</h2>}
                 <Fragment set:html={seccion.contenido} />
               </div>
