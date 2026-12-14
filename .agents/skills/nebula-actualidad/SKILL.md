@@ -33,6 +33,8 @@ Para Modo fácil (categoría interna `hazlo-facil`), adapta los apartados al con
 
 ## Redacta e integra
 
+- Escribe siempre en cursiva los títulos de películas, series, libros y otras obras en todas sus apariciones, incluidos titulares, textos, listas y pies; combina cursiva y negrita cuando corresponda.
+
 Usa la primera persona singular para la voz del autor y evita el plural editorial. Conserva las citas y atribuciones y no presentes logros de equipos o de la humanidad como acciones personales.
 
 Si el usuario no facilita una imagen, intenta encontrar una fotografía gratuita y pertinente en Unsplash; comprueba su licencia y acredita al autor con enlace a la imagen. Si no encuentras una adecuada, busca en otras fuentes con derechos verificables.
@@ -46,6 +48,7 @@ Para las piezas de Actualidad, elige una imagen real relacionada con la noticia,
 - Explica cada idea con rigor y de forma sencilla para que pueda entenderla cualquier lector, sin conocimientos previos. Usa palabras cotidianas, frases cortas y ejemplos claros. Si un tecnicismo es necesario, explícalo dentro de la narración. Aplica este criterio también al titular, la descripción, los interactivos y los textos de gráficos. Evita el lenguaje promocional.
 - Atribuye expresamente cifras, fechas futuras, prestaciones y planes comunicados por empresas. Evita repetir los nombres de medios y fuentes en cada frase cuando el contexto ya los identifique; conserva la atribución explícita cuando sea necesaria para distinguir afirmaciones, incertidumbre u opiniones de hechos comprobados. Mantén las fuentes enlazadas y documentadas.
 - No generalices desde un único caso clínico, un prototipo, una nota de prensa o una muestra pequeña.
+- Elige un slug breve y descriptivo que identifique el tema sin revelar el hallazgo, la respuesta ni el giro principal. Por ejemplo, usa `roman-mundos-ocultos` en lugar de `roman-apaga-luz-estrella`. Mantén estables las URL ya publicadas. Si un cambio es imprescindible, conserva la ruta anterior mediante una redirección y actualiza los enlaces internos.
 - Guarda la pieza en `src/content/actualidad/AAAA-MM-DD/<slug>.md` con la fecha editorial correcta. Si la carpeta del día no existe, créala dentro del repositorio de Nebula antes de guardar la noticia.
 - Guarda la imagen de portada en `public/imagenes/actualidad/` y cualquier otro archivo en su carpeta correspondiente del repositorio. Coloca directamente los archivos en sus destinos definitivos cuando tengas acceso y comprueba que las rutas referenciadas existan. Si no puedes escribir allí, comunica el impedimento y no des la integración por terminada.
 - Omite los campos `cifraDestacada` y `etiquetaCifra` del frontmatter salvo que el usuario solicite expresamente una cifra destacada.

@@ -49,7 +49,7 @@ Usa siempre la primera persona singular para la voz del autor: «he analizado»,
 
 ## Integra el artículo
 
-- Guarda la pieza en `src/content/articulos/<slug>.md`. El slug debe ser corto, descriptivo y estable.
+- Guarda la pieza en `src/content/articulos/<slug>.md`. El slug debe ser corto, descriptivo y estable. Identifica el tema sin revelar el hallazgo, la respuesta ni el giro principal. Mantén estables las URL ya publicadas. Si un cambio es imprescindible, conserva la ruta anterior mediante una redirección y actualiza los enlaces internos.
 - Integra de forma natural en el texto enlaces a otros artículos o noticias pertinentes de Nebula, sobre palabras que tengan sentido en la frase. No los sustituyas por un bloque independiente de lecturas relacionadas. Verifica que sus rutas existan y estén publicadas a la fecha de la pieza.
 - Ajusta el frontmatter al esquema vigente. Como mínimo, incluye `titulo`, `descripcion`, `tema` y `fecha`; usa `imagenPortada` para la portada requerida.
 - Escribe `imagenPortada` como ruta pública del recurso, siguiendo la convención vigente de los artículos comparables.

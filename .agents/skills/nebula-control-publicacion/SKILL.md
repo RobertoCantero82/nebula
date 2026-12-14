@@ -13,6 +13,7 @@ Audita la pieza y sus archivos relacionados. Si el usuario pidió crear o correg
 
 - Lee `AGENTS.md` y aplica sus criterios de lenguaje y atribución.
 - Comprueba que titular, descripción y apertura hacen la misma promesa y que el cierre la resuelve.
+- Revisa que el slug identifique el tema sin adelantar el hallazgo, la respuesta ni el giro principal. No cambies una URL ya publicada sin conservar la ruta anterior mediante una redirección y actualizar los enlaces internos.
 - Busca jerga evitable, frases largas, repeticiones, tono promocional y cifras sin contexto.
 - Distingue hechos observados, previsiones ajenas, afirmaciones empresariales e inferencias del autor. Evita la repetición innecesaria de nombres de fuentes en el relato sin eliminar atribuciones relevantes ni enlaces de respaldo.
 - Comprueba que cada artículo, noticia o guía integre de forma natural en su texto enlaces a otros contenidos pertinentes de Nebula, sobre palabras que tengan sentido en la frase, y no solo en un bloque independiente. Verifica que sus rutas existan y estén publicadas a la fecha de la pieza.

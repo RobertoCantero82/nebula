@@ -44,7 +44,9 @@ const actualidad = defineCollection({
     creditoImagenApertura: z.string().optional(),
     enlaceImagenApertura: z.string().url().optional(),
     mostrarCifraInterior: z.boolean().optional(),
+    mostrarFuentes: z.boolean().default(true),
     formato: z.enum(['base', 'visual']).optional(),
+    estructura: z.enum(['tres-pantallas']).optional(),
     tituloAntesDeEmpezar: z.string().trim().optional(),
     tituloPasos: z.string().trim().optional(),
     tituloResultado: z.string().trim().optional(),
@@ -74,18 +76,27 @@ const actualidad = defineCollection({
       videoXId: z.string().regex(/^\d{15,22}$/).optional(),
       videoId: z.string().regex(/^[A-Za-z0-9_-]{11}$/).optional(),
       videoIdiomaSubtitulos: z.string().regex(/^[a-z]{2}$/).optional(),
+      videos: z.array(z.object({
+        parrafo: z.number().int().min(1),
+        videoId: z.string().regex(/^[A-Za-z0-9_-]{11}$/),
+        titulo: z.string().min(1),
+        pie: z.string().min(1),
+      })).optional(),
     })).default([]),
     fuentes: z.array(z.object({
       nombre: z.string(),
       url: z.string().url(),
       detalle: z.string().optional(),
-    })).min(1),
+    })),
   }).superRefine((pieza, ctx) => {
+    if (pieza.mostrarFuentes && !pieza.fuentes.length) {
+      ctx.addIssue({ code: 'custom', path: ['fuentes'], message: 'Incluye al menos una fuente cuando se muestren las fuentes.' });
+    }
     if (pieza.categoria === 'hazlo-facil') {
       if (!pieza.pasos.length) ctx.addIssue({ code: 'custom', path: ['pasos'], message: 'Modo fácil necesita al menos un apartado.' });
       if (!pieza.resultado?.trim()) ctx.addIssue({ code: 'custom', path: ['resultado'], message: 'Explica el resultado esperado.' });
-    } else if (pieza.pantallas.length !== 5) {
-      ctx.addIssue({ code: 'custom', path: ['pantallas'], message: 'Cada noticia necesita exactamente cinco pantallas.' });
+    } else if (pieza.pantallas.length !== (pieza.estructura === 'tres-pantallas' ? 3 : 5)) {
+      ctx.addIssue({ code: 'custom', path: ['pantallas'], message: 'La noticia debe tener el número de pantallas indicado por su estructura.' });
     }
   }),
 });
