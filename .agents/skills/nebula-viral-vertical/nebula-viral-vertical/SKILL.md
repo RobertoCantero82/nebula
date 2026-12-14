@@ -64,3 +64,13 @@ Explica las cosas complicadas para que las entienda todo el mundo, con lenguaje 
 
 - **Patinetes:** «Antes de comprar uno usado, mira esta placa». La placa es la pista, el diagnóstico depende de la norma vigente en el país y de la fecha aplicable. Enseña dónde mirar y qué comprobar; no generalices a todos los modelos ni inventes una fecha.
 - **CARMENES:** «¿Cómo encuentras un planeta que no puedes ver? Desde Almería dieron con una pista sorprendente». Cosme ayuda a contar el tirón sobre la estrella y la huella en su luz; muestra su búsqueda, el observatorio, el descubrimiento y el cierre con diarionebula.es. La cuerda es una metáfora visual; no presentes dibujos como observaciones ni atribuyas a Nebula el descubrimiento. El vídeo de prueba usó la voz de Roberto y música que Roberto creó con Google Flow.
+
+## Referencias visuales facilitadas por Roberto
+
+Antes de diseñar imágenes o planos, inspecciona las diez capturas de `assets/referencias-cine/`. Son referencias de atmósfera y lenguaje cinematográfico: verdes y carbón, contraste y sombras, grano visible, luz intensa, puntos de vista expresivos y continuidad del movimiento entre planos. No copies sus personajes ni las trates como imágenes propias o prueba documental. La identidad de Cosme y su trazo animado siguen definidos por la referencia indicada en el flujo principal. Adapta el vestuario al tema y a la franquicia concreta, sin mezclar personajes o símbolos de universos distintos salvo que Roberto lo pida. Mantén cámara y escenario coherentes cuando las imágenes sean posiciones de un mismo plano.
+
+Vídeo de referencia facilitado por Roberto: https://www.tiktok.com/@diarionebula/video/7718851102594075926. Si puedes acceder, revisa su ritmo, transiciones, voz, texto y montaje antes de producir. Si no puedes verlo o escucharlo, no afirmes haberlo comprobado. Las capturas son referencias visuales y no prueban por sí solas el ritmo o el audio del vídeo.
+
+## Fuente de subtítulos
+
+Usa la fuente incluida `assets/fuentes/PoliteType-Regular.ttf` para los subtítulos y rótulos de los vídeos, sin depender de que esté instalada en el sistema. Al exportar, indica al editor o a libass la carpeta que la contiene y comprueba en el resultado que se ha cargado realmente, sin sustitución automática. Procedencia del archivo: https://fontmeme.com/fonts/polite-type-font/ . El estudio creador describe The Polite Type como fuente abierta: https://greatapes.studio/work/polite_type . El archivo descargado no incluye un texto de licencia específico. Comprueba los términos aplicables antes de redistribuir la fuente.
