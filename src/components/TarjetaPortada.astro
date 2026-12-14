@@ -3,7 +3,7 @@ import { fragmentarTitular } from '../utils/titularActualidad';
 const { pieza } = Astro.props;
 const titular = pieza.tipo === 'actualidad' ? fragmentarTitular(pieza.titulo, pieza.palabraDestacada) : null;
 const fecha = new Intl.DateTimeFormat('es-ES', { timeZone:'Europe/Madrid', day:'numeric', month:'long', year:'numeric' }).formatToParts(pieza.fecha).map(parte => parte.type === 'month' ? parte.value.toLocaleUpperCase('es-ES') : parte.value).join('');
-const leer = pieza.tipo === 'actualidad' ? (pieza.categoria === 'hazlo-facil' ? 'Ver los pasos' : 'Leer noticia') : pieza.tipo === 'trama' ? 'Leer Trama' : 'Descubrir la historia';
+const leer = pieza.tipo === 'actualidad' ? (pieza.categoria === 'hazlo-facil' ? 'Descubrir más' : 'Leer noticia') : pieza.tipo === 'trama' ? 'Leer Trama' : 'Descubrir la historia';
 ---
 <article class:list={['tarjeta-portada', pieza.tipo]}>
   {pieza.imagen && <img src={pieza.imagen} alt="" loading="lazy" decoding="async"/>}

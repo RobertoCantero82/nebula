@@ -1,6 +1,6 @@
 ---
 name: nebula-actualidad
-description: Crear o editar piezas de actualidad de Nebula en src/content/actualidad, tanto relatos visuales de cinco pantallas como guías hazlo-facil. No usar para artículos largos ni publicaciones sociales.
+description: Crear o editar piezas de actualidad de Nebula en src/content/actualidad, tanto relatos visuales de cinco pantallas como piezas de Modo fácil. No usar para artículos largos ni publicaciones sociales.
 ---
 
 # Actualidad de Nebula
@@ -12,8 +12,8 @@ Produce una pieza breve, visual y comprobada para la colección `actualidad`. La
 1. Lee el `AGENTS.md` de la raíz y aplica su norma de lenguaje coloquial y rigor periodístico.
 2. Lee `src/content.config.ts` antes de editar: sus campos, enumeraciones y validaciones son la fuente de verdad.
 3. Revisa las dos piezas más recientes del mismo formato y categoría. Observa cómo utilizan las negritas para aprender su estilo y aplica ese criterio a la nueva pieza.
-4. Verifica los hechos actuales en la web. Prioriza el estudio, documento, registro o anuncio original; añade una segunda fuente independiente cuando sea útil para contextualizar o cuestionar una afirmación.
-5. Distingue entre `hazlo-facil`, para una tarea que el lector puede completar siguiendo pasos, y el formato narrativo, para explicar una noticia en exactamente cinco pantallas conforme al esquema vigente.
+4. Verifica los hechos actuales en la web. Busca y consulta la fuente original de cada dato o afirmación, como el estudio, documento, registro, declaración o anuncio original. Puedes consultar otras fuentes independientes para contrastar y contextualizar, pero en las fuentes publicadas incluye solo las fuentes originales verificadas. No incluyas como fuente el enlace a la noticia facilitado por el usuario si existe una fuente original accesible que respalde la información. Si, tras buscarla, no encuentras otra fuente que respalde la información, puedes incluir el enlace facilitado por el usuario como fuente e indicar con claridad su procedencia y las limitaciones de la verificación.
+5. Distingue entre Modo fácil (categoría interna `hazlo-facil`), para trucos, consejos, ideas prácticas y tutoriales, y el formato narrativo, para explicar una noticia en exactamente cinco pantallas conforme al esquema vigente.
 
 ## Construye la historia
 
@@ -25,11 +25,11 @@ Para una pieza narrativa, reparte la información con progresión, no como cinco
 4. Aporta escala, comparación o contexto.
 5. Resuelve la historia y deja claro el matiz que evita exagerarla.
 
-En toda noticia narrativa, la tercera pantalla debe usar `tipo: interactivo-datos`, con exactamente cuatro elementos en `datos` y cuatro explicaciones correspondientes en `respuestas`, en el mismo orden. Utiliza el estilo del componente existente: cuatro botones numerados en una cuadrícula de 2 × 2 y un panel que muestra la explicación de la opción seleccionada, como en la tercera pantalla de `src/content/actualidad/2026-12-03/energia_oscura_fuerza_fuerte.md`. Añade en `texto` una indicación breve para pulsar las opciones y céntrala horizontalmente debajo del interactivo, tanto en escritorio como en móvil. Si el componente no lo hace, adapta sus estilos. Comprueba la interacción y su presentación también en móvil. Esta regla corresponde a noticias narrativas; las guías `hazlo-facil` siguen su estructura de pasos.
+En toda noticia narrativa, la tercera pantalla debe usar `tipo: interactivo-datos`, con exactamente cuatro elementos en `datos` y cuatro explicaciones correspondientes en `respuestas`, en el mismo orden. Utiliza el estilo del componente existente: cuatro botones numerados en una cuadrícula de 2 × 2 y un panel que muestra la explicación de la opción seleccionada, como en la tercera pantalla de `src/content/actualidad/2026-12-03/energia_oscura_fuerza_fuerte.md`. Añade en `texto` una indicación breve para pulsar las opciones y céntrala horizontalmente debajo del interactivo, tanto en escritorio como en móvil. Si el componente no lo hace, adapta sus estilos. Comprueba la interacción y su presentación también en móvil. Esta regla corresponde a noticias narrativas; las piezas de Modo fácil (`hazlo-facil`) siguen su estructura de apartados.
 
-En toda noticia narrativa, la cuarta pantalla debe usar `tipo: contraste`, con exactamente dos elementos en `datos`. Elige una comparación que aporte contexto a la historia y procura equilibrar la longitud de los textos cuando se muestren en columnas. Esta regla corresponde a noticias narrativas; las guías `hazlo-facil` siguen su estructura de pasos. En las demás pantallas, elige un `tipo` permitido por el esquema y que corresponda al contenido. No fuerces otros interactivos si una explicación directa funciona mejor. Los datos de controles y respuestas deben mantener el mismo orden y longitud cuando el componente los empareje.
+En toda noticia narrativa, la cuarta pantalla debe usar `tipo: contraste`, con exactamente dos elementos en `datos`. Elige una comparación que aporte contexto a la historia y procura equilibrar la longitud de los textos cuando se muestren en columnas. Esta regla corresponde a noticias narrativas; las piezas de Modo fácil (`hazlo-facil`) siguen su estructura de apartados. En las demás pantallas, elige un `tipo` permitido por el esquema y que corresponda al contenido. No fuerces otros interactivos si una explicación directa funciona mejor. Los datos de controles y respuestas deben mantener el mismo orden y longitud cuando el componente los empareje.
 
-Para `hazlo-facil`, escribe pasos accionables en orden real, explica el resultado esperado y añade un consejo solo si previene un fallo frecuente. No prometas que una función estará disponible para todas las cuentas, regiones o versiones si la fuente no lo garantiza.
+Para Modo fácil (categoría interna `hazlo-facil`), adapta los apartados al contenido: ofrece trucos, consejos o ideas prácticas, y usa pasos en orden real cuando se trate de un tutorial. Explica con claridad qué aporta cada apartado y no fuerces una secuencia cuando los consejos sean independientes. No prometas que una función estará disponible para todas las cuentas, regiones o versiones si la fuente no lo garantiza.
 
 ## Redacta e integra
 

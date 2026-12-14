@@ -82,7 +82,7 @@ const actualidad = defineCollection({
     })).min(1),
   }).superRefine((pieza, ctx) => {
     if (pieza.categoria === 'hazlo-facil') {
-      if (!pieza.pasos.length) ctx.addIssue({ code: 'custom', path: ['pasos'], message: 'Hazlo fácil necesita al menos un paso.' });
+      if (!pieza.pasos.length) ctx.addIssue({ code: 'custom', path: ['pasos'], message: 'Modo fácil necesita al menos un apartado.' });
       if (!pieza.resultado?.trim()) ctx.addIssue({ code: 'custom', path: ['resultado'], message: 'Explica el resultado esperado.' });
     } else if (pieza.pantallas.length !== 5) {
       ctx.addIssue({ code: 'custom', path: ['pantallas'], message: 'Cada noticia necesita exactamente cinco pantallas.' });

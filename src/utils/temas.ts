@@ -2,7 +2,7 @@ export const temas = [
   { clave: 'tecnologia', nombre: 'Tecnología', descripcion: 'Inteligencia artificial, dispositivos y el mundo digital.' },
   { clave: 'ciencia', nombre: 'Ciencia', descripcion: 'Espacio, naturaleza e investigación.' },
   { clave: 'extra', nombre: 'Extra', descripcion: 'Cine, series, cultura y otras historias sorprendentes.' },
-  { clave: 'hazlo-facil', nombre: 'Hazlo fácil', descripcion: 'Trucos, tutoriales y pequeñas soluciones para tu día a día.' },
+  { clave: 'hazlo-facil', nombre: 'Modo fácil', descripcion: 'Trucos, consejos y pequeñas soluciones para tu día a día.' },
 ];
 
 // agrupo las publicaciones y conservo sus categorías y enlaces originales

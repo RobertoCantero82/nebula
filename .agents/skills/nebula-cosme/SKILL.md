@@ -1,6 +1,6 @@
 ---
 name: nebula-cosme
-description: Proponer ideas de actualidad para Cosme, crear o editar su tira de tres viñetas e incorporarla al archivo de Nebula. Usar también para ideas inspiradas en Hazlo Fácil.
+description: Proponer ideas de actualidad para Cosme, crear o editar su tira de tres viñetas e incorporarla al archivo de Nebula. Usar también para ideas inspiradas en Modo fácil.
 ---
 
 # Cosme contra la actualidad
@@ -11,7 +11,7 @@ Adapta el alcance a lo que pida el usuario: ideas, creación, cambios o integrac
 
 - Comprueba la fecha editorial en la zona horaria del usuario y consulta las piezas del día en `src/content/actualidad/`, incluida la guía con `categoria: hazlo-facil`. Si no existe una guía de ese día, identifica la más reciente e indica su fecha sin presentarla como noticia de hoy.
 - Busca y verifica noticias recientes en fuentes fiables, dando prioridad a las originales. Distingue la fecha de publicación de la del hecho y no inventes actualidad. Relaciona cada propuesta con una noticia o pieza identificable.
-- Por defecto, ofrece tres ideas distintas con fuente o ruta de la pieza, premisa, guion visual de tres momentos y remate. Incluye al menos una inspirada en Hazlo Fácil cuando exista; recomienda una. Si el usuario pide elegir, espera su elección antes de crear la imagen. Si autoriza elegir y continuar, hazlo sin pausa.
+- Por defecto, ofrece tres ideas distintas con fuente o ruta de la pieza, premisa, guion visual de tres momentos y remate. Incluye al menos una inspirada en Modo fácil cuando exista; recomienda una. Si el usuario pide elegir, espera su elección antes de crear la imagen. Si autoriza elegir y continuar, hazlo sin pausa.
 - El humor debe ser claro, visual y cotidiano, con un giro final reconocible y fiel al hecho que lo inspira. Evita convertir una guía práctica en una noticia nueva o exagerar sus afirmaciones.
 
 ## Crea e integra la tira
