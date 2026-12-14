@@ -125,6 +125,11 @@ h1, h2, h3 {
   padding: clamp(18px, 4vw, 27px);
 }
 
+.cuerpo-articulo figcaption,
+.guia-interior figcaption {
+  text-align: center;
+}
+
 .cuerpo-articulo > svg[role="img"] {
   background: #f5f7fd;
   border: 1px solid #c7d3f4;

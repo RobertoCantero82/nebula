@@ -89,3 +89,11 @@ Planeo desde el principio al menos un gráfico y una interacción que ayuden a c
 En cada propuesta y en cada artículo, planifica desde el principio vídeos pertinentes, gráficos o esquemas que expliquen la historia e interacciones que permitan al lector explorar conexiones o comprender una idea. No basta con enlazar un vídeo, incluir texto presentado como gráfico o añadir una pregunta trivial. Diseña los recursos para la historia concreta, intégralos a lo largo de la pieza y comprueba su funcionamiento y su presentación en móvil y escritorio. Los vídeos deben llevar reproductor, título, crédito y enlace directo. Los gráficos deben ser visuales, claros y fieles a las fuentes; las interacciones deben aportar una exploración significativa, accesible con teclado. Si no puede existir un recurso adecuado o no se puede comprobar, explica el motivo y déjalo expresamente pendiente: no presentes la pieza como terminada. Antes de escribir, acuerda con el usuario el contenido y los recursos de cada pantalla cuando el encargo esté en fase de valoración. Las indicaciones expresas del usuario prevalecen.
 
 Para crear o revisar la portada de un artículo, aplica también la skill `nebula-portadas` de `.agents/skills/nebula-portadas/SKILL.md`; el espacio vacío y el tamaño contenido del motivo son criterios obligatorios.
+
+En todos los banners editoriales, gráficos e interacciones, centra el conjunto dentro de la columna y alinea al centro títulos, textos, gráficos y grupos de controles. Comprueba el centrado también en móvil, manteniendo accesibilidad y legibilidad.
+
+## Puntuación editorial obligatoria
+
+No uses el signo de punto y coma en ningún texto visible para el lector, incluidos titular, descripción, cuerpo, gráficos, interacciones, glosarios y metadatos editoriales. Reescribe la frase con punto, coma u otra estructura natural. Antes de entregar, busca ese signo en el contenido visible y corrige cada aparición. Esta regla afecta al texto editorial, no a la sintaxis necesaria del código, CSS, HTML o las URL.
+
+Todos los pies de imagen, vídeo y gráfico deben quedar centrados debajo del recurso, también en móvil. Comprueba el pie además del reproductor o gráfico, y al ofrecer código de inserción incluye el centrado del pie.
