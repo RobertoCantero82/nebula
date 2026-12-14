@@ -74,3 +74,9 @@ Vídeo de referencia facilitado por Roberto: https://www.tiktok.com/@diarionebul
 ## Fuente de subtítulos
 
 Usa la fuente incluida `assets/fuentes/PoliteType-Regular.ttf` para los subtítulos y rótulos de los vídeos, sin depender de que esté instalada en el sistema. Al exportar, indica al editor o a libass la carpeta que la contiene y comprueba en el resultado que se ha cargado realmente, sin sustitución automática. Procedencia del archivo: https://fontmeme.com/fonts/polite-type-font/ . El estudio creador describe The Polite Type como fuente abierta: https://greatapes.studio/work/polite_type . El archivo descargado no incluye un texto de licencia específico. Comprueba los términos aplicables antes de redistribuir la fuente.
+
+## Subtítulos de Roberto
+
+Usa siempre la fuente `assets/fuentes/PoliteType-Regular.ttf` y verifica en la exportación que se ha cargado. En cada frase o bloque visible de subtítulo destaca exactamente una palabra o expresión relevante con un color de acento que contraste y sea legible. Mantén el resto del texto claro y centrado. Sitúa los subtítulos en la parte superior, algo más bajos que en el vídeo de referencia, sin tapar la acción, los bocadillos ni otros textos. Comprueba el resultado en móvil y adapta la posición cuando haya una colisión visual.
+
+Cuando Roberto facilite la transcripción y los tramos, conserva todo lo que ha dicho sin resumirlo ni omitir aclaraciones o repeticiones. Corrige nombres propios solo cuando sea inequívoco y señala las dudas que no se hayan podido escuchar. Usa sus tramos como límites temporales. Para sincronizar cada frase dentro de ellos escucha o transcribe con marcas más precisas. Si no es posible verificar el audio, comunica claramente que las marcas internas son provisionales y no lo presentes como sincronización comprobada. Revisa cada subtítulo para comprobar la palabra destacada, la tipografía, la ortografía y el contraste.
