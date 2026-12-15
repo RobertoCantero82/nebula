@@ -1,5 +1,5 @@
 ---
-titulo: "El primer tráiler de *The Hunt for Gollum* trae de vuelta la Tierra Media con un nuevo Aragorn"
+titulo: "El primer tráiler de 'The Hunt for Gollum' trae de vuelta la Tierra Media con un nuevo Aragorn"
 palabraDestacada: "nuevo Aragorn"
 descripcion: "Andy Serkis dirige y vuelve a interpretar a Gollum en la película de Warner Bros., cuyo estreno está previsto para diciembre de 2027."
 categoria: cine-series
