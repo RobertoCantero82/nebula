@@ -2,7 +2,7 @@
 titulo: "Las 13 series de 2026 que tienes que apuntar: ¿cuántas has visto?"
 palabraDestacada: "13 series de 2026"
 descripcion: "Nueve estrenos y cuatro recomendaciones más para descubrir entre el terror, la comedia, el drama y la ciencia ficción."
-categoria: extra
+categoria: cine-series
 fecha: 2026-12-14
 hora: "12:00"
 imagenPortada: "/imagenes/actualidad/mejores-series-2026.jpg"

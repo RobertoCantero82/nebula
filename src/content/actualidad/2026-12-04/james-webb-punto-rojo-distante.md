@@ -2,7 +2,7 @@
 titulo: "El James Webb encuentra el 'pequeño punto rojo' más distante jamás descubierto"
 palabraDestacada: "'pequeño punto rojo'"
 descripcion: "El objeto apareció cuando el universo tenía unos 450 millones de años. Su luz podría esconder una pista sobre los primeros agujeros negros gigantes."
-categoria: ciencia
+categoria: espacio
 fecha: 2026-12-04
 hora: "10:00"
 fondoPortada: "cosmos"

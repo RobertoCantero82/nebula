@@ -2,7 +2,7 @@
 titulo: "Este coche eléctrico ha recorrido más de 1.000 kilómetros sin cargar. Aunque hay trampa en el récord"
 palabraDestacada: "más de 1.000 kilómetros"
 descripcion: "El Lucid Gravity ha logrado un récord Guinness para un SUV eléctrico. La velocidad a la que viajó ayuda a entender qué significa la cifra."
-categoria: tecnologia
+categoria: vehiculos-electricos
 fecha: 2026-12-02
 hora: "09:00"
 fondoPortada: "autonomía"

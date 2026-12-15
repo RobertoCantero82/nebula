@@ -1,7 +1,7 @@
 ---
 titulo: "Esta estrella explotaba cada cierto tiempo y seguía viva: el culpable estaba escondido a su lado"
 descripcion: "Los astrónomos aprendieron a predecir sus estallidos y esperaron el momento exacto para descubrir su origen."
-categoria: extra
+categoria: espacio
 fecha: 2026-11-13
 cifraDestacada: "113 días"
 etiquetaCifra: "entre sus estallidos recurrentes"

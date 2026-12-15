@@ -1,7 +1,7 @@
 ---
 titulo: "¿Y si el gato de Schrödinger no necesitara estar vivo y muerto a la vez?"
 descripcion: "El físico Jacob Barandes propone describir los fenómenos cuánticos con procesos probabilísticos. Es una reformulación teórica, no una refutación experimental de la física cuántica."
-categoria: extra
+categoria: ciencia
 fecha: 2026-11-16
 cifraDestacada: "1935"
 etiquetaCifra: "el año del experimento mental"

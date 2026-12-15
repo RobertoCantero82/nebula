@@ -2,7 +2,7 @@
 titulo: "La Luna pesa un poco menos en cuatro lugares. La explicación podría estar bajo tierra"
 palabraDestacada: "bajo tierra"
 descripcion: "Un nuevo mapa gravitatorio señala cuatro posibles tubos de lava. Las pistas encajan con grandes túneles, pero todavía no confirman que estén huecos."
-categoria: ciencia
+categoria: espacio
 fecha: 2026-12-01
 hora: "10:00"
 imagenPortada: "/imagenes/actualidad/tuneles_luna_portada.png"

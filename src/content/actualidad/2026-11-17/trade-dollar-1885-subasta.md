@@ -1,7 +1,7 @@
 ---
 titulo: "Solo se conocen cinco: esta moneda podría superar los 1,8 millones de euros"
 descripcion: "Una moneda que no figura en los registros oficiales de acuñación sale a subasta."
-categoria: extra
+categoria: ciencia
 fecha: 2026-11-17
 cifraDestacada: "5 monedas"
 etiquetaCifra: "de 1885"

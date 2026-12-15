@@ -1,7 +1,7 @@
 ---
 titulo: "Spielberg cambió una escena de E.T. para proteger a los niños. Después quiso deshacer el viaje"
 descripcion: "La edición del vigésimo aniversario sustituyó digitalmente las armas de los agentes por walkie-talkies. Su director terminó renegando del cambio."
-categoria: cine
+categoria: cine-series
 fecha: 2026-11-11
 cifraDestacada: "20 años"
 etiquetaCifra: "entre las dos versiones"

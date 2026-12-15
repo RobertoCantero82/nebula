@@ -1,7 +1,7 @@
 ---
 titulo: "El gran negocio de Ashton Kutcher no está en Hollywood"
 descripcion: "La salida a bolsa de Anthropic dispara el valor de una inversión del fondo que cofundó el actor. Pero eso no permite saber cuánto dinero le corresponde."
-categoria: cine
+categoria: cine-series
 fecha: 2026-11-20
 hora: "13:00"
 cifraDestacada: "×16"

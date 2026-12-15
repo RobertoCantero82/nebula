@@ -10,11 +10,16 @@ export function temaPrincipal(data: { tema?: string; categoria?: string; serie?:
   if (data.serie === 'trama') return 'extra';
   const tema = (data.categoria || data.tema || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase();
   if (/^hazlo[- ]facil$/.test(tema)) return 'hazlo-facil';
-  if (/tecnologia|inteligencia artificial|^ia$|robotica|software/.test(tema)) return 'tecnologia';
+  if (/tecnologia|inteligencia artificial|^ia$|robotica|software|vehiculos-electricos/.test(tema)) return 'tecnologia';
   if (/ciencia|biodiversidad|biologia|espacio|fisica|naturaleza/.test(tema)) return 'ciencia';
   return 'extra';
 }
 
 export function nombreCategoria(categoria: string): string {
-  return temas.find(tema => tema.clave === temaPrincipal({ categoria }))?.nombre ?? 'Extra';
+  const nombres: Record<string, string> = {
+    tecnologia: 'Tecnología', ia: 'IA', ciencia: 'Ciencia', espacio: 'Espacio',
+    'vehiculos-electricos': 'Vehículos eléctricos', videojuegos: 'Videojuegos',
+    'cine-series': 'Cine y series', 'hazlo-facil': 'Modo fácil',
+  };
+  return nombres[categoria] ?? temas.find(tema => tema.clave === temaPrincipal({ categoria }))?.nombre ?? 'Extra';
 }

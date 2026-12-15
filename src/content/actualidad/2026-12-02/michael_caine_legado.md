@@ -2,7 +2,7 @@
 titulo: "Muere Michael Caine: del Londres de 'Alfie' al espacio de 'Interstellar', así fue su vida de cine"
 palabraDestacada: "Muere Michael Caine"
 descripcion: "El actor británico ha fallecido a los 93 años. Repasamos sus películas, sus dos Oscar y algunas curiosidades de una trayectoria que conquistó a varias generaciones."
-categoria: extra
+categoria: cine-series
 fecha: 2026-12-02
 hora: "11:00"
 imagenPortada: "/imagenes/actualidad/michael_caine_legado_portada.png"

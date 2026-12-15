@@ -33,7 +33,7 @@ const actualidad = defineCollection({
     titulo: z.string(),
     palabraDestacada: z.string().trim().optional(),
     descripcion: z.string(),
-    categoria: z.enum(['tecnologia', 'ciencia', 'cine', 'cultura', 'extra', 'hazlo-facil']),
+    categoria: z.enum(['tecnologia', 'ia', 'ciencia', 'espacio', 'vehiculos-electricos', 'videojuegos', 'cine-series', 'hazlo-facil']),
     fecha: z.date(),
     hora: z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/).optional(),
     cifraDestacada: z.string().optional(),

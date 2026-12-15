@@ -1,7 +1,7 @@
 ---
 titulo: "Pierce Brosnan recibe al nuevo James Bond con los brazos abiertos. Lea Seydoux ya ha pasado página"
 descripcion: "Pierce Brosnan celebra el fichaje de Robert Pattinson, con quien compartió pantalla en Recuérdame. Léa Seydoux da por cerrada su etapa, aunque confía en Denis Villeneuve."
-categoria: cine
+categoria: cine-series
 fecha: 2026-11-19
 hora: "13:00"
 cifraDestacada: "4 películas"

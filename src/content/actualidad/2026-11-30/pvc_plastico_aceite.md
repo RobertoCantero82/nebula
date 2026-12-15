@@ -2,7 +2,7 @@
 titulo: "Uno de los plásticos más difíciles de reciclar tiene una segunda vida inesperada: lubricar motores"
 palabraDestacada: "segunda vida inesperada"
 descripcion: "Un equipo transforma PVC en una base para lubricantes sintéticos a 70 °C. La reacción dura tres horas, pero llevarla del laboratorio a la industria sigue pendiente."
-categoria: extra
+categoria: ciencia
 fecha: 2026-11-30
 hora: "11:00"
 fondoPortada: "aceite"

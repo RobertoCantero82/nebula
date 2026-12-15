@@ -1,7 +1,7 @@
 ---
 titulo: Un robot bajó a la fosa de las Marianas y encontró algo que los científicos no esperaban
 descripcion: "Los depósitos volcánicos de la fosa de las Marianas desconciertan por su profundidad y ubicación. El estudio propone una explicación que todavía debe comprobarse."
-categoria: extra
+categoria: ciencia
 fecha: 2026-11-23
 hora: "12:00"
 cifraDestacada: "6.148 metros"

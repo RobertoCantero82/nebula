@@ -2,7 +2,7 @@
 titulo: "La NASA desvela cómo afecta la radiación espacial al cerebro"
 palabraDestacada: "radiación espacial"
 descripcion: "Un estudio financiado por la NASA detecta cambios en las células defensivas del cerebro. Aún se desconoce si son perjudiciales, protectores o pasajeros."
-categoria: ciencia
+categoria: espacio
 fecha: 2026-11-25
 hora: "10:00"
 fondoPortada: "ratones"

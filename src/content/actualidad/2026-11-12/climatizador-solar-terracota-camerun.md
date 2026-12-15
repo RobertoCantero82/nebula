@@ -1,7 +1,7 @@
 ---
 titulo: "El aire acondicionado del futuro se parece mucho a algo que ya usaban nuestros abuelos"
 descripcion: "El prototipo de Didier Dinamou combina terracota, agua, una bomba y un ventilador. Su creador afirma que puede dejar una habitación en 25 °C."
-categoria: extra
+categoria: ciencia
 fecha: 2026-11-12
 cifraDestacada: "48 → 25 °C"
 etiquetaCifra: "en una prueba comunicada por su creador"

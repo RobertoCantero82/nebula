@@ -2,7 +2,7 @@
 titulo: "Mumbai estrena un ferri eléctrico que se eleva sobre el agua para esquivar los atascos"
 palabraDestacada: "ferri eléctrico"
 descripcion: "El Candela P-12 se ha presentado en la ciudad india. Su fabricante calcula que una futura conexión con el aeropuerto podría ahorrar tiempo frente al coche."
-categoria: tecnologia
+categoria: vehiculos-electricos
 fecha: 2026-12-10
 hora: "09:00"
 imagenPortada: "/imagenes/actualidad/candela-p12-ferri.webp"

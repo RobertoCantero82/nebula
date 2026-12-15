@@ -2,7 +2,7 @@
 titulo: "Microsoft pide frenar los riesgos de la IA y advierte de un lenguaje difícil de entender"
 palabraDestacada: "riesgos de la IA"
 descripcion: "La empresa propone cinco medidas de seguridad y nos descubre neuralese, una forma de comunicación entre sistemas que puede resultar opaca para las personas."
-categoria: tecnologia
+categoria: ia
 fecha: 2026-12-11
 hora: "09:00"
 imagenPortada: "/imagenes/actualidad/microsoft-seguridad-ia-neuralese.jpg"

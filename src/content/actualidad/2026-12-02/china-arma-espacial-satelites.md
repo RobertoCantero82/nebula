@@ -2,7 +2,7 @@
 titulo: "China ha probado un arma en el espacio: estos son sus posibles objetivos"
 palabraDestacada: "arma en el espacio"
 descripcion: "La prueba tuvo lugar en octubre, según fuentes de Reuters. El Pentágono asegura que tiene constancia del ensayo, aunque quedan muchas preguntas sobre el sistema."
-categoria: ciencia
+categoria: espacio
 fecha: 2026-12-02
 hora: "10:00"
 fondoPortada: "órbita"

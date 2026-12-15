@@ -2,7 +2,7 @@
 titulo: "Esta compañía de streaming musical cerrará la puerta a las canciones hechas completamente con IA"
 palabraDestacada: "IA"
 descripcion: "La plataforma cambiará sus reglas el 9 de diciembre. La medida se centra en las grabaciones generadas íntegramente con inteligencia artificial."
-categoria: tecnologia
+categoria: ia
 fecha: 2026-11-25
 hora: "09:00"
 fondoPortada: "IA"

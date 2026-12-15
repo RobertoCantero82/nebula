@@ -1,7 +1,7 @@
 ---
 titulo: "Elon Musk quiere vender un Cybercab antes de fin de año. Hay una apuesta por medio"
 descripcion: "Marques Brownlee prometió raparse si Tesla cumplía una condición con su coche sin volante. Musk acaba de reconocer que la apuesta influye en sus planes."
-categoria: tecnologia
+categoria: vehiculos-electricos
 fecha: 2026-12-04
 hora: "09:00"
 fondoPortada: "MKBHD"

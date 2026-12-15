@@ -2,7 +2,7 @@
 titulo: "Estos nanorrobots usan un creativo método para llevar medicamentos hasta el cerebro"
 palabraDestacada: "nanorrobots"
 descripcion: "Caltech prueba en ratones unas cápsulas que ayudan a cruzar la barrera que protege el cerebro. Activarlas con luz cambió el resultado."
-categoria: extra
+categoria: ciencia
 fecha: 2026-11-26
 hora: "12:00"
 fondoPortada: "circuitos"

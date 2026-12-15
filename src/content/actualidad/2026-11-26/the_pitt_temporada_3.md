@@ -2,7 +2,7 @@
 titulo: "The Pitt ya tiene fecha de regreso: otra guardia de 15 episodios en HBO Max"
 palabraDestacada: "The Pitt"
 descripcion: "La tercera temporada vuelve en enero con Noah Wyle. Te contamos cuándo empieza, cómo se estrenará y qué cambia, sin destripar la historia."
-categoria: cine
+categoria: cine-series
 fecha: 2026-11-26
 hora: "11:00"
 fondoPortada: "guardia"

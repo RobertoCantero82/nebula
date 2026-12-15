@@ -1,7 +1,7 @@
 ---
 titulo: "Las creadoras de 'The Matrix' quieren recuperar su universo. Warner tiene una fecha marcada"
 descripcion: "Las Wachowski han activado un mecanismo para recuperar derechos en Estados Unidos. La maniobra abre una negociación con 'Matrix 5' en desarrollo."
-categoria: extra
+categoria: cine-series
 fecha: 2026-11-19
 hora: "15:00"
 cifraDestacada: "2029"

@@ -2,7 +2,7 @@
 titulo: "Muere Frank Miller, el dibujante que imaginó a un Batman más viejo y oscuro"
 palabraDestacada: "Frank Miller"
 descripcion: "El autor de Sin City y 300 falleció a los 69 años. Una selección de /Film repasa los cómics que ayudan a entender su huella en Batman, Daredevil y otros mundos."
-categoria: extra
+categoria: cine-series
 fecha: 2026-12-09
 hora: "11:00"
 imagenPortada: "/imagenes/actualidad/frank-miller-batman-bence-balla-schottner.jpg"

@@ -1,7 +1,7 @@
 ---
 titulo: "Algo no encaja más allá de Neptuno. Un planeta que nadie ha visto podría explicarlo"
 descripcion: "Un estudio propone que el hipotético planeta X2 ayudaría a explicar las extrañas órbitas de cuerpos helados. Las simulaciones aportan pistas, pero no confirman su existencia."
-categoria: ciencia
+categoria: espacio
 fecha: 2026-11-23
 hora: "10:00"
 cifraDestacada: "2 Tierras"

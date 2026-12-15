@@ -2,7 +2,7 @@
 titulo: "SETI busca extraterrestres en un lugar inesperado del cielo: la razón tiene sentido"
 palabraDestacada: "SETI busca extraterrestres"
 descripcion: "Un equipo busca señales de radio en el punto del cielo opuesto al Sol. La idea parte de un momento que otra civilización también podría reconocer."
-categoria: ciencia
+categoria: espacio
 fecha: 2026-12-14
 hora: "11:00"
 imagenPortada: "/imagenes/actualidad/seti-punto-antisolar.jpg"

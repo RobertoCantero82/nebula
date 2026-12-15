@@ -2,7 +2,7 @@
 titulo: "Xbox convierte a Doctor Doom en consola, pero solo una persona podrá llevársela"
 palabraDestacada: "Doctor Doom"
 descripcion: "La DOOMBOX celebra el estreno de Avengers: Doomsday con una Xbox Series X personalizada. La consola se sortea y hay un mando distinto a la venta en Estados Unidos."
-categoria: extra
+categoria: videojuegos
 fecha: 2026-12-11
 hora: "11:00"
 imagenPortada: "/imagenes/actualidad/doombox-avengers-xbox.jpg"

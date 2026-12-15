@@ -1,7 +1,7 @@
 ---
 titulo: "La Voyager 1 sigue enviando una señal, pero la NASA ya no recibe sus datos"
 descripcion: "La sonda alcanza un día luz de la Tierra con una avería pendiente de diagnóstico. Cada orden tarda 24 horas en llegar y la respuesta necesita otras tantas."
-categoria: tecnologia
+categoria: espacio
 fecha: 2026-11-20
 hora: "09:00"
 cifraDestacada: "48 horas"

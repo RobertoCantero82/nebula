@@ -1,7 +1,7 @@
 ---
 titulo: "La consola que cabía en un bolsillo ahora necesita cuatro personas para moverse"
 descripcion: "Dos constructores han reproducido una Game Boy Color funcional de casi tres metros, con pantalla y controles fabricados desde cero."
-categoria: cultura
+categoria: videojuegos
 fecha: 2026-11-11
 cifraDestacada: "2,7 m"
 etiquetaCifra: "de altura aproximada"

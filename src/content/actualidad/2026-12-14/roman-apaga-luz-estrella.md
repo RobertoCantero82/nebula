@@ -2,7 +2,7 @@
 titulo: "El truco del telescopio Roman para encontrar mundos ocultos: ¿cómo lo consigue la NASA?"
 palabraDestacada: "mundos ocultos"
 descripcion: "La NASA ha probado un instrumento que reduce el brillo de Beta Carinae. El objetivo es poder fotografiar planetas que quedan escondidos junto a otras estrellas."
-categoria: ciencia
+categoria: espacio
 fecha: 2026-12-14
 hora: "10:00"
 fondoPortada: "universo"

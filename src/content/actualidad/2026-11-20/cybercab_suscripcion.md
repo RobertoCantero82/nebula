@@ -1,7 +1,7 @@
 ---
 titulo: "Compras el coche, cancelas la suscripción y ya no puedes viajar: la condición de Tesla"
 descripcion: "El Cybercab cuesta 29.990 dólares, pero necesita una cuota para funcionar. El contrato también limita dónde puedes usarlo y qué puedes hacer con él."
-categoria: extra
+categoria: vehiculos-electricos
 fecha: 2026-11-20
 hora: "15:00"
 cifraDestacada: "299 dólares"

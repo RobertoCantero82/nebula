@@ -2,7 +2,7 @@
 titulo: "Elijah Wood revela por qué todos quieren encontrar a Gollum en la nueva película"
 palabraDestacada: "Gollum"
 descripcion: "El actor que interpreta a Frodo ha explicado que 'The Hunt for Gollum' explorará al personaje y la persecución para evitar que su información caiga en malas manos."
-categoria: extra
+categoria: cine-series
 fecha: 2026-12-07
 hora: "11:00"
 imagenPortada: "/imagenes/actualidad/gollum-aleksas-stan.jpg"

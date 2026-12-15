@@ -2,7 +2,7 @@
 titulo: "GTA VI gana el juego del año y se lleva ocho premios en The Game Awards"
 palabraDestacada: "GTA VI"
 descripcion: "El juego de Rockstar domina la gala de 2026, aunque Zelda le arrebata el premio a la dirección artística."
-categoria: extra
+categoria: videojuegos
 fecha: 2026-12-11
 hora: "13:00"
 imagenPortada: "/imagenes/actualidad/the-game-awards-2026.jpg"

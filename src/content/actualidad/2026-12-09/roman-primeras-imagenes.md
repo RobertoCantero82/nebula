@@ -2,7 +2,7 @@
 titulo: "El telescopio Roman abre una ventana enorme al universo con sus primeras imágenes"
 palabraDestacada: "primeras imágenes"
 descripcion: "La NASA presenta siete vistas que muestran su capacidad para observar grandes zonas del cielo con detalle. Una de ellas reúne 300 millones de estrellas."
-categoria: ciencia
+categoria: espacio
 fecha: 2026-12-09
 hora: "10:00"
 fondoPortada: "universo"

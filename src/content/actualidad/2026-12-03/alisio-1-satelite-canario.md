@@ -2,7 +2,7 @@
 titulo: "Desde Canarias al espacio: este pequeño satélite ha aprendido a detectar incendios y vertidos"
 palabraDestacada: "Canarias al espacio"
 descripcion: "ALISIO-1 ha cumplido tres años en órbita observando incendios, volcanes y vertidos con una cámara desarrollada en Canarias."
-categoria: tecnologia
+categoria: espacio
 fecha: 2026-12-03
 hora: "09:00"
 fondoPortada: "vigilante"

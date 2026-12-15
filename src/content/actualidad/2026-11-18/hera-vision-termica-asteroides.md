@@ -1,7 +1,7 @@
 ---
 titulo: "Hera ve un asteroide oculto en la sombra gracias a su visión térmica"
 descripcion: "La sonda europea combina tres instrumentos para estudiar Didymos y Dimorphos: uno de ellos distingue lo que una cámara normal apenas muestra."
-categoria: tecnologia
+categoria: espacio
 fecha: 2026-11-18
 hora: "09:00"
 cifraDestacada: "25 bandas"

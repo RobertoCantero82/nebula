@@ -1,7 +1,7 @@
 ---
 titulo: "Shyamalan y el autor de 'El diario de Noa' mezclan amor y misterio en 'Remain'"
 descripcion: "Jake Gyllenhaal protagoniza una historia creada por M. Night Shyamalan y Nicholas Sparks. El nuevo tráiler presenta un encuentro romántico envuelto en un misterio mortal."
-categoria: cine
+categoria: cine-series
 fecha: 2026-11-18
 hora: "11:00"
 cifraDestacada: "2027"

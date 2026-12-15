@@ -2,7 +2,7 @@
 titulo: "SpaceX lanza una misión militar secreta y deja una pregunta en el aire"
 palabraDestacada: "misión militar secreta"
 descripcion: "Un Falcon 9 despegó de California para la Fuerza Espacial de Estados Unidos. El lanzamiento es público, pero su carga sigue clasificada."
-categoria: tecnologia
+categoria: espacio
 fecha: 2026-12-14
 hora: "09:00"
 imagenPortada: "/imagenes/actualidad/spacex-ussf-321.jpg"

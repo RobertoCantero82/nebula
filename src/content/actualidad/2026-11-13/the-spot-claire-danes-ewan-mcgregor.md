@@ -1,7 +1,7 @@
 ---
 titulo: "Claire Danes y Ewan McGregor esconden algo. Uno de los dos podría saber quién mató a una niña"
 descripcion: "'The Spot' convierte una muerte sin resolver en una sospecha dentro del matrimonio. A24 estrenará el thriller en enero."
-categoria: cine
+categoria: cine-series
 fecha: 2026-11-13
 cifraDestacada: "13 ENE"
 etiquetaCifra: "estreno en Hulu en Estados Unidos"

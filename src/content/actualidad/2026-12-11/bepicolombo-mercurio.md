@@ -2,7 +2,7 @@
 titulo: "Dos sondas llegan juntas a Mercurio y ahora empiezan a seguir caminos distintos"
 palabraDestacada: "Dos sondas"
 descripcion: "Tras ocho años de viaje, la misión BepiColombo ha separado sus dos naves. Una estudiará el planeta y la otra mirará lo que sucede a su alrededor."
-categoria: ciencia
+categoria: espacio
 fecha: 2026-12-11
 hora: "10:00"
 fondoPortada: "universo"

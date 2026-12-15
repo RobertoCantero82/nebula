@@ -2,7 +2,7 @@
 titulo: "El pollo del infierno tenía una boca muy peculiar. Una investigación explica para qué pudo servirle"
 palabraDestacada: "pollo del infierno"
 descripcion: "El cráneo del Infernogallus jamesi revela una forma de masticar parecida a la de ciertos loros. Así reconstruyen los científicos lo que pudo comer."
-categoria: extra
+categoria: ciencia
 fecha: 2026-11-27
 hora: "01:00"
 fondoPortada: "loros"

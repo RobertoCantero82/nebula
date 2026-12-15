@@ -2,7 +2,7 @@
 titulo: "El coche que guarda el volante ya se fabrica en serie, pero aún tiene camino por delante"
 palabraDestacada: "ya se fabrica en serie"
 descripcion: "Tensor anuncia el inicio de producción de su Robocar en Vietnam y prevé las primeras entregas en 2027. Su conducción autónoma tendrá límites."
-categoria: tecnologia
+categoria: vehiculos-electricos
 fecha: 2026-12-11
 hora: "14:00"
 imagenPortada: "/imagenes/actualidad/tensor-robocar-vinfast.jpg"

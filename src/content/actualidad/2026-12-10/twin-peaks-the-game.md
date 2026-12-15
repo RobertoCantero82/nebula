@@ -2,7 +2,7 @@
 titulo: "'Twin Peaks' tendrá videojuego oficial: Dale Cooper vuelve a la Logia Negra"
 palabraDestacada: "'Twin Peaks'"
 descripcion: "La aventura situará al agente del FBI entre la segunda y la tercera temporada de la serie. Sus creadores todavía no han anunciado cuándo saldrá."
-categoria: extra
+categoria: videojuegos
 fecha: 2026-12-10
 hora: "11:00"
 imagenPortada: "/imagenes/actualidad/twin-peaks-the-game.png"

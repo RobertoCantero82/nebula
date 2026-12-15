@@ -2,7 +2,7 @@
 titulo: "La nueva película de David Fincher llega con una sospecha: ¿hay IA en sus imágenes?"
 palabraDestacada: "sospecha"
 descripcion: "El regreso de Cliff Booth con Brad Pitt provoca dudas sobre sus efectos visuales. Las críticas no equivalen a una confirmación del uso de IA generativa."
-categoria: cine
+categoria: cine-series
 fecha: 2026-11-25
 hora: "11:00"
 fondoPortada: "duda"

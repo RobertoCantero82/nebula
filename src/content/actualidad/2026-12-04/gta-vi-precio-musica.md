@@ -2,7 +2,7 @@
 titulo: "La música de GTA VI costó millones, pero Rockstar tenía una forma inesperada de ponerle precio"
 palabraDestacada: "música de GTA VI"
 descripcion: "The Ankler ha tenido acceso a una tabla de tarifas para canciones ya publicadas. El precio dependía del disco más vendido del artista, no del éxito de la canción elegida."
-categoria: extra
+categoria: videojuegos
 fecha: 2026-12-04
 hora: "11:00"
 fondoPortada: "BSO"

@@ -2,7 +2,7 @@
 titulo: "Buscaban planetas y encontraron tres estrellas con una historia que no encaja"
 palabraDestacada: "tres estrellas"
 descripcion: "A unos 28 años luz, una enana roja sigue junto al resto de una estrella que pudo engullirla. Los astrónomos aún no saben explicarlo."
-categoria: extra
+categoria: espacio
 fecha: 2026-11-25
 hora: "12:00"
 fondoPortada: "Tres estrellas, una incógnita"

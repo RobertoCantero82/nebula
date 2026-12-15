@@ -1,7 +1,7 @@
 ---
 titulo: "Una huella neandertal en nuestro ADN guarda una sorpresa sobre la salud mental"
 descripcion: "Una variante cercana a un gen del desarrollo cerebral se asocia con diferencias anatómicas y menor probabilidad de esquizofrenia. El hallazgo no demuestra una protección garantizada."
-categoria: extra
+categoria: ciencia
 fecha: 2026-11-18
 hora: "12:00"
 cifraDestacada: "4 letras"

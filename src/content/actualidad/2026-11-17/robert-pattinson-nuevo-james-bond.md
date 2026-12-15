@@ -1,7 +1,7 @@
 ---
 titulo: "De Batman a 007: Robert Pattinson será el nuevo James Bond de Denis Villeneuve"
 descripcion: "Amazon MGM confirma al sucesor de Daniel Craig. El actor encabezará una nueva etapa de la saga, con guion de Steven Knight, el creador de 'Peaky Blinders'."
-categoria: cine
+categoria: cine-series
 fecha: 2026-11-17
 cifraDestacada: "7º agente"
 etiquetaCifra: "elegido en la saga oficial"

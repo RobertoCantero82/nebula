@@ -2,7 +2,7 @@
 titulo: "Claude encuentra una nueva forma de atacar la seguridad del futuro. Llevarla a la práctica es otra historia"
 palabraDestacada: "seguridad del futuro"
 descripcion: "Anthropic presenta un método matemático relacionado con dos herramientas de seguridad digital. Qué ha descubierto y por qué todavía no permite romperlas."
-categoria: tecnologia
+categoria: ia
 fecha: 2026-12-01
 hora: "09:00"
 imagenPortada: "/imagenes/actualidad/claude_cifrado_poscuantico_portada.png"
