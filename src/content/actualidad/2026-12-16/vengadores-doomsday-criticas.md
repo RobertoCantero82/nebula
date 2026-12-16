@@ -1,5 +1,5 @@
 ---
-titulo: "Todos esperábamos *Vengadores: Doomsday*. Pocos esperaban una reacción así de la crítica"
+titulo: "Todos esperábamos 'Vengadores: Doomsday'. Pocos esperaban una reacción así de la crítica"
 palabraDestacada: "reacción así de la crítica"
 descripcion: "Las primeras reseñas de la película de los hermanos Russo están divididas antes de su estreno. Esto es lo que cuenta la cifra de Rotten Tomatoes y lo que no."
 categoria: cine-series
