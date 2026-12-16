@@ -178,5 +178,17 @@
       "Dina teclea en un ordenador que muestra un peluche de Punch.",
       "Dina entrega a Cosme un peluche de Punch y él lo recibe muy ilusionado."
     ]
+  },
+  {
+    "fecha": "2026-12-16",
+    "textoPortada": "Antes del viaje, Cosme comprobó si había atascos. Pero el primer imprevisto estaba más cerca de lo que pensaba.",
+    "imagen": "/imagenes/cosme/2026-12-16.png",
+    "ancho": 2172,
+    "alto": 724,
+    "vinetas": [
+      "Cosme y Natalia consultan juntos una ruta en un móvil apoyado sobre la mesa.",
+      "Cosme mete ropa en una maleta pequeña mientras Natalia lo observa con una mochila a la espalda.",
+      "Cosme carga su maleta en el maletero de un Tesla y mira sorprendido a Natalia, que sujeta con esfuerzo una enorme maleta naranja."
+    ]
   }
 ]
