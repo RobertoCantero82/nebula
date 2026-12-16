@@ -33,10 +33,10 @@ pantallas:
     tipo: interactivo-datos
     datos: ["Variety", "Time Out", "IGN", "Associated Press"]
     respuestas:
-      - "Owen Gleiberman encuentra en *Variety* una película desordenada, pero entretenida. Destaca al villano y cree que su manera de improvisar recuerda a los cómics."
-      - "Phil de Semlyen considera en *Time Out* que es una película disfrutable, aunque señala un tramo central flojo y una reunión de personajes que puede resultar agotadora."
-      - "La crítica de IGN aprecia la escala y algunos momentos brillantes, pero cree que la ambición de la película acaba por dificultar que esté a la altura de *Endgame*."
-      - "Associated Press ofrece una valoración mucho más dura y ve una película saturada de personajes que acumula demasiadas historias."
+      - "Owen Gleiberman encuentra en *Variety* una **película desordenada**, pero entretenida. Destaca al villano y cree que su manera de improvisar recuerda a los cómics."
+      - "Phil de Semlyen considera en *Time Out* que es una **película disfrutable**, aunque señala un tramo central flojo y una reunión de personajes que puede resultar agotadora."
+      - "La crítica de IGN aprecia la escala y algunos momentos brillantes, pero cree que la ambición de la película acaba por **dificultar que esté a la altura de *Endgame***."
+      - "Associated Press ofrece una valoración mucho más dura y ve una película saturada de personajes que acumula **demasiadas historias**."
     texto:
       - "Pulsa cada medio para descubrir qué destaca de la película. Son opiniones de críticos, no un resultado del público."
   - etiqueta: "04 | Dos películas"
