@@ -1,16 +1,13 @@
 export const temas = [
   { clave: 'tecnologia', nombre: 'Tecnología', descripcion: 'Inteligencia artificial, dispositivos y el mundo digital.' },
+  { clave: 'ia', nombre: 'IA', descripcion: 'Noticias e historias sobre inteligencia artificial.' },
   { clave: 'ciencia', nombre: 'Ciencia', descripcion: 'Espacio, naturaleza e investigación.' },
-  { clave: 'ia', nombre: 'Inteligencia artificial', descripcion: 'Noticias e historias sobre inteligencia artificial.' },
+  { clave: 'vehiculos-electricos', nombre: 'Vehículos eléctricos', descripcion: 'Noticias sobre movilidad eléctrica.' },
   { clave: 'cine-series', nombre: 'Cine y series', descripcion: 'Historias de cine y series.' },
   { clave: 'videojuegos', nombre: 'Videojuegos', descripcion: 'Noticias e historias sobre videojuegos.' },
-  { clave: 'espacio', nombre: 'Espacio', descripcion: 'Exploración espacial y astronomía.' },
-  { clave: 'vehiculos-electricos', nombre: 'Vehículos eléctricos', descripcion: 'Noticias sobre movilidad eléctrica.' },
-  { clave: 'deporte', nombre: 'Deporte', descripcion: 'Historias y datos del deporte.' },
-  { clave: 'sociedad', nombre: 'Sociedad', descripcion: 'Historias y datos sobre nuestra vida en común.' },
-  { clave: 'economia', nombre: 'Economía', descripcion: 'Datos e historias sobre empresas y economía.' },
-  { clave: 'extra', nombre: 'Cultura y más', descripcion: 'Cine, series, cultura y otras historias sorprendentes.' },
   { clave: 'hazlo-facil', nombre: 'Modo fácil', descripcion: 'Trucos, consejos y pequeñas soluciones para tu día a día.' },
+  { clave: 'espacio', nombre: 'Espacio', descripcion: 'Exploración espacial y astronomía.' },
+  { clave: 'extra', nombre: 'Cultura y más', descripcion: 'Cine, series, cultura y otras historias sorprendentes.' },
 ];
 
 // Los temas editoriales son independientes de las categorías de Club 101.
@@ -18,9 +15,6 @@ export function perteneceASeccion(data: { tema?: string; categoria?: string; ser
   const valor = (data.categoria || data.tema || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase();
   if (clave === 'extra') return temaPrincipal(data) === 'extra';
   if (clave === 'cine-series') return data.serie === 'trama' || /cine|series/.test(valor);
-  if (clave === 'deporte') return /baloncesto|deporte/.test(valor);
-  if (clave === 'sociedad') return /sociedad/.test(valor);
-  if (clave === 'economia') return /economia/.test(valor);
   if (clave === 'ia') return /inteligencia artificial|^ia$/.test(valor);
   return temaPrincipal(data) === clave || valor === clave;
 }
