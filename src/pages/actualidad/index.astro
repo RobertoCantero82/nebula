@@ -12,6 +12,7 @@ import CloudflareAnalytics from '../../components/CloudflareAnalytics.astro';
 
 const ahora = new Date();
 const piezas = (await getCollection('actualidad'))
+  .filter(pieza => estaPublicada(pieza.data, ahora))
   .sort((a, b) => b.data.fecha.getTime() - a.data.fecha.getTime());
 const grupos = Object.entries(Object.groupBy(piezas, (pieza) => pieza.data.fecha.toISOString().slice(0, 10)));
 const fecha = (valor: Date) => new Intl.DateTimeFormat('es-ES', {

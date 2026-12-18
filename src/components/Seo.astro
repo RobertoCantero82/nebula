@@ -6,6 +6,7 @@ interface Props {
   imagen?: string;
   tipo?: 'website' | 'article';
   fecha?: Date;
+  noindex?: boolean;
 }
 
 const {
@@ -14,6 +15,7 @@ const {
   imagen,
   tipo = 'website',
   fecha,
+  noindex = false,
 } = Astro.props;
 
 const origen = Astro.site ?? Astro.url.origin;
@@ -24,7 +26,7 @@ const imagenSocial = imagen ? new URL(imagen, origen) : undefined;
 <title>{titulo}</title>
 <meta name="description" content={descripcion} />
 <meta name="author" content="Roberto Cantero" />
-<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="robots" content={noindex ? 'noindex, follow, max-image-preview:large' : 'index, follow, max-image-preview:large'} />
 <link rel="canonical" href={canonical} />
 <link rel="sitemap" href="/sitemap.xml" />
 

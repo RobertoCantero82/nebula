@@ -11,7 +11,7 @@ import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
 import TarjetaPortada from '../components/TarjetaPortada.astro';
 
 const articulos = (await getCollection('articulos')).filter(p => estaPublicada(p.data));
-const noticias = await getCollection('actualidad');
+const noticias = (await getCollection('actualidad')).filter(p => estaPublicada(p.data));
 const piezas = [
   ...noticias.map(p => ({ id: p.id, tipo: 'actualidad', categoria: temaPrincipal(p.data), titulo: p.data.titulo, palabraDestacada: p.data.palabraDestacada, imagen: p.data.imagenPortada, fecha: fechaPublicacion(p.data), ruta: `/actualidad/${p.id}/` })),
   ...articulos.map(p => ({ id: p.id, tipo: p.data.serie === 'trama' ? 'trama' : 'historia', categoria: '', titulo: p.data.titulo, imagen: p.data.imagenPortada, fecha: fechaPublicacion(p.data), ruta: `/articulos/${p.id}/` })),

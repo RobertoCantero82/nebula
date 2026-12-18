@@ -14,7 +14,7 @@ export function getStaticPaths() {
 const { tema } = Astro.props;
 const ahora = new Date();
 const articulos = (await getCollection('articulos')).filter(p => estaPublicada(p.data, ahora));
-const noticias = await getCollection('actualidad');
+const noticias = (await getCollection('actualidad')).filter(p => estaPublicada(p.data, ahora));
 const historias = [
   ...articulos.map(pieza => ({ pieza, ruta: `/articulos/${pieza.id}/`, seccion: pieza.data.serie === 'trama' ? 'Trama' : 'Historias con datos' })),
   ...noticias.map(pieza => ({ pieza, ruta: `/actualidad/${pieza.id}/`, seccion: 'Actualidad' })),

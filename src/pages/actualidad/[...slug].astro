@@ -3,9 +3,10 @@ import { getCollection } from 'astro:content';
 import Actualidad from '../../layouts/Actualidad.astro';
 import HazloFacil from '../../layouts/HazloFacil.astro';
 import { render } from 'astro:content';
+import { estaPublicada } from '../../utils/publicacion';
 
 export async function getStaticPaths() {
-  const piezas = await getCollection('actualidad');
+  const piezas = (await getCollection('actualidad')).filter(pieza => estaPublicada(pieza.data));
 
   return piezas.map((pieza) => ({
     params: { slug: pieza.id },
