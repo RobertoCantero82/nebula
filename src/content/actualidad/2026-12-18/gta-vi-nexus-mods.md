@@ -1,5 +1,5 @@
 ---
-titulo: "*GTA VI* ya tiene un rincón para sus mods, pero falta una pieza clave"
+titulo: "'GTA VI' ya tiene un rincón para sus mods, pero falta una pieza clave"
 palabraDestacada: "una pieza clave"
 descripcion: "Nexus Mods prepara un espacio para las creaciones de la comunidad mientras Rockstar aún no ha anunciado el juego para ordenador."
 categoria: videojuegos
