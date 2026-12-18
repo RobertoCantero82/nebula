@@ -25,38 +25,7 @@ const puntosPausa = secciones.length > 1
   ? [1, 2, 3].map(n => Math.min(secciones.length - 1, Math.max(0, Math.ceil(n * secciones.length / 4) - 1)))
   : [0, 0, 0];
 
-const origen = Astro.site ?? Astro.url.origin;
-const canonical = new URL(Astro.url.pathname, origen);
-const imagenSocial = imagenPortada ? new URL(imagenPortada, origen) : undefined;
-const perfilAutor = new URL('/trabaja-conmigo/', origen);
-const identificadorAutor = new URL('#roberto-cantero', perfilAutor).href;
-const datosEstructurados = {
-  '@context': 'https://schema.org',
-  '@type': 'NewsArticle',
-  headline: titulo,
-  description: descripcion,
-  datePublished: fecha.toISOString(),
-  inLanguage: 'es-ES',
-  mainEntityOfPage: canonical.href,
-  ...(imagenSocial ? { image: [imagenSocial.href] } : {}),
-  author: {
-    '@id': identificadorAutor,
-    '@type': 'Person',
-    name: 'Roberto Cantero',
-    url: perfilAutor.href,
-    image: new URL('/imagenes/roberto-cantero.jpg', origen).href,
-    jobTitle: 'Periodista especializado en tecnología, ciencia y datos',
-    sameAs: [
-      'https://www.linkedin.com/in/robertocanterog/',
-      'https://robertocantero.carrd.co',
-    ],
-  },
-  publisher: {
-    '@type': 'Organization',
-    name: 'Nebula',
-    url: new URL('/', origen).href,
-  },
-};
+
 ---
 
 <html lang="es">
@@ -71,9 +40,9 @@ const datosEstructurados = {
       imagen={imagenPortada}
       tipo="article"
       fecha={fecha}
+      titularEditorial={titulo}
     />
-    <script type="application/ld+json" set:html={JSON.stringify(datosEstructurados)} />
-    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    {secciones.some(seccion => /\bnew\s+Chart\s*\(/.test(seccion.contenido)) && <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>}
   </head>
   <body>
     <Cabecera activa={serie === 'trama' ? 'trama' : 'analisis'} />
@@ -85,6 +54,7 @@ const datosEstructurados = {
         <h1>{titulo}</h1>
         {descripcion && <p class="descripcion-articulo">{descripcion}</p>}
         <FirmaAutor />
+        <p><time datetime={fecha.toISOString()}>{new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/Madrid', day: 'numeric', month: 'long', year: 'numeric' }).format(fecha)}</time></p>
         {cifraDestacada && <div class="articulo-cifra">
           <p class="articulo-cifra-valor">{cifraDestacada}</p>
           {etiquetaCifra && <p class="articulo-cifra-etiqueta">{etiquetaCifra}</p>}

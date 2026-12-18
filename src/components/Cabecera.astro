@@ -1,8 +1,6 @@
 ---
 import AnaliticaNebula from './AnaliticaNebula.astro';
-import { getCollection } from 'astro:content';
-import { temas, nombreCategoria } from '../utils/temas';
-import { fechaPublicacion, estaPublicada } from '../utils/publicacion';
+import { temas } from '../utils/temas';
 
 const { activa = '', estiloPortada = false } = Astro.props;
 const esPortada = Astro.url.pathname.replace(/\/+$/, '') === import.meta.env.BASE_URL.replace(/\/+$/, '');
@@ -29,41 +27,7 @@ const gruposMenu = [
   ]},
 ];
 
-const limpiarTexto = (texto = '') => texto
-  .replace(/<script[\s\S]*?<\/script>/gi, ' ')
-  .replace(/<style[\s\S]*?<\/style>/gi, ' ')
-  .replace(/<[^>]+>/g, ' ')
-  .replace(/\[[^\]]*\]\([^)]*\)/g, ' ')
-  .replace(/[#*_`>|{}]/g, ' ')
-  .replace(/\s+/g, ' ')
-  .trim();
 
-const ahora = new Date();
-const articulos = (await getCollection('articulos')).filter(articulo => estaPublicada(articulo.data, ahora));
-const actualidad = (await getCollection('actualidad')).filter(pieza => estaPublicada(pieza.data, ahora));
-const indiceBusqueda = [
-  ...articulos
-  .sort((a, b) => b.data.fecha.getTime() - a.data.fecha.getTime())
-  .map((articulo) => ({
-    titulo: articulo.data.titulo,
-    descripcion: articulo.data.descripcion,
-    tema: articulo.data.serie === 'trama' ? 'CINE | TRAMA' : articulo.data.tema,
-    ruta: `/articulos/${articulo.id}/`,
-    texto: limpiarTexto(articulo.body),
-  })),
-  ...actualidad
-    .sort((a, b) => b.data.fecha.getTime() - a.data.fecha.getTime())
-    .map((pieza) => ({
-      publicar: fechaPublicacion(pieza.data).getTime(),
-      titulo: pieza.data.titulo,
-      descripcion: pieza.data.descripcion,
-      tema: `ACTUALIDAD | ${nombreCategoria(pieza.data.categoria).toUpperCase()}`,
-      ruta: `/actualidad/${pieza.id}/`,
-      texto: limpiarTexto(pieza.body),
-    })),
-];
-
-const indiceSeguro = JSON.stringify(indiceBusqueda).replace(/</g, '\\u003c');
 ---
 
 <AnaliticaNebula />
@@ -163,11 +127,19 @@ const indiceSeguro = JSON.stringify(indiceBusqueda).replace(/</g, '\\u003c');
   .cabecera-actualidad .buscador-nebula { width:100%; max-width:none; justify-self:stretch; }
 </style>
 
-<script type="application/json" id="indice-busqueda-nebula" set:html={indiceSeguro}></script>
+
 
 <script>
 import { navigate } from 'astro:transitions/client';
 import { alCargarPagina } from '../scripts/ciclo-pagina';
+let cargaIndice: Promise<any[]> | undefined;
+function obtenerIndice() {
+  if (!cargaIndice) cargaIndice = fetch(`${import.meta.env.BASE_URL}indice-busqueda.json`).then(respuesta => {
+    if (!respuesta.ok) throw new Error('No se pudo cargar el índice');
+    return respuesta.json();
+  }).catch(error => { cargaIndice = undefined; throw error; });
+  return cargaIndice;
+}
 alCargarPagina((escuchar, alSalir) => {
 const relojCabecera = document.querySelector<HTMLTimeElement>('[data-cabecera-reloj]');
 const actualizarRelojCabecera = () => {
@@ -216,12 +188,12 @@ const raiz = document.querySelector('[data-buscador]');
   const campo = raiz?.querySelector('input');
   const resultados = raiz?.querySelector('[role="listbox"]');
   const estado = raiz?.querySelector('.estado-busqueda');
-  const fuente = document.getElementById('indice-busqueda-nebula');
   const normalizar = (valor = '') => valor.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es');
-  const indice = fuente?.textContent ? JSON.parse(fuente.textContent) : [];
   let coincidencias = [];
+  let versionBusqueda = 0;
 
   const cerrar = () => {
+    versionBusqueda++;
     if (!campo || !resultados) return;
     resultados.hidden = true;
     resultados.replaceChildren();
@@ -236,7 +208,7 @@ const raiz = document.querySelector('[data-buscador]');
     if (elegido) void navigate(elegido.ruta);
   };
 
-  const dibujar = () => {
+  const dibujar = async () => {
     if (!campo || !resultados || !estado) return;
     const consulta = normalizar(campo.value.trim());
     if (consulta.length < 2) {
@@ -246,6 +218,24 @@ const raiz = document.querySelector('[data-buscador]');
       return;
     }
 
+    const version = ++versionBusqueda;
+    let indice;
+    try {
+      estado.textContent = 'Buscando…';
+      indice = await obtenerIndice();
+    } catch {
+      if (version !== versionBusqueda || normalizar(campo.value.trim()) !== consulta) return;
+      resultados.replaceChildren();
+      const error = document.createElement('p');
+      error.className = 'busqueda-sin-resultados';
+      error.textContent = 'No se pudo cargar la búsqueda. Vuelve a intentarlo.';
+      resultados.appendChild(error);
+      resultados.hidden = false;
+      campo.setAttribute('aria-expanded', 'true');
+      estado.textContent = error.textContent;
+      return;
+    }
+    if (version !== versionBusqueda || normalizar(campo.value.trim()) !== consulta || !campo.isConnected) return;
     const terminos = consulta.split(/\s+/).filter(Boolean);
     coincidencias = indice
       .filter(articulo => !articulo.publicar || articulo.publicar <= Date.now())

@@ -1,6 +1,11 @@
 export const temas = [
   { clave: 'tecnologia', nombre: 'Tecnología', descripcion: 'Inteligencia artificial, dispositivos y el mundo digital.' },
   { clave: 'ciencia', nombre: 'Ciencia', descripcion: 'Espacio, naturaleza e investigación.' },
+  { clave: 'ia', nombre: 'Inteligencia artificial', descripcion: 'Noticias e historias sobre inteligencia artificial.' },
+  { clave: 'cine-series', nombre: 'Cine y series', descripcion: 'Historias de cine y series.' },
+  { clave: 'videojuegos', nombre: 'Videojuegos', descripcion: 'Noticias e historias sobre videojuegos.' },
+  { clave: 'espacio', nombre: 'Espacio', descripcion: 'Exploración espacial y astronomía.' },
+  { clave: 'vehiculos-electricos', nombre: 'Vehículos eléctricos', descripcion: 'Noticias sobre movilidad eléctrica.' },
   { clave: 'extra', nombre: 'Extra', descripcion: 'Cine, series, cultura y otras historias sorprendentes.' },
   { clave: 'hazlo-facil', nombre: 'Modo fácil', descripcion: 'Trucos, consejos y pequeñas soluciones para tu día a día.' },
 ];

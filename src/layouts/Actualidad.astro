@@ -54,7 +54,7 @@ const fechaCarpeta = pieza.id.split('/')[0];
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=5" />
     <meta name="theme-color" content="#446ddf" />
-    <Seo titulo={`${textoPlano(titulo)} | Nebula`} descripcion={textoPlano(descripcion)} imagen={imagenApertura ?? pieza.data.imagenPortada} tipo="article" fecha={fechaPublicacion(pieza.data)} />
+    <Seo titulo={`${textoPlano(titulo)} | Nebula`} descripcion={textoPlano(descripcion)} imagen={imagenApertura ?? pieza.data.imagenPortada} tipo="article" fecha={fechaPublicacion(pieza.data)} titularEditorial={textoPlano(titulo)} claseEditorial="NewsArticle" />
   </head>
   <body class={`actualidad actualidad-${categoria} formato-${formato} estructura-${pieza.data.estructura ?? 'estandar'}`}>
     <aside data-aviso-programada data-desbloquear={fechaPublicacion(pieza.data).getTime()}>
@@ -81,6 +81,7 @@ const fechaCarpeta = pieza.id.split('/')[0];
           <h1><Fragment set:html={formatoTexto(titular.antes)} /><span class="titular-destacado"><Fragment set:html={formatoTexto(titular.palabra)} /></span><Fragment set:html={formatoTexto(titular.despues)} /></h1>
           {formato !== 'visual' && <p class="descripcion"><Fragment set:html={formatoTexto(descripcion)} /></p>}
           <FirmaAutor />
+          <p><time datetime={fechaPublicacion(pieza.data).toISOString()}>{new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/Madrid', day: 'numeric', month: 'long', year: 'numeric' }).format(fechaPublicacion(pieza.data))}</time></p>
         </div>
         <a class="seguir" href="#pantalla-1">Desplegar la historia <span aria-hidden="true">↓</span></a>
       </section>

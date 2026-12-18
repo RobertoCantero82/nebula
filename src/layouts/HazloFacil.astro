@@ -49,7 +49,7 @@ const instante = fechaPublicacion(pieza.data).getTime();
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=5" />
-    <Seo titulo={`${textoPlano(titulo)} | Modo fácil | Nebula`} descripcion={textoPlano(descripcion)} imagen={pieza.data.imagenPortada ?? pieza.data.imagenApertura} tipo="article" fecha={fechaPublicacion(pieza.data)} />
+    <Seo titulo={`${textoPlano(titulo)} | Modo fácil | Nebula`} descripcion={textoPlano(descripcion)} imagen={pieza.data.imagenPortada ?? pieza.data.imagenApertura} tipo="article" fecha={fechaPublicacion(pieza.data)} titularEditorial={textoPlano(titulo)} />
     <script is:inline define:vars={{ instante }}>
       if (Date.now() < instante) document.documentElement.dataset.noticiaPendiente = 'true';
     </script>
@@ -71,6 +71,7 @@ const instante = fechaPublicacion(pieza.data).getTime();
             <h1><Fragment set:html={formatoTexto(titular.antes)} /><span class="titular-destacado"><Fragment set:html={formatoTexto(titular.palabra)} /></span><Fragment set:html={formatoTexto(titular.despues)} /></h1>
             <p class="guia-descripcion"><Fragment set:html={formatoTexto(descripcion)} /></p>
             <FirmaAutor />
+          <p><time datetime={fechaPublicacion(pieza.data).toISOString()}>{new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/Madrid', day: 'numeric', month: 'long', year: 'numeric' }).format(fechaPublicacion(pieza.data))}</time></p>
           </div>
           {pieza.data.creditoImagenApertura && pieza.data.enlaceImagenApertura && <a class="guia-credito-imagen" href={pieza.data.enlaceImagenApertura} target="_blank" rel="noopener noreferrer">Imagen: {pieza.data.creditoImagenApertura}</a>}
         </header>
