@@ -15,7 +15,7 @@ El estilo es una acuarela artesanal y delicada sobre papel crema cálido con tex
 
 Antes de generar, inspecciona las tres imágenes de `assets/` como referencias de estilo y composición: un robot con un ave y una pantalla; un médico, un robot y una abeja; y un pequeño robot con un disco y una pantalla. Prioriza especialmente el espacio vacío y el tamaño contenido de la primera y la tercera, sin exigir que aparezcan sus personajes o motivos. Usa la herramienta de generación de imágenes disponible y comprueba visualmente que la portada reúne las noticias con claridad y conserva ese aire sencillo. Si ocupa demasiado el lienzo o resulta recargada, corrígela.
 
-Guarda la imagen final en el proyecto con un nombre descriptivo y sin sobrescribir imágenes existentes; entrégala junto al post con su ruta. La portada es para la publicación conjunta, no modifica las piezas de actualidad ni implica publicar.
+Entrega la imagen final directamente en el chat mediante la herramienta de generación de imágenes. Las imágenes de LinkedIn no se guardan en archivos locales ni en el repositorio y nunca se incorporan a Git o GitHub. La portada es para la publicación conjunta, no modifica las piezas de actualidad ni implica publicar.
 
 ## Formato
 
