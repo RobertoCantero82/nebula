@@ -202,5 +202,17 @@
       "Cosme se sirve café en la cocina mientras el ordenador permanece encendido en el despacho.",
       "Cosme vuelve con su café y descubre al ratón descansando en una tumbona con una taza, mientras la pantalla muestra una pausa para el café."
     ]
+  },
+  {
+    "fecha": "2026-12-18",
+    "textoPortada": "Cosme calentó el coche antes de salir de viaje. En su interior había otros planes.",
+    "imagen": "/imagenes/cosme/2026-12-18.png",
+    "ancho": 2163,
+    "alto": 727,
+    "vinetas": [
+      "Cosme activa la calefacción desde su móvil junto a un coche eléctrico azul enchufado, en un paisaje nevado.",
+      "Cosme tiembla de frío fuera del coche mientras el interior se ilumina con una luz cálida.",
+      "Cosme abre la puerta y descubre a Natalia tomando una bebida caliente y a Dina durmiendo en el asiento de al lado."
+    ]
   }
 ]
