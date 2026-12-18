@@ -11,7 +11,7 @@ const gruposMenu = [
     { nombre: 'Trama', descripcion: 'Conexiones inesperadas entre películas.', ruta: '/trama/', clave: 'trama' },
     { nombre: 'Más Cosme', descripcion: 'Las aventuras del personaje de Nebula.', ruta: '/mas-cosme/', clave: 'cosme' },
   ]},
-  { id: 'temas', nombre: 'Temas', enlaces: temas.map(tema => ({ ...tema, ruta: `/temas/${tema.clave}/` })) },
+  { id: 'temas', nombre: 'Temas', enlaces: temas.filter(tema => tema.clave !== 'extra').map(tema => ({ ...tema, ruta: `/temas/${tema.clave}/` })) },
   { id: 'conoce', nombre: 'Conoce Nebula', enlaces: [
     { nombre: 'Sobre Nebula', descripcion: 'El proyecto y su forma de contar historias.', ruta: '/sobre-nebula/', clave: 'sobre' },
     { nombre: 'Roberto Cantero', descripcion: 'Mi perfil profesional y cómo trabajar conmigo.', ruta: '/trabaja-conmigo/', clave: 'perfil' },

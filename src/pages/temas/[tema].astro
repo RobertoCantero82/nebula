@@ -1,6 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
-import { temas, temaPrincipal } from '../../utils/temas';
+import { temas, perteneceASeccion } from '../../utils/temas';
 import { fechaPublicacion, estaPublicada } from '../../utils/publicacion';
 import '../../styles/global.css';
 import Cabecera from '../../components/Cabecera.astro';
@@ -18,7 +18,7 @@ const noticias = (await getCollection('actualidad')).filter(p => estaPublicada(p
 const historias = [
   ...articulos.map(pieza => ({ pieza, ruta: `/articulos/${pieza.id}/`, seccion: pieza.data.serie === 'trama' ? 'Trama' : 'Historias con datos' })),
   ...noticias.map(pieza => ({ pieza, ruta: `/actualidad/${pieza.id}/`, seccion: 'Actualidad' })),
-].filter(({ pieza }) => temaPrincipal(pieza.data) === tema.clave || ('categoria' in pieza.data && pieza.data.categoria === tema.clave))
+].filter(({ pieza }) => perteneceASeccion(pieza.data, tema.clave))
   .sort((a, b) => fechaPublicacion(b.pieza.data).getTime() - fechaPublicacion(a.pieza.data).getTime());
 const fecha = (f: Date) => new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/Madrid', day: 'numeric', month: 'long', year: 'numeric' }).format(f);
 ---
@@ -28,7 +28,7 @@ const fecha = (f: Date) => new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/
   <Cabecera activa={tema.clave}/>
   <main class="contenedor archivo-tema">
     <header><p>TEMAS</p><h1>{tema.nombre}</h1><span>{tema.descripcion}</span></header>
-    <nav class="otros-temas" aria-label="Elegir tema">{temas.map(t => <a href={`/temas/${t.clave}/`} aria-current={tema.clave === t.clave ? 'page' : undefined}>{t.nombre}</a>)}</nav>
+    <nav class="otros-temas" aria-label="Elegir tema">{temas.filter(t => t.clave !== 'extra').map(t => <a href={`/temas/${t.clave}/`} aria-current={tema.clave === t.clave ? 'page' : undefined}>{t.nombre}</a>)}</nav>
     {tema.clave === 'hazlo-facil' && !historias.some(({ pieza }) => estaPublicada(pieza.data, ahora)) && <p class="tema-vacio">Aquí encontrarás trucos, tutoriales y pequeñas soluciones para tu día a día. La primera guía está por llegar.</p>}
     <div class="historias-tema">
       {historias.map(({ pieza, ruta, seccion }) => <article class="historia-tema" data-publicar={fechaPublicacion(pieza.data).getTime()} hidden={!estaPublicada(pieza.data, ahora)}>
