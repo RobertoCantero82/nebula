@@ -6,15 +6,17 @@ from urllib.parse import urlparse
 root = Path('dist')
 class Head(HTMLParser):
     def __init__(self):
-        super().__init__(); self.titles = 0; self.canonical = []; self.jsonld = []; self._json = False; self.buffer = ''
+        super().__init__(); self.titles = 0; self.canonical = []; self.jsonld = []; self._json = False; self.buffer = ''; self.in_head = False
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
-        if tag == 'title': self.titles += 1
+        if tag == 'head': self.in_head = True
+        if tag == 'title' and self.in_head: self.titles += 1
         if tag == 'link' and a.get('rel') == 'canonical': self.canonical.append(a.get('href'))
         if tag == 'script' and a.get('type') == 'application/ld+json': self._json = True; self.buffer = ''
     def handle_data(self, data):
         if self._json: self.buffer += data
     def handle_endtag(self, tag):
+        if tag == 'head': self.in_head = False
         if tag == 'script' and self._json: self.jsonld.append(json.loads(self.buffer)); self._json = False
 
 sitemap = ET.parse(root / 'sitemap.xml')

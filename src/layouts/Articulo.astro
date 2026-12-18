@@ -42,7 +42,7 @@ const puntosPausa = secciones.length > 1
       fecha={fecha}
       titularEditorial={titulo}
     />
-    {secciones.some(seccion => /\bnew\s+Chart\s*\(/.test(seccion.contenido)) && <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>}
+    {secciones.some(seccion => /\bnew\s+Chart\s*\(/.test(seccion.contenido)) && <script is:inline src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>}
   </head>
   <body>
     <Cabecera activa={serie === 'trama' ? 'trama' : 'analisis'} />
