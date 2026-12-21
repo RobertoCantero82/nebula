@@ -1,0 +1,1 @@
+export const pruebas = [{ id: 'somnibuds-48-horas', tipo: '48 horas', titulo: 'SomniBuds: dormir con auriculares que no tienen batería', descripcion: 'Mis primeras noches con unos auriculares para dormir que funcionan sin recargarse.', imagen: '/imagenes/a-prueba/somnibuds/auriculares.webp', fecha: new Date('2026-12-21T12:00:00+01:00') }];
