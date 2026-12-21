@@ -16,25 +16,27 @@ etiquetaCifra: "Primera nota | provisional"
 
 ## Unos auriculares sin batería, con un truco.
 
-Los SomniBuds son auriculares diseñados para dormir que no necesitan recargarse. La clave está en el resto del sistema.
+Los SomniBuds son auriculares diseñados **para dormir** que no necesitan recargarse. La clave está en el resto del sistema.
 
-El sistema necesita una alfombrilla bajo la almohada y un módulo en la mesilla. El módulo recibe el sonido y lo envía a la alfombrilla, que lo transmite magnéticamente a los auriculares. Pueden sonar toda la noche mientras el sistema esté conectado a la corriente.
+El sistema necesita una **alfombrilla** bajo la almohada y un **módulo** en la mesilla. El módulo recibe el sonido y lo envía a la alfombrilla, que lo transmite magnéticamente a los auriculares. Pueden sonar toda la noche mientras el sistema esté conectado a la corriente.
 
-Los SomniBuds son planos y están pensados para dormir, también de lado. Según la marca, el cuerpo de los auriculares tiene un grosor de 3 milímetros y el soporte del tapón se articula para adaptarse al oído.
+![La alfombrilla de transmisión](/imagenes/a-prueba/somnibuds/alfombrilla.webp)
+
+Los SomniBuds son **planos y están pensados para dormir, también de lado**. Según la marca, el cuerpo de los auriculares tiene un grosor de 3 milímetros y el soporte del tapón se articula para adaptarse al oído.
 
 La electrónica se reparte entre los auriculares, la alfombrilla y el módulo. Los tapones ayudan a reducir el ruido exterior gracias a su ajuste.
 
 ## Todo lo que hace falta. Menos las instrucciones.
 
-Dentro encuentro un par de auriculares con dos tipos extra de tapones, el módulo de control, la alfombrilla de transmisión y un transformador que, por cierto, es enorme.
+Dentro encuentro un par de auriculares con **dos tipos extra de tapones**, el módulo de control, la alfombrilla de transmisión y un transformador que, por cierto, es enorme.
 
-Lo que no encuentro es un manual ni un código QR para descargarlo. Una ausencia que se nota al poner todo en marcha.
+Lo que **no encuentro es un manual ni un código QR** para descargarlo. Una ausencia que se nota al poner todo en marcha.
 
 ![La caja de Somni abierta](/imagenes/a-prueba/somnibuds/interior.webp)
 
 ![El transformador de alimentación](/imagenes/a-prueba/somnibuds/transformador.webp)
 
-![La alfombrilla de transmisión](/imagenes/a-prueba/somnibuds/alfombrilla.webp)
+
 
 ## Los SomniBuds, de un vistazo.
 
@@ -55,24 +57,26 @@ Lo que no encuentro es un manual ni un código QR para descargarlo. Una ausencia
 
 ## Mis primeras noches con ellos
 
-Uso el móvil para escuchar sonidos de lluvia, trenes o espacio. La conexión Bluetooth ha funcionado de forma excepcional, sin ningún fallo. El módulo admite también una tarjeta microSD y permite ajustar los graves y los agudos.
+Uso el móvil para escuchar sonidos de lluvia, trenes o espacio. La conexión **Bluetooth** ha funcionado de forma excepcional, sin ningún fallo. El módulo admite también una **tarjeta microSD** y permite ajustar los graves y los agudos.
 
-El sonido depende de la postura: boca arriba escucho bien por ambos, pero al dormir de lado el auricular más alejado de la almohada a veces se oye más bajo.
+El **sonido depende de la postura**: boca arriba escucho bien por ambos, pero al dormir de lado el auricular más alejado de la almohada a veces se oye más bajo.
 
-Los tapones aíslan muy bien del exterior y, según la marca, son compatibles con tapones convencionales. La luz del módulo se puede apagar por la noche.
+Los tapones aíslan muy bien del exterior y, según la marca, son **compatibles con tapones convencionales**. La luz del módulo se puede apagar por la noche.
 
-El aparato es silencioso casi siempre, aunque su ventilador se activa de vez en cuando y podría despertar a quien duerma a tu lado. El módulo es completo, pero su plástico da sensación de barato.
+El aparato es **silencioso casi siempre**, aunque su ventilador se activa de vez en cuando y podría despertar a quien duerma a tu lado. El módulo es completo, pero su plástico da sensación de barato.
 
 ![El módulo de control con los auriculares guardados](/imagenes/a-prueba/somnibuds/modulo.webp)
 
 ## Una idea original que empieza con buen pie.
 
-Mis primeros días han sido muy positivos. Puedo dormir de lado sin que me hagan daño y ofrecen un gran sonido. El volumen no es muy alto, pero, junto con los tapones, me resulta suficiente para aislarme del exterior.
+Mis **primeros días** han sido **muy positivos**. Puedo dormir de lado sin que me hagan daño y ofrecen un gran sonido. El volumen no es muy alto, pero, junto con los tapones, me resulta suficiente para aislarme del exterior.
 
-El sonido es mono: ambos auriculares reproducen la misma señal. Según Somni, no hace falta una aplicación específica para escuchar audio desde un dispositivo compatible con Bluetooth.
+![Los auriculares SomniBuds con sus tapones](/imagenes/a-prueba/somnibuds/auriculares.webp)
 
-La configuración es sencilla, aunque he necesitado consultar instrucciones externas. Incluir una guía o un código QR habría ayudado.
+El sonido es mono: ambos auriculares reproducen la misma señal. Además, **no hace falta una aplicación específica** para escuchar audio desde un dispositivo compatible con Bluetooth.
 
-La mayor limitación es que necesito el sistema cerca: si me voy al sofá, no puedo llevarme solo los auriculares y seguir escuchando.
+La configuración es sencilla, aunque he necesitado consultar instrucciones externas. **Incluir una guía o un código QR habría ayudado**.
 
-Esta nota es provisional. En el análisis reposado comprobaré cómo se comportan después de más tiempo de uso.
+La **mayor limitación** es que necesito el **sistema cerca**: si me voy al sofá, no puedo llevarme solo los auriculares y seguir escuchando.
+
+Esta **nota** es **provisional**. En el análisis a fondo comprobaré cómo se comportan después de más tiempo de uso.
