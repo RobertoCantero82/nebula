@@ -17,7 +17,7 @@ export const GET: APIRoute = async ({ site }) => {
   const base = new URL('/', origen);
   const ahora = new Date();
   const articulos = (await getCollection('articulos')).filter(
-    (articulo) => estaPublicada(articulo.data, ahora)
+    (articulo) => articulo.data.serie !== 'a-prueba' && estaPublicada(articulo.data, ahora)
   );
   const actualidad = (await getCollection('actualidad')).filter(
     (pieza) => estaPublicada(pieza.data, ahora)

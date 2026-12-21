@@ -22,7 +22,7 @@ const indiceBusqueda = [
     titulo: articulo.data.titulo,
     descripcion: articulo.data.descripcion,
     tema: articulo.data.serie === 'trama' ? 'CINE | TRAMA' : articulo.data.tema,
-    ruta: `/articulos/${articulo.id}/`,
+    ruta: articulo.data.serie === 'a-prueba' ? `/a-prueba/${articulo.id}/` : `/articulos/${articulo.id}/`,
     texto: limpiarTexto(articulo.body),
   })),
   ...actualidad

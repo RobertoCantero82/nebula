@@ -9,9 +9,10 @@ import Seo from '../components/Seo.astro';
 import TrabajaConmigoBanner from '../components/TrabajaConmigoBanner.astro';
 import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
 import TarjetaPortada from '../components/TarjetaPortada.astro';
-import { pruebas } from '../data/a-prueba';
+import { obtenerPruebas } from '../data/a-prueba';
+const pruebas = await obtenerPruebas();
 
-const articulos = (await getCollection('articulos')).filter(p => estaPublicada(p.data));
+const articulos = (await getCollection('articulos')).filter(p => estaPublicada(p.data) && p.data.serie !== 'a-prueba');
 const noticias = (await getCollection('actualidad')).filter(p => estaPublicada(p.data));
 const piezas = [
   ...pruebas.map(p => ({ id: p.id, tipo: 'a-prueba', formato: p.tipo, categoria: '', titulo: p.titulo, imagen: p.imagen, fecha: p.fecha, ruta: `/a-prueba/${p.id}/` })),

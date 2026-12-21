@@ -6,11 +6,12 @@ const articulos = defineCollection({
   schema: z.object({
     titulo: z.string(),
     descripcion: z.string(),
+    subtitulo: z.string().optional(),
     tema: z.string(),
     categoriaClub: z.enum(['tecnologia', 'ciencia', 'extra']).optional(),
     fecha: z.date(),
     hora: z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/).optional(),
-    serie: z.enum(['trama']).optional(),
+    serie: z.enum(['trama', 'a-prueba']).optional(),
     etiquetasSecciones: z.array(z.string().trim().min(1)).optional(),
     cifraDestacada: z.string().optional(),
     etiquetaCifra: z.string().optional(),

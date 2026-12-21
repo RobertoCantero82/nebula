@@ -1,1 +1,3 @@
-export const pruebas = [{ id: 'somnibuds-48-horas', tipo: '48 horas', titulo: 'SomniBuds: dormir con auriculares que no tienen batería', descripcion: 'Mis primeras noches con unos auriculares para dormir que funcionan sin recargarse.', imagen: '/imagenes/a-prueba/somnibuds/auriculares.webp', fecha: new Date('2026-12-21T12:00:00+01:00') }];
+import { getCollection } from 'astro:content';
+import { fechaPublicacion } from '../utils/publicacion';
+export async function obtenerPruebas() { return (await getCollection('articulos')).filter(p => p.data.serie === 'a-prueba').map(p => ({ id: p.id, tipo: '48 horas', titulo: p.data.titulo, descripcion: p.data.descripcion, imagen: p.data.imagenPortada, fecha: fechaPublicacion(p.data) })); }
