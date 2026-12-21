@@ -6,7 +6,7 @@ import { render } from 'astro:content';
 import { estaPublicada } from '../../utils/publicacion';
 
 export async function getStaticPaths() {
-  const piezas = (await getCollection('actualidad')).filter(pieza => estaPublicada(pieza.data));
+  const piezas = (await getCollection('actualidad')).filter(pieza => import.meta.env.DEV || estaPublicada(pieza.data));
 
   return piezas.map((pieza) => ({
     params: { slug: pieza.id },
