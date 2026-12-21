@@ -17,7 +17,7 @@ export const GET: APIRoute = async ({ site }) => {
   const base = new URL('/', origen);
   const ahora = new Date();
   const articulos = (await getCollection('articulos')).filter(
-    (articulo) => articulo.data.serie !== 'a-prueba' && estaPublicada(articulo.data, ahora)
+    (articulo) => estaPublicada(articulo.data, ahora)
   );
   const actualidad = (await getCollection('actualidad')).filter(
     (pieza) => estaPublicada(pieza.data, ahora)
@@ -34,7 +34,6 @@ export const GET: APIRoute = async ({ site }) => {
     { url: new URL('actualidad/', base).href },
     { url: new URL('trama/', base).href },
     { url: new URL('a-prueba/', base).href },
-    { url: new URL('a-prueba/somnibuds-48-horas/', base).href },
     { url: new URL('mas-cosme/', base).href },
     { url: new URL('sobre-nebula/', base).href },
     { url: new URL('privacidad/', base).href },

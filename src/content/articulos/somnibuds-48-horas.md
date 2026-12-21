@@ -1,12 +1,14 @@
 ---
-titulo: "SomniBuds: dormir con auriculares que no tienen batería"
-descripcion: "Mis primeras noches con unos auriculares para dormir que funcionan sin recargarse."
+titulo: "SomniBuds: he dormido con unos auriculares sin batería y su secreto ocupa media mesilla"
+palabraDestacada: "auriculares sin batería"
+descripcion: "Te cuento cómo son mis primeras noches con unos auriculares para dormir que funcionan sin recargarse."
 subtitulo: "Unos auriculares para dormir que funcionan sin recargarse. El truco está en lo que se queda fuera del oído."
 tema: "TECNOLOGÍA"
 categoriaClub: tecnologia
 fecha: 2026-12-21
 hora: "12:00"
 serie: a-prueba
+etiquetasSecciones: ["EL PRODUCTO", "LA CAJA", "CARACTERÍSTICAS", "EN USO", "PRIMER VEREDICTO"]
 imagenPortada: "/imagenes/a-prueba/somnibuds/auriculares.webp"
 cifraDestacada: "85"
 etiquetaCifra: "Primera nota | provisional"
@@ -27,6 +29,12 @@ La electrónica se reparte entre los auriculares, la alfombrilla y el módulo. L
 Dentro encuentro un par de auriculares con dos tipos extra de tapones, el módulo de control, la alfombrilla de transmisión y un transformador que, por cierto, es enorme.
 
 Lo que no encuentro es un manual ni un código QR para descargarlo. Una ausencia que se nota al poner todo en marcha.
+
+![La caja de Somni abierta](/imagenes/a-prueba/somnibuds/interior.webp)
+
+![El transformador de alimentación](/imagenes/a-prueba/somnibuds/transformador.webp)
+
+![La alfombrilla de transmisión](/imagenes/a-prueba/somnibuds/alfombrilla.webp)
 
 ## Los SomniBuds, de un vistazo.
 
@@ -54,6 +62,8 @@ El sonido depende de la postura: boca arriba escucho bien por ambos, pero al dor
 Los tapones aíslan muy bien del exterior y, según la marca, son compatibles con tapones convencionales. La luz del módulo se puede apagar por la noche.
 
 El aparato es silencioso casi siempre, aunque su ventilador se activa de vez en cuando y podría despertar a quien duerma a tu lado. El módulo es completo, pero su plástico da sensación de barato.
+
+![El módulo de control con los auriculares guardados](/imagenes/a-prueba/somnibuds/modulo.webp)
 
 ## Una idea original que empieza con buen pie.
 

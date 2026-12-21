@@ -9,14 +9,17 @@ import PausaNebula from '../components/PausaNebula.astro';
 import CompartirCosme from '../components/CompartirCosme.astro';
 import FirmaAutor from '../components/FirmaAutor.astro';
 import { parse, renderSync } from 'ultrahtml';
+import { fragmentarTitular } from '../utils/titularActualidad';
 
-const { titulo, descripcion, tema, serie, fecha, cifraDestacada, etiquetaCifra, metodologia, imagenPortada, reconocimiento, relacionados = [], actual } = Astro.props;
+const { titulo, descripcion, tema, serie, fecha, cifraDestacada, etiquetaCifra, metodologia, imagenPortada, reconocimiento, relacionados = [], actual, palabraDestacada } = Astro.props;
+
+const titular = fragmentarTitular(titulo, palabraDestacada ?? '');
 
 // Los bloques de primer nivel se conservan completos, incluidos gráficos y scripts.
 const contenido = parse(await Astro.slots.render('default'));
 const secciones: { titulo: string; contenido: string }[] = [{ titulo: 'El punto de partida', contenido: '' }];
 for (const nodo of contenido.children) {
-  if (nodo.name === 'h2') {
+  if (nodo.name === 'h2' && !(serie === 'a-prueba' && secciones.length === 1 && !secciones[0].contenido.trim())) {
     secciones.push({ titulo: '', contenido: '' });
   }
   secciones[secciones.length - 1].contenido += renderSync(nodo);
@@ -44,18 +47,18 @@ const puntosPausa = secciones.length > 1
     />
     {secciones.some(seccion => /\bnew\s+Chart\s*\(/.test(seccion.contenido)) && <script is:inline src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>}
   </head>
-  <body>
-    <Cabecera activa={serie === 'trama' ? 'trama' : 'analisis'} />
+  <body class:list={[{ 'articulo-a-prueba': serie === 'a-prueba' }] }>
+    <Cabecera activa={serie === 'a-prueba' ? 'a-prueba' : serie === 'trama' ? 'trama' : 'analisis'} />
 
     <header class="articulo-portada">
       {imagenPortada && <div class="articulo-portada-fondo"><img src={imagenPortada} alt="" /></div>}
       <div class="articulo-portada-contenido">
-        <p class="articulo-ceja">{serie === 'trama' ? 'CINE | TRAMA' : tema}</p>
-        <h1>{titulo}</h1>
+        {serie !== 'a-prueba' && <p class="articulo-ceja">{serie === 'trama' ? 'CINE | TRAMA' : tema}</p>}
+        <h1>{serie === 'a-prueba' ? <>{titular.antes}<span class="a-prueba-destacado">{titular.palabra}</span>{titular.despues}</> : titulo}</h1>
         {descripcion && <p class="descripcion-articulo">{descripcion}</p>}
         <FirmaAutor />
         <p><time datetime={fecha.toISOString()}>{new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/Madrid', day: 'numeric', month: 'long', year: 'numeric' }).format(fecha)}</time></p>
-        {cifraDestacada && <div class="articulo-cifra">
+        {cifraDestacada && serie !== 'a-prueba' && <div class="articulo-cifra">
           <p class="articulo-cifra-valor">{cifraDestacada}</p>
           {etiquetaCifra && <p class="articulo-cifra-etiqueta">{etiquetaCifra}</p>}
         </div>}
@@ -75,9 +78,10 @@ const puntosPausa = secciones.length > 1
           {secciones.map((seccion, indice) => <>
             <section class:list={['articulo-seccion', { 'articulo-seccion-calida': indice % 2 === 1 }]}>
               <div class="articulo-seccion-interior">
-                <p class="articulo-ceja">{String(indice + 1).padStart(2, '0')} | {actual?.data.etiquetasSecciones?.[indice] ?? (serie === 'trama' ? 'TRAMA' : 'HISTORIAS CON DATOS')}</p>
+                <p class="articulo-ceja">{String(indice + 1).padStart(2, '0')} | {actual?.data.etiquetasSecciones?.[indice] ?? (serie === 'a-prueba' ? 'A PRUEBA' : serie === 'trama' ? 'TRAMA' : 'HISTORIAS CON DATOS')}</p>
                 {seccion.titulo && <h2>{seccion.titulo}</h2>}
                 <Fragment set:html={seccion.contenido} />
+                {serie === 'a-prueba' && indice === secciones.length - 1 && cifraDestacada && <div class="a-prueba-nota"><strong>{cifraDestacada}<span>/100</span></strong><p>{etiquetaCifra}</p></div>}
               </div>
             </section>
             {puntosPausa[0] === indice && <PausaNebula tipo="club" actual={actual} />}
@@ -112,6 +116,10 @@ const puntosPausa = secciones.length > 1
 </html>
 
 <style>
+  .a-prueba-destacado { color:#28765b; }
+  .a-prueba-nota {text-align:center;margin:3rem auto}.a-prueba-nota strong{color:#28765b;font:700 clamp(6rem,15vw,13rem)/1 var(--font-heading)}.a-prueba-nota strong span{font-size:.25em}.a-prueba-nota p{font:700 .8rem var(--font-mono);text-transform:uppercase;letter-spacing:.1em}
+  body.articulo-a-prueba .articulo-seccion-interior > :global(table){width:100%;border-collapse:collapse;background:#fffdfa;border:1px solid #d6ddd4}body.articulo-a-prueba .articulo-seccion-interior :global(th),body.articulo-a-prueba .articulo-seccion-interior :global(td){padding:1rem;text-align:center;border-bottom:1px solid #e3e7e0}body.articulo-a-prueba .articulo-seccion-interior :global(th){background:#e8f0e9;color:#28765b}body.articulo-a-prueba .articulo-seccion-interior :global(img){display:block;max-width:100%;height:auto;margin:1.5rem auto;border-radius:6px}
+
   .articulo-portada { min-height:75svh; position:relative; isolation:isolate; display:grid; place-items:center; overflow:hidden; padding:4rem 1.5rem; background:#f3f0e8; text-align:center; }
   .articulo-portada-fondo { position:absolute; inset:0; z-index:-1; overflow:hidden; }
   .articulo-portada-fondo img { width:100%; height:100%; object-fit:cover; filter:blur(3px); transform:scale(1.03); }

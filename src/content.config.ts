@@ -7,6 +7,7 @@ const articulos = defineCollection({
     titulo: z.string(),
     descripcion: z.string(),
     subtitulo: z.string().optional(),
+    palabraDestacada: z.string().trim().optional(),
     tema: z.string(),
     categoriaClub: z.enum(['tecnologia', 'ciencia', 'extra']).optional(),
     fecha: z.date(),

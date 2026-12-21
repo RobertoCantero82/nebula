@@ -15,7 +15,7 @@ const pruebas = await obtenerPruebas();
 const articulos = (await getCollection('articulos')).filter(p => estaPublicada(p.data) && p.data.serie !== 'a-prueba');
 const noticias = (await getCollection('actualidad')).filter(p => estaPublicada(p.data));
 const piezas = [
-  ...pruebas.map(p => ({ id: p.id, tipo: 'a-prueba', formato: p.tipo, categoria: '', titulo: p.titulo, imagen: p.imagen, fecha: p.fecha, ruta: `/a-prueba/${p.id}/` })),
+  ...pruebas.map(p => ({ id: p.id, tipo: 'a-prueba', formato: p.tipo, categoria: '', titulo: p.titulo, imagen: p.imagen, fecha: p.fecha, ruta: `/articulos/${p.id}/` })),
   ...noticias.map(p => ({ id: p.id, tipo: 'actualidad', categoria: temaPrincipal(p.data), titulo: p.data.titulo, palabraDestacada: p.data.palabraDestacada, imagen: p.data.imagenPortada, fecha: fechaPublicacion(p.data), ruta: `/actualidad/${p.id}/` })),
   ...articulos.map(p => ({ id: p.id, tipo: p.data.serie === 'trama' ? 'trama' : 'historia', categoria: '', titulo: p.data.titulo, imagen: p.data.imagenPortada, fecha: fechaPublicacion(p.data), ruta: `/articulos/${p.id}/` })),
 ].sort((a, b) => b.fecha.getTime() - a.fecha.getTime());

@@ -7,7 +7,7 @@ export async function getStaticPaths() {
   const ahora = new Date();
 
   const articulos = (await getCollection('articulos')).filter(
-    (articulo) => articulo.data.serie !== 'a-prueba' && (import.meta.env.DEV || estaPublicada(articulo.data, ahora))
+    (articulo) => import.meta.env.DEV || estaPublicada(articulo.data, ahora)
   );
   const palabrasComunes = new Set(['para', 'como', 'pero', 'esta', 'este', 'esto', 'entre', 'desde', 'hasta', 'sobre', 'cuando', 'donde', 'tiene', 'tienen', 'puede', 'datos', 'historia', 'despues', 'mundo', 'anos', 'porque', 'cambia', 'todos', 'todas']);
   const palabras = (texto: string) => new Set(
@@ -45,7 +45,8 @@ const { Content } = await render(articulo);
 <Articulo
   actual={articulo}
   titulo={articulo.data.titulo}
-  descripcion={articulo.data.descripcion}
+  descripcion={articulo.data.serie === 'a-prueba' ? articulo.data.subtitulo ?? articulo.data.descripcion : articulo.data.descripcion}
+  palabraDestacada={articulo.data.palabraDestacada}
   tema={articulo.data.tema}
   serie={articulo.data.serie}
   fecha={fechaPublicacion(articulo.data)}
