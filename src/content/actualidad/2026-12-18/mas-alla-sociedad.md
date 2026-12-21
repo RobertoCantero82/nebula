@@ -1,5 +1,5 @@
 ---
-titulo: "'La sociedad de la nieve' terminó con el rescate. Una nueva serie cuenta lo que vino después"
+titulo: "'La sociedad de la nieve' no terminó con el rescate. Una nueva serie cuenta lo que vino después"
 palabraDestacada: "lo que vino después"
 descripcion: "'Más allá de la sociedad' reúne a supervivientes y familiares para contar cómo siguieron sus vidas tras la tragedia de los Andes."
 categoria: cine-series

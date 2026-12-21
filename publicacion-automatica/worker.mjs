@@ -4,8 +4,8 @@ const formatoMadrid = new Intl.DateTimeFormat('en-GB', {
 
 export function debePublicar(instante) {
   const partes = Object.fromEntries(formatoMadrid.formatToParts(instante).map(({ type, value }) => [type, value]));
-  return ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'].includes(partes.weekday)
-    && partes.hour === '15' && ['00', '10', '20', '30'].includes(partes.minute);
+  return Number(partes.hour) >= 8 && Number(partes.hour) <= 20
+    && ['00', '10', '20', '30'].includes(partes.minute);
 }
 
 export async function ejecutar(instante, token, enviar = fetch) {
@@ -27,6 +27,7 @@ export default {
         await ejecutar(new Date(controller.scheduledTime), env.GITHUB_TOKEN);
   },
 };
+
 
 
 
