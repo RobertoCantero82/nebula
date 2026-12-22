@@ -25,7 +25,7 @@ pantallas:
     videoId: "xGtdQOWfAjc"
     pieImagen: "Información en vídeo sobre el ciberataque y las posibles limitaciones de los servicios de la DGT."
     texto:
-      - "La DGT explica que ***colabora con el Centro Criptológico Nacional y el Centro de Operaciones de Ciberseguridad** de la Administración General del Estado. También ha informado a las autoridades competentes."
+      - "La DGT explica que **colabora con el Centro Criptológico Nacional y el Centro de Operaciones de Ciberseguridad** de la Administración General del Estado. También ha informado a las autoridades competentes."
       - "El vídeo recoge la noticia. En su comunicado, Tráfico indica que **los servicios volverán de forma progresiva**, cuando se compruebe que pueden funcionar con seguridad."
   - etiqueta: "03 | Otros incidentes"
     titulo: "Cuatro casos recientes, cuatro alcances distintos"
