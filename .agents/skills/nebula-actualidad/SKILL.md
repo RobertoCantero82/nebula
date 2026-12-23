@@ -31,6 +31,8 @@ En toda noticia narrativa, la cuarta pantalla debe usar `tipo: contraste`, con e
 
 Para Modo fácil (categoría interna `hazlo-facil`), adapta los apartados al contenido: ofrece trucos, consejos o ideas prácticas, y usa pasos en orden real cuando se trate de un tutorial. Explica con claridad qué aporta cada apartado y no fuerces una secuencia cuando los consejos sean independientes. No prometas que una función estará disponible para todas las cuentas, regiones o versiones si la fuente no lo garantiza.
 
+En las pantallas 03 ('Ya lo tienes') y 04 ('Un detalle útil') de Modo fácil, desarrolla el resultado y el consejo con suficiente contexto y utilidad práctica. Evita dejarlas en una sola frase escueta: añade varias frases claras y pertinentes, sin repetir lo anterior ni introducir relleno. Adapta la extensión al tema y conserva el rigor.
+
 ## Redacta e integra
 
 - Escribe siempre en cursiva los títulos de películas, series, libros y otras obras en todas sus apariciones, incluidos titulares, textos, listas y pies; combina cursiva y negrita cuando corresponda.
