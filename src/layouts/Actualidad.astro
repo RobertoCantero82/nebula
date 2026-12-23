@@ -187,7 +187,6 @@ const fechaCarpeta = pieza.id.split('/')[0];
                   <a href={`https://x.com/i/status/${pantalla.videoXId}`}>Ver el vídeo de esta noticia en X</a>
                 </blockquote>
                 {pantalla.pieImagen && <figcaption><Fragment set:html={formatoTexto(pantalla.pieImagen)} /></figcaption>}
-                <a class="video-x-alternativa" href={`https://x.com/i/status/${pantalla.videoXId}`} target="_blank" rel="noopener noreferrer">Abrir el vídeo en X (nueva pestaña)</a>
               </figure>
             )}
 
@@ -348,11 +347,10 @@ const pantallas = [...document.querySelectorAll('[data-pantalla]')];
   :global(.enfasis-editorial){color:inherit;font-family:inherit;font-size:inherit;line-height:inherit;letter-spacing:inherit}
   :global(em.enfasis-editorial){font-style:italic}
   :global(strong.enfasis-editorial){font-weight:800}
-  .video-x-actualidad{margin:0 auto 2rem;max-width:550px;width:100%;min-width:0}
+  .visual.video-x-actualidad{margin:0 auto 2rem;max-width:550px;width:100%;min-width:0;text-align:center}
   .video-x-actualidad blockquote{margin:0 auto;padding:1rem;border:1px solid currentColor;overflow-wrap:anywhere}
-  .video-x-actualidad :global(.twitter-tweet){margin:0 auto!important;max-width:100%!important;min-width:0!important}
+  .video-x-actualidad :global(.twitter-tweet), .video-x-actualidad :global(.twitter-tweet-rendered){margin:0 auto!important;max-width:100%!important;min-width:0!important}
   .video-x-actualidad figcaption{font:600 10px var(--font-mono);line-height:1.5;margin:1rem 0;overflow-wrap:anywhere}
-  .video-x-alternativa{display:inline-block;font-size:.9rem;line-height:1.5;text-underline-offset:.2em}
   .video-x-actualidad a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 
   :global(html){scroll-behavior:smooth;scroll-snap-type:y proximity}
@@ -423,7 +421,7 @@ const pantallas = [...document.querySelectorAll('[data-pantalla]')];
   .pantalla h1, .pantalla h2 { margin-left:auto; margin-right:auto; }
   .pantalla .ceja { font-size:12px; }
   .visual-recorrido { justify-content:center; }
-  .texto-ritmo, .fuentes, .cambios-ocultos, .sistema-xpeng, .visual-hospital, .video-x-actualidad { text-align:left; }
+  .texto-ritmo, .fuentes, .cambios-ocultos, .sistema-xpeng, .visual-hospital { text-align:left; }
   .texto-ritmo.texto-ritmo--interactivo-datos, .texto-ritmo.texto-ritmo--video { text-align:center; }
   .pantalla h1, :global(.formato-visual) .pantalla h1 { font-size:clamp(2.4rem,4.6vw,4.6rem); line-height:1.04; letter-spacing:-.04em; max-width:23ch; }
   .pantalla h2, :global(.formato-visual) .pantalla h2 { font-size:clamp(1.9rem,3.2vw,3.15rem); line-height:1.08; letter-spacing:-.04em; max-width:23ch; }
