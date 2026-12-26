@@ -47,10 +47,21 @@ jobs:
           AWS_REQUEST_CHECKSUM_CALCULATION: when_required
           AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
         run: node scripts/preparar-cosme-r2.mjs
+      - name: Preparar nuevas portadas en R2
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_EC2_METADATA_DISABLED: 'true'
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+        run: node scripts/preparar-portadas-r2.mjs
       - name: Generar web
         run: npm run build
       - name: Eliminar duplicados únicamente de la web generada
-        run: node scripts/preparar-cosme-r2.mjs --limpiar
+        run: |
+          node scripts/preparar-cosme-r2.mjs --limpiar
+          node scripts/preparar-portadas-r2.mjs --limpiar
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
