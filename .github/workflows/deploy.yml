@@ -56,12 +56,15 @@ jobs:
           AWS_REQUEST_CHECKSUM_CALCULATION: when_required
           AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
         run: node scripts/preparar-portadas-r2.mjs
+      - name: Comprobar y preparar el archivo histórico de Cosme
+        run: node scripts/preparar-cosme-historico-r2.mjs
       - name: Generar web
         run: npm run build
       - name: Eliminar duplicados únicamente de la web generada
         run: |
           node scripts/preparar-cosme-r2.mjs --limpiar
           node scripts/preparar-portadas-r2.mjs --limpiar
+          node scripts/preparar-cosme-historico-r2.mjs --limpiar
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
