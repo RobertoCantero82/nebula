@@ -1,4 +1,4 @@
-name: Prueba de subida a R2 (sin publicar)
+name: Prueba de integración automática de Cosme (sin publicar)
 on:
   push:
     branches: [prueba-subida-r2-nebula]
@@ -9,7 +9,7 @@ jobs:
   prueba:
     if: github.ref == 'refs/heads/prueba-subida-r2-nebula'
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
@@ -17,28 +17,20 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Instalar dependencias del repositorio
-        run: npm ci --no-audit --no-fund
-      - name: Optimizar tira de prueba
-        shell: bash
+      - run: npm ci --no-audit --no-fund
+      - name: Simular una nueva tira sin cambiar el repositorio
         run: |
-          set -euo pipefail
+          cp public/imagenes/cosme/2026-12-02.png public/imagenes/cosme/2026-12-27.png
           node --input-type=module <<'JS'
-          import sharp from 'sharp';
-          import { statSync } from 'node:fs';
-          import assert from 'node:assert/strict';
-          const input = 'public/imagenes/cosme/2026-12-02.png';
-          const out = process.env.RUNNER_TEMP + '/cosme-r2-piloto.webp';
-          const original = await sharp(input).metadata();
-          await sharp(input).webp({quality:90}).toFile(out);
-          const nuevo = await sharp(out).metadata();
-          assert.equal(nuevo.width, original.width);
-          assert.equal(nuevo.height, original.height);
-          assert.ok(statSync(out).size < statSync(input).size * 0.9);
-          console.log('Original:', statSync(input).size, 'bytes; WebP:', statSync(out).size, 'bytes; dimensiones: ', nuevo.width, 'x', nuevo.height);
+          import fs from 'node:fs';
+          const p='public/cosme/tiras.json';
+          const a=JSON.parse(fs.readFileSync(p,'utf8'));
+          if(a.some(t=>t.fecha==='2026-12-27')) throw Error('Fecha de prueba ocupada');
+          const nueva={...a.find(t=>t.fecha==='2026-12-02'),fecha:'2026-12-27',imagen:'/imagenes/cosme/2026-12-27.png'};
+          a.push(nueva); fs.writeFileSync(p,JSON.stringify(a,null,2)+'\n');
           JS
-      - name: Subir sin sobrescribir y verificar
-        shell: bash
+          cp public/cosme/tiras.json "$RUNNER_TEMP/fixture.json"
+      - name: Optimizar y subir a la carpeta de pruebas
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
@@ -46,19 +38,36 @@ jobs:
           AWS_EC2_METADATA_DISABLED: 'true'
           AWS_REQUEST_CHECKSUM_CALCULATION: when_required
           AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
-          R2_ENDPOINT: https://f57e8cbef1d557a04141dc09352a13a4.r2.cloudflarestorage.com
         run: |
-          set -euo pipefail
-          test -n "$AWS_ACCESS_KEY_ID" && test -n "$AWS_SECRET_ACCESS_KEY"
-          archivo="$RUNNER_TEMP/cosme-r2-piloto.webp"
-          digest="$(sha256sum "$archivo" | cut -d ' ' -f 1)"
-          key="pruebas/automatizacion-cosme-2026-12-02-$digest.webp"
-          if ! aws s3api put-object --endpoint-url "$R2_ENDPOINT" --bucket nebula-media --key "$key" --body "$archivo" --content-type image/webp --cache-control 'public, max-age=3600' --if-none-match '*' >/dev/null; then
-            aws s3api get-object --endpoint-url "$R2_ENDPOINT" --bucket nebula-media --key "$key" "$RUNNER_TEMP/existente.webp" >/dev/null
-            cmp "$archivo" "$RUNNER_TEMP/existente.webp"
-          fi
-          url="https://media.diarionebula.es/$key"
-          curl --fail --silent --show-error --retry 4 --retry-all-errors --max-time 30 "$url" -o "$RUNNER_TEMP/descargado.webp"
-          cmp "$archivo" "$RUNNER_TEMP/descargado.webp"
-          printf 'Imagen verificada: %s\nSHA256: %s\n' "$url" "$digest"
-          printf 'Imagen verificada: [%s](%s)\n\nSHA256: `%s`\n' "$key" "$url" "$digest" >> "$GITHUB_STEP_SUMMARY"
+          node scripts/preparar-cosme-r2.mjs --prueba
+          cp public/cosme/tiras.json "$RUNNER_TEMP/resultado.json"
+          cp "$RUNNER_TEMP/fixture.json" public/cosme/tiras.json
+          node scripts/preparar-cosme-r2.mjs --prueba
+          cmp public/cosme/tiras.json "$RUNNER_TEMP/resultado.json"
+      - name: Generar web y limpiar solamente salida
+        env:
+          ASTRO_TELEMETRY_DISABLED: '1'
+          PUBLIC_NEBULA_GA_ID: G-H9Q53ZBG42
+          PUBLIC_CLUB_101_ACTIVO: 'true'
+          PUBLIC_CLUB_101_API: https://nebula-club-101.natsurober.workers.dev
+        run: |
+          npm run build
+          node scripts/preparar-cosme-r2.mjs --limpiar --prueba
+          node --input-type=module <<'JS'
+          import fs from 'node:fs'; import assert from 'node:assert/strict';
+          const antes=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/fixture.json'));
+          const despues=JSON.parse(fs.readFileSync('dist/cosme/tiras.json'));
+          const nueva=despues.find(t=>t.fecha==='2026-12-27');
+          assert.ok(nueva.imagen.startsWith('https://media.diarionebula.es/pruebas/integracion-cosme/'));
+          assert.deepEqual(despues.filter(t=>t.fecha!=='2026-12-27'),antes.filter(t=>t.fecha!=='2026-12-27'));
+          for (const t of antes.filter(t=>t.fecha!=='2026-12-27')) assert.ok(fs.existsSync('dist'+t.imagen),t.imagen);
+          assert.ok(fs.existsSync('public/imagenes/cosme/2026-12-27.png'));
+          assert.ok(!fs.existsSync('dist/imagenes/cosme/2026-12-27.png'));
+          for(const pagina of ['dist/index.html','dist/mas-cosme/index.html']) {
+            const html=fs.readFileSync(pagina,'utf8');
+            assert.ok(html.includes(nueva.imagen));
+            assert.ok(!html.includes('/imagenes/cosme/2026-12-27.png'));
+          }
+          console.log('Prueba completa: todos los enlaces históricos conservados, nueva tira remota, original intacto en fuente; sin duplicado en web.');
+          console.log('Tira de prueba:', nueva.imagen);
+          JS
