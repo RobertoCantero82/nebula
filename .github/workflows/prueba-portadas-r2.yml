@@ -30,7 +30,7 @@ jobs:
             const s=fs.readFileSync(antiguo,'utf8').replace(/^fecha: .*$/m,'fecha: 2026-12-26').replace(/^hora: .*$/m,'hora: "09:00"').replaceAll(origen,destino);
             fs.writeFileSync(nuevo,s,{flag:'wx'});
           }
-          copiar('src/content/actualidad/2026-12-24/altman-agencia-ia.md','src/content/actualidad/2026-12-26/portada-piloto-jpg.md','/imagenes/actualidad/altman-agencia-ia.jpg','/imagenes/actualidad/portada-piloto-jpg.jpg');
+          copiar('src/content/actualidad/2026-11-18/neandertal-adn-esquizofrenia.md','src/content/actualidad/2026-12-26/portada-piloto-jpg.md','/imagenes/actualidad/neandertal-adn-esquizofrenia.jpg','/imagenes/actualidad/portada-piloto-jpg.jpg');
           copiar('src/content/articulos/carmenes-planeta-invisible.md','src/content/articulos/portada-piloto-png.md','/imagenes/carmenes-planeta-invisible.png','/imagenes/portada-piloto-png.png');
           // Una noticia nueva que reutiliza una imagen histórica no debe cambiarla.
           const h=fs.readFileSync('src/content/actualidad/2026-12-24/altman-agencia-ia.md','utf8').replace(/^fecha: .*$/m,'fecha: 2026-12-26');
@@ -77,6 +77,7 @@ jobs:
             const md=fs.readFileSync(doc,'utf8'), anterior=fs.readFileSync(process.env.RUNNER_TEMP+'/'+fixture,'utf8');
             const url=md.match(/^imagenPortada: "(https:\/\/media\.diarionebula\.es\/pruebas\/integracion-portadas\/[^"]+)"/m)[1];
             assert.equal(md.replaceAll(url,origen),anterior);
+            if(origen.endsWith('.jpg'))assert.ok(url.endsWith('.webp'),'JPG grande optimizado a WebP');
             const pagina=fs.readFileSync(html,'utf8');
             assert.ok(pagina.includes('property="og:image" content="'+url+'"'));
             assert.ok(pagina.includes('name="twitter:image" content="'+url+'"'));
