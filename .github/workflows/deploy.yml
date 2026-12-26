@@ -31,9 +31,29 @@ jobs:
       PUBLIC_CLUB_101_API: https://nebula-club-101.natsurober.workers.dev
     steps:
       - uses: actions/checkout@v4
-      - uses: withastro/action@v3
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Instalar dependencias
+        run: npm ci --no-audit --no-fund
+      - name: Preparar nuevas tiras de Cosme en R2
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_EC2_METADATA_DISABLED: 'true'
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+        run: node scripts/preparar-cosme-r2.mjs
+      - name: Generar web
+        run: npm run build
+      - name: Eliminar duplicados únicamente de la web generada
+        run: node scripts/preparar-cosme-r2.mjs --limpiar
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
   deploy:
     needs: build
     runs-on: ubuntu-latest
