@@ -1,0 +1,58 @@
+name: Prueba retirada de Cosme histórico (sin publicar)
+on:
+  push:
+    branches: [retirar-cosme-historico-nebula]
+    paths: ['.github/workflows/prueba-retirar-cosme-historico.yml']
+permissions:
+  contents: read
+jobs:
+  prueba:
+    if: github.ref == 'refs/heads/retirar-cosme-historico-nebula'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - name: Validar las 23 redirecciones permanentes y sus destinos
+        run: |
+          cp public/cosme/tiras.json "$RUNNER_TEMP/cosme-antes.json"
+          node scripts/preparar-cosme-historico-r2.mjs
+          node --input-type=module <<'JS'
+          import fs from 'node:fs'; import assert from 'node:assert/strict';
+          const p=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/cosme-historico-plan.json'));
+          assert.equal(p.length,23,'Deben funcionar las 23 redirecciones permanentes');
+          JS
+      - name: Compilar web y comprobar retirada únicamente del sitio generado
+        env:
+          ASTRO_TELEMETRY_DISABLED: '1'
+          PUBLIC_NEBULA_GA_ID: G-H9Q53ZBG42
+          PUBLIC_CLUB_101_ACTIVO: 'true'
+          PUBLIC_CLUB_101_API: https://nebula-club-101.natsurober.workers.dev
+        run: |
+          npm run build
+          node scripts/preparar-cosme-historico-r2.mjs --limpiar
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';import assert from 'node:assert/strict';
+          const {filas}=JSON.parse(fs.readFileSync('scripts/cosme-historico-r2.json'));
+          const antes=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/cosme-antes.json'));
+          const despues=JSON.parse(fs.readFileSync('dist/cosme/tiras.json'));
+          const home=fs.readFileSync('dist/index.html','utf8');
+          const archivo=fs.readFileSync('dist/mas-cosme/index.html','utf8');
+          for(const f of filas){
+             const local=new URL(f.original).pathname;
+             const t=despues.find(t=>t.fecha===f.fecha);
+             assert.equal(t.imagen,f.remota);
+             assert.deepEqual(t.vinetas,antes.find(t=>t.fecha===f.fecha).vinetas);
+             assert.ok(home.includes(f.remota)&&archivo.includes(f.remota));
+             assert.ok(fs.existsSync('public'+local));
+             assert.ok(!fs.existsSync('dist'+local));
+          }
+          assert.ok(fs.existsSync('dist/imagenes/carmenes-planeta-invisible.png'));
+          assert.ok(fs.existsSync('dist/sitemap.xml'));
+          console.log('23 originales intactos en el repositorio, 23 rutas remotas verificadas, páginas y archivo correctos.');
+          JS
