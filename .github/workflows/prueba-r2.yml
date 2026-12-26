@@ -1,0 +1,64 @@
+name: Prueba de subida a R2 (sin publicar)
+on:
+  push:
+    branches: [prueba-subida-r2-nebula]
+    paths: ['.github/workflows/prueba-r2.yml']
+permissions:
+  contents: read
+jobs:
+  prueba:
+    if: github.ref == 'refs/heads/prueba-subida-r2-nebula'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar dependencias del repositorio
+        run: npm ci --no-audit --no-fund
+      - name: Optimizar tira de prueba
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --input-type=module <<'JS'
+          import sharp from 'sharp';
+          import { statSync } from 'node:fs';
+          import assert from 'node:assert/strict';
+          const input = 'public/imagenes/cosme/2026-12-02.png';
+          const out = process.env.RUNNER_TEMP + '/cosme-r2-piloto.webp';
+          const original = await sharp(input).metadata();
+          await sharp(input).webp({quality:90}).toFile(out);
+          const nuevo = await sharp(out).metadata();
+          assert.equal(nuevo.width, original.width);
+          assert.equal(nuevo.height, original.height);
+          assert.ok(statSync(out).size < statSync(input).size * 0.9);
+          console.log('Original:', statSync(input).size, 'bytes; WebP:', statSync(out).size, 'bytes; dimensiones: ', nuevo.width, 'x', nuevo.height);
+          JS
+      - name: Subir sin sobrescribir y verificar
+        shell: bash
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_EC2_METADATA_DISABLED: 'true'
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+          R2_ENDPOINT: https://f57e8cbef1d557a04141dc09352a13a4.r2.cloudflarestorage.com
+        run: |
+          set -euo pipefail
+          test -n "$AWS_ACCESS_KEY_ID" && test -n "$AWS_SECRET_ACCESS_KEY"
+          archivo="$RUNNER_TEMP/cosme-r2-piloto.webp"
+          digest="$(sha256sum "$archivo" | cut -d ' ' -f 1)"
+          key="pruebas/automatizacion-cosme-2026-12-02-$digest.webp"
+          if ! aws s3api put-object --endpoint-url "$R2_ENDPOINT" --bucket nebula-media --key "$key" --body "$archivo" --content-type image/webp --cache-control 'public, max-age=3600' --if-none-match '*' >/dev/null; then
+            aws s3api get-object --endpoint-url "$R2_ENDPOINT" --bucket nebula-media --key "$key" "$RUNNER_TEMP/existente.webp" >/dev/null
+            cmp "$archivo" "$RUNNER_TEMP/existente.webp"
+          fi
+          url="https://media.diarionebula.es/$key"
+          curl --fail --silent --show-error --retry 4 --retry-all-errors --max-time 30 "$url" -o "$RUNNER_TEMP/descargado.webp"
+          cmp "$archivo" "$RUNNER_TEMP/descargado.webp"
+          printf 'Imagen verificada: %s\nSHA256: %s\n' "$url" "$digest"
+          printf 'Imagen verificada: [%s](%s)\n\nSHA256: `%s`\n' "$key" "$url" "$digest" >> "$GITHUB_STEP_SUMMARY"
