@@ -1,0 +1,79 @@
+name: Migración de Cosme histórico (solo copias R2)
+on:
+  push:
+    branches: [migrar-cosme-historico-nebula]
+    paths: ['.github/workflows/migrar-cosme-historico.yml']
+permissions:
+  contents: read
+jobs:
+  copiar:
+    if: github.ref == 'refs/heads/migrar-cosme-historico-nebula'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - name: Preparar copia del optimizador probado para las 23 tiras antiguas
+        run: |
+          cp public/cosme/tiras.json "$RUNNER_TEMP/cosme-antes.json"
+          node --input-type=module <<'JS'
+          import fs from 'node:fs'; import assert from 'node:assert/strict';
+          const a=JSON.parse(fs.readFileSync('public/cosme/tiras.json'));
+          assert.equal(a.length,23);
+          assert.ok(a.every(t=>t.fecha<='2026-12-24'&&t.imagen==='/imagenes/cosme/'+t.fecha+'.png'));
+          const p='scripts/preparar-cosme-r2.mjs';
+          let s=fs.readFileSync(p,'utf8');
+          assert.ok(s.includes("const corte = '2026-12-26'")&&s.includes(": 'cosme/';"));
+          s=s.replace("const corte = '2026-12-26'","const corte = '2026-01-01'").replace(": 'cosme/';",": 'historico/cosme/';");
+          fs.writeFileSync('scripts/copiar-cosme-historico-temporal.mjs',s);
+          JS
+      - name: Optimizar a WebP calidad 90, subir sin sobrescribir y verificar cada copia
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_EC2_METADATA_DISABLED: 'true'
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+        run: node scripts/copiar-cosme-historico-temporal.mjs
+      - name: Generar inventario de las 23 copias y tabla de enlaces
+        run: |
+          mkdir -p "$RUNNER_TEMP/informe-cosme"
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';import assert from 'node:assert/strict';
+          const temp=process.env.RUNNER_TEMP;
+          const antes=JSON.parse(fs.readFileSync(temp+'/cosme-antes.json'));
+          const despues=JSON.parse(fs.readFileSync('public/cosme/tiras.json'));
+          const filas=[];
+          for (const t of antes) {
+            const n=despues.find(n=>n.fecha===t.fecha);
+            assert.ok(n.imagen.startsWith('https://media.diarionebula.es/historico/cosme/'));
+            assert.deepEqual(t.vinetas,n.vinetas);
+            const bytes=fs.statSync('public'+t.imagen).size;
+            const res=await fetch(n.imagen,{method:'HEAD',signal:AbortSignal.timeout(20000)});
+            assert.ok(res.ok&&res.headers.get('content-type').startsWith('image/'));
+            const optimizada=Number(res.headers.get('content-length'));
+            assert.ok(optimizada>0&&optimizada<=bytes);
+            filas.push({fecha:t.fecha,original:'https://diarionebula.es'+t.imagen,remota:n.imagen,bytes,optimizada,ancho:n.ancho,alto:n.alto});
+          }
+          assert.equal(filas.length,23);
+          const suma=filas.reduce((a,f)=>[a[0]+f.bytes,a[1]+f.optimizada],[0,0]);
+          const carpeta=temp+'/informe-cosme/';
+          fs.writeFileSync(carpeta+'migracion-cosme.json',JSON.stringify({filas,suma},null,2));
+          fs.writeFileSync(carpeta+'tiras-cosme-optimizadas.json',JSON.stringify(despues,null,2)+'\n');
+          fs.writeFileSync(carpeta+'redirects-cosme-prueba.csv',filas.map(f=>f.original.replace('https://','')+','+f.remota+',302').join('\n')+'\n');
+          fs.writeFileSync(carpeta+'redirects-cosme-definitivos.csv',filas.map(f=>f.original.replace('https://','')+','+f.remota+',301').join('\n')+'\n');
+          console.log('INVENTARIO_JSON '+JSON.stringify({filas,suma}));
+          console.log('23 copias verificadas; original total:',suma[0],'bytes, optimizado:',suma[1],'bytes.');
+          console.log('No se ha cambiado ni eliminado ningún archivo del sitio publicado.');
+          JS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: inventario-cosme-historico
+          path: ${{ runner.temp }}/informe-cosme/
+          retention-days: 30
