@@ -1,0 +1,93 @@
+name: Prueba de portadas R2 (sin publicar)
+on:
+  push:
+    branches: [prueba-portadas-r2-nebula]
+    paths: ['.github/workflows/prueba-portadas-r2.yml']
+permissions:
+  contents: read
+jobs:
+  prueba:
+    if: github.ref == 'refs/heads/prueba-portadas-r2-nebula'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - name: Simular dos portadas nuevas sin tocar producción
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          const p='scripts/portadas-historicas.json';
+          const baseline=JSON.parse(fs.readFileSync(p));baseline.corte='2026-12-25';fs.writeFileSync(p,JSON.stringify(baseline));
+          fs.mkdirSync('src/content/actualidad/2026-12-26',{recursive:true});
+          function copiar(antiguo,nuevo,origen,destino) {
+            fs.copyFileSync('public'+origen,'public'+destino,fs.constants.COPYFILE_EXCL);
+            const s=fs.readFileSync(antiguo,'utf8').replace(/^fecha: .*$/m,'fecha: 2026-12-26').replace(/^hora: .*$/m,'hora: "09:00"').replaceAll(origen,destino);
+            fs.writeFileSync(nuevo,s,{flag:'wx'});
+          }
+          copiar('src/content/actualidad/2026-12-18/neandertales-les-pradelles.md','src/content/actualidad/2026-12-26/portada-piloto-jpg.md','/imagenes/actualidad/neandertales-les-pradelles.jpg','/imagenes/actualidad/portada-piloto-jpg.jpg');
+          copiar('src/content/articulos/carmenes-planeta-invisible.md','src/content/articulos/portada-piloto-png.md','/imagenes/carmenes-planeta-invisible.png','/imagenes/portada-piloto-png.png');
+          // Una noticia nueva que reutiliza una imagen histórica no debe cambiarla.
+          const h=fs.readFileSync('src/content/actualidad/2026-12-24/altman-agencia-ia.md','utf8').replace(/^fecha: .*$/m,'fecha: 2026-12-26');
+          fs.writeFileSync('src/content/actualidad/2026-12-26/portada-piloto-historica.md',h,{flag:'wx'});
+          JS
+          cp src/content/actualidad/2026-12-26/portada-piloto-jpg.md "$RUNNER_TEMP/fixture-jpg.md"
+          cp src/content/articulos/portada-piloto-png.md "$RUNNER_TEMP/fixture-png.md"
+          cp src/content/actualidad/2026-12-26/portada-piloto-historica.md "$RUNNER_TEMP/historica.md"
+      - name: Optimizar y subir; repetir para probar reutilización
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_EC2_METADATA_DISABLED: 'true'
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+        run: |
+          node scripts/preparar-portadas-r2.mjs --prueba
+          cp src/content/actualidad/2026-12-26/portada-piloto-jpg.md "$RUNNER_TEMP/resultado-jpg.md"
+          cp src/content/articulos/portada-piloto-png.md "$RUNNER_TEMP/resultado-png.md"
+          cp "$RUNNER_TEMP/fixture-jpg.md" src/content/actualidad/2026-12-26/portada-piloto-jpg.md
+          cp "$RUNNER_TEMP/fixture-png.md" src/content/articulos/portada-piloto-png.md
+          node scripts/preparar-portadas-r2.mjs --prueba
+          cmp src/content/actualidad/2026-12-26/portada-piloto-jpg.md "$RUNNER_TEMP/resultado-jpg.md"
+          cmp src/content/articulos/portada-piloto-png.md "$RUNNER_TEMP/resultado-png.md"
+          cmp src/content/actualidad/2026-12-26/portada-piloto-historica.md "$RUNNER_TEMP/historica.md"
+      - name: Compilar y comprobar enlaces SEO
+        env:
+          ASTRO_TELEMETRY_DISABLED: '1'
+          PUBLIC_NEBULA_GA_ID: G-H9Q53ZBG42
+          PUBLIC_CLUB_101_ACTIVO: 'true'
+          PUBLIC_CLUB_101_API: https://nebula-club-101.natsurober.workers.dev
+        run: |
+          npm run build
+          node scripts/preparar-portadas-r2.mjs --limpiar --prueba
+          node --input-type=module <<'JS'
+          import fs from 'node:fs'; import assert from 'node:assert/strict';
+          const baseline=JSON.parse(fs.readFileSync('scripts/portadas-historicas.json'));
+          for(const ruta of baseline.rutas)assert.ok(fs.existsSync('dist'+ruta),ruta);
+          for(const [doc,html,origen,fixture] of [
+            ['src/content/actualidad/2026-12-26/portada-piloto-jpg.md','dist/actualidad/2026-12-26/portada-piloto-jpg/index.html','/imagenes/actualidad/portada-piloto-jpg.jpg','fixture-jpg.md'],
+            ['src/content/articulos/portada-piloto-png.md','dist/articulos/portada-piloto-png/index.html','/imagenes/portada-piloto-png.png','fixture-png.md']
+          ]) {
+            const md=fs.readFileSync(doc,'utf8'), anterior=fs.readFileSync(process.env.RUNNER_TEMP+'/'+fixture,'utf8');
+            const url=md.match(/^imagenPortada: "(https:\/\/media\.diarionebula\.es\/pruebas\/integracion-portadas\/[^"]+)"/m)[1];
+            assert.equal(md.replaceAll(url,origen),anterior);
+            if(origen.endsWith('.jpg'))assert.ok(url.endsWith('.webp'),'JPG grande optimizado a WebP');
+            const pagina=fs.readFileSync(html,'utf8');
+            assert.ok(pagina.includes('property="og:image" content="'+url+'"'));
+            assert.ok(pagina.includes('name="twitter:image" content="'+url+'"'));
+            assert.ok(pagina.includes('"image":["'+url+'"]'));
+            assert.ok(pagina.includes('src="'+url+'"'));
+            assert.ok(fs.readFileSync('dist/index.html','utf8').includes(url));
+            assert.ok(fs.existsSync('public'+origen));
+            assert.ok(!fs.existsSync('dist'+origen));
+            console.log('SEO, portada, fuente conservada:',url);
+          }
+          assert.ok(fs.existsSync('dist/imagenes/actualidad/altman-agencia-ia.jpg'));
+          console.log('Verificación completa: 281 imágenes históricas intactas; portadas remotas, Open Graph, X, JSON-LD y originales preservados.');
+          JS
