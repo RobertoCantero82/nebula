@@ -78,7 +78,7 @@ alCargarPagina((escuchar, alSalir) => {
       const modelo = contenedor?.querySelector<HTMLElement>('[data-cosme-fecha]');
       if (!contenedor || !modelo) return;
       for (const tira of tiras) {
-        if (!/^\d{4}-\d{2}-\d{2}$/.test(tira.fecha) || typeof tira.imagen !== 'string' || !(tira.imagen.startsWith('/imagenes/cosme/') || tira.imagen.startsWith('https://media.diarionebula.es/cosme/') || tira.imagen.startsWith('https://media.diarionebula.es/pruebas/integracion-cosme/')) || !Array.isArray(tira.vinetas) || tira.vinetas.length !== 3 || !tira.vinetas.every(t => typeof t === 'string') || !(tira.ancho > 0 && tira.alto > 0)) continue;
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(tira.fecha) || typeof tira.imagen !== 'string' || !(tira.imagen.startsWith('/imagenes/cosme/') || tira.imagen.startsWith('https://media.diarionebula.es/cosme/') || tira.imagen.startsWith('https://media.diarionebula.es/historico/cosme/') || tira.imagen.startsWith('https://media.diarionebula.es/pruebas/integracion-cosme/')) || !Array.isArray(tira.vinetas) || tira.vinetas.length !== 3 || !tira.vinetas.every(t => typeof t === 'string') || !(tira.ancho > 0 && tira.alto > 0)) continue;
         if (tira.hora !== undefined && !/^([01]\d|2[0-3]):[0-5]\d$/.test(tira.hora)) continue;
         let instante: number;
         try { instante = fechaPublicacion({ fecha: new Date(`${tira.fecha}T00:00:00Z`), hora: tira.hora || '00:00' }).getTime(); } catch { continue; }
