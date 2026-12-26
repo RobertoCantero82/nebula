@@ -76,7 +76,7 @@ async function preparar() {
     if(!meta.width||!meta.height||meta.pages>1) {console.log('Conservo original especial:',original);continue;}
     const ext=extname(original).toLowerCase();
     const fuente=sha(bytes);
-    const receta=ext==='.png'?'lossless-v1':ext==='.webp'?'original-v1':'q90-v1';
+    const receta=ext==='.png'?'lossless-v2':ext==='.webp'?'original-v1':'q90-v2';
     const slug=original.split('/').pop().replace(/\.[^.]+$/,'');
     const base=prefijo+slug+'-'+receta+'-'+fuente;
     const posibles=[...new Set([base+'.webp',base+ext])];
@@ -85,7 +85,7 @@ async function preparar() {
       let optimizada=bytes, formato=ext;
       // PNG: conservar cada pixel de gráficos y capturas. JPG: calidad 90, nunca redimensionar.
       if(bytes.length>200000 && meta.width>=1200 && (!meta.orientation||meta.orientation===1) && ext!=='.webp') {
-        const candidato = await sharp(bytes).webp(ext==='.png'?{lossless:true}:{quality:90}).toBuffer();
+        const candidato = await sharp(bytes).keepMetadata().webp(ext==='.png'?{lossless:true}:{quality:90}).toBuffer();
         let valido=candidato.length<bytes.length;
         const salida=await sharp(candidato).metadata();
         valido=valido&&salida.width===meta.width&&salida.height===meta.height;
