@@ -30,7 +30,7 @@ jobs:
             const s=fs.readFileSync(antiguo,'utf8').replace(/^fecha: .*$/m,'fecha: 2026-12-26').replace(/^hora: .*$/m,'hora: "09:00"').replaceAll(origen,destino);
             fs.writeFileSync(nuevo,s,{flag:'wx'});
           }
-          copiar('src/content/actualidad/2026-11-18/neandertal-adn-esquizofrenia.md','src/content/actualidad/2026-12-26/portada-piloto-jpg.md','/imagenes/actualidad/neandertal-adn-esquizofrenia.jpg','/imagenes/actualidad/portada-piloto-jpg.jpg');
+          copiar('src/content/actualidad/2026-12-18/neandertales-les-pradelles.md','src/content/actualidad/2026-12-26/portada-piloto-jpg.md','/imagenes/actualidad/neandertales-les-pradelles.jpg','/imagenes/actualidad/portada-piloto-jpg.jpg');
           copiar('src/content/articulos/carmenes-planeta-invisible.md','src/content/articulos/portada-piloto-png.md','/imagenes/carmenes-planeta-invisible.png','/imagenes/portada-piloto-png.png');
           // Una noticia nueva que reutiliza una imagen histórica no debe cambiarla.
           const h=fs.readFileSync('src/content/actualidad/2026-12-24/altman-agencia-ia.md','utf8').replace(/^fecha: .*$/m,'fecha: 2026-12-26');
