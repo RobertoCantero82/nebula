@@ -1,0 +1,3 @@
+#!/bin/sh
+# Solo comprobaciones; nunca sube imágenes ni crea commits.
+node scripts/verificar-media-local.mjs --staged

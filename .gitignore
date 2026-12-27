@@ -32,3 +32,6 @@ club-101/.dry-run/
 
 # copiales locales de cosme
 copias_cosme/
+
+# Imágenes de trabajo pendientes de enviarse a Cloudflare (nunca Git)
+.media-local/

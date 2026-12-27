@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { join, resolve, extname } from 'node:path';
 import sharp from 'sharp';
+import { fechaEditorial } from './fecha-editorial.mjs';
 
 const { corte, rutas } = JSON.parse(await readFile(new URL('./portadas-historicas.json', import.meta.url), 'utf8'));
 const historicas = new Set(rutas);
@@ -40,7 +41,6 @@ const rutaValida = p => /^\/imagenes\/(?:[a-zA-Z0-9_-]+\/)*[a-zA-Z0-9][a-zA-Z0-9
   && !p.startsWith('/imagenes/cosme/') && !historicas.has(p);
 const frontera = /^---\r?\n([\s\S]*?)\r?\n---(?=\r?\n|$)/;
 const campo = /^((?:imagenPortada|imagenApertura):[ \t]*)(["']?)(\/imagenes\/[a-zA-Z0-9_./-]+\.(?:png|jpe?g|webp))\2([ \t]*(?:#.*)?)$/gmi;
-const fecha = /^fecha:[ \t]*["']?(\d{4}-\d{2}-\d{2})["']?[ \t]*(?:#.*)?$/m;
 async function archivos(dir) {
   const salida=[];
   for(const d of await readdir(dir,{withFileTypes:true})) {
@@ -57,7 +57,7 @@ async function preparar() {
     for (const f of (await archivos(root)).filter(f=>f.endsWith('.md'))) {
       const texto=await readFile(f,'utf8');
       const front=texto.match(frontera);
-      if(!front || !(front[1].match(fecha)?.[1]>corte)) continue;
+      if(!front || !(fechaEditorial(front[1])>corte)) continue;
       const rutas=[...front[1].matchAll(campo)].map(m=>m[3]).filter(rutaValida);
       if(!rutas.length) continue;
       trabajos.push({f,texto,front});
