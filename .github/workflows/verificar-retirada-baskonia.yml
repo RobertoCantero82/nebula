@@ -1,0 +1,56 @@
+name: Verificar retirada completa de Baskonia sin publicar
+on:
+  push:
+    branches: [retirar-baskonia-r2-nebula]
+    paths: ['.github/workflows/verificar-retirada-baskonia.yml']
+permissions:
+  contents: read
+jobs:
+  ensayo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - name: Comprobar destino y redirecciones públicas
+        run: |
+          set -euo pipefail
+          url='https://media.diarionebula.es/historico/portadas/baskonia-historia-portada-original-v1-f5401605618240903b25c42b962974cb1ccfe6878c1271e655c9e3381f6672b1.webp'
+          for e in png webp; do
+            test ! -f "public/imagenes/baskonia_historia_portada.$e"
+            salida=$(curl -sSI --max-time 15 -o /dev/null -w '%{http_code} %{redirect_url}' "https://diarionebula.es/imagenes/baskonia_historia_portada.$e")
+            test "$salida" = "302 $url" || test "$salida" = "301 $url"
+          done
+          curl -fsSL --max-time 20 "$url" -o "$RUNNER_TEMP/portada.webp"
+          echo "f5401605618240903b25c42b962974cb1ccfe6878c1271e655c9e3381f6672b1  $RUNNER_TEMP/portada.webp" | sha256sum -c
+      - name: Generar web sin publicar
+        run: |
+          node scripts/preparar-cosme-historico-r2.mjs
+          npm run build
+          node scripts/preparar-cosme-historico-r2.mjs --limpiar
+      - name: Verificar todas las referencias generadas y tarjetas sociales
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          d=Path('dist')
+          old=['baskonia_historia_portada.png','baskonia_historia_portada.webp']
+          url='https://media.diarionebula.es/historico/portadas/baskonia-historia-portada-original-v1-f5401605618240903b25c42b962974cb1ccfe6878c1271e655c9e3381f6672b1.webp'
+          assert all(not (d/'imagenes'/n).exists() for n in old)
+          refs=[]
+          for p in d.rglob('*'):
+              if p.is_file() and p.suffix.lower() in {'.html','.xml','.json','.js','.css','.txt','.svg','.webmanifest','.md','.mjs'}:
+                  data=p.read_bytes()
+                  if any(n.encode() in data for n in old): refs.append(str(p))
+          assert not refs, refs
+          article=(d/'articulos/baskonia-gigante-euroliga/index.html').read_text()
+          for kind in ('og:image','twitter:image'):
+              assert re.search(r'<meta[^>]+(?:property|name)="'+kind+r'"[^>]+content="'+re.escape(url)+r'"',article), kind
+          assert url in article
+          assert 'https://diarionebula.es/articulos/baskonia-gigante-euroliga/' in article
+          print('VERIFICADO: dos archivos ausentes, cero referencias antiguas, portada remota y tarjetas sociales correctas. Páginas:',len(list(d.rglob('*.html'))))
+          PY
