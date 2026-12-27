@@ -1,5 +1,5 @@
 ﻿$ErrorActionPreference = 'Stop'
-$folder = Join-Path $env:LOCALAPPDATA 'Nebula'
+$folder = Join-Path $env:USERPROFILE 'AppData\Local\Nebula'
 $path = Join-Path $folder 'R2-Credencial.xml'
 if (Test-Path -LiteralPath $path) {
     Write-Host 'Ya existe una credencial local. No se ha sobrescrito.'
