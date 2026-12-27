@@ -1,0 +1,32 @@
+name: Compresión calidad 90 de 70 portadas revisadas
+on:
+  push:
+    branches: [migrar-todas-portadas-nebula]
+    paths: ['.github/workflows/portadas-q90.yml']
+permissions:
+  contents: read
+jobs:
+  optimizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - name: Comprimir sin redimensionar y comprobar destino
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_EC2_METADATA_DISABLED: 'true'
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+        run: node scripts/prueba-portadas-q90.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Nebula-mapa-portadas-q90
+          path: ${{ runner.temp }}/nebula-q90/q90-mapa.json
+          retention-days: 30
