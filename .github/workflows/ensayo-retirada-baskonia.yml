@@ -1,0 +1,63 @@
+name: Ensayo seguro de retirada de portada Baskonia
+on:
+  push:
+    branches: [prueba-retirada-baskonia-27dic]
+    paths: ['.github/workflows/ensayo-retirada-baskonia.yml']
+permissions:
+  contents: read
+jobs:
+  ensayo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar dependencias
+        run: npm ci --no-audit --no-fund
+      - name: Comprobar respaldo y retirar PNG en copia temporal
+        run: |
+          set -euo pipefail
+          original=public/imagenes/baskonia_historia_portada.png
+          optimizada=public/imagenes/baskonia_historia_portada.webp
+          echo "56109860b69c1ef5ba49c66ca47efc8a0bb9f0c7355df03340ed6d44960cbc17  $original" | sha256sum -c
+          echo "f5401605618240903b25c42b962974cb1ccfe6878c1271e655c9e3381f6672b1  $optimizada" | sha256sum -c
+          cp "$original" "$RUNNER_TEMP/baskonia-original.png"
+          rm -- "$original"
+          test ! -f "$original"
+          git grep -n -F 'baskonia_historia_portada.png' -- ':!scripts/portadas-historicas.json' ':!.github/workflows/ensayo-retirada-baskonia.yml' || true
+      - name: Preparar Cosme histórico y generar web sin publicar
+        run: |
+          node scripts/preparar-cosme-historico-r2.mjs
+          npm run build
+          node scripts/preparar-cosme-historico-r2.mjs --limpiar
+      - name: Verificar todos los archivos generados, artículo y metadatos
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re,hashlib
+          d=Path('dist')
+          old='baskonia_historia_portada.png'
+          new='baskonia_historia_portada.webp'
+          assert not (d/'imagenes'/old).exists()
+          assert hashlib.sha256((d/'imagenes'/new).read_bytes()).hexdigest()=='f5401605618240903b25c42b962974cb1ccfe6878c1271e655c9e3381f6672b1'
+          refs=[]
+          for p in d.rglob('*'):
+              if p.is_file() and p.suffix.lower() in {'.html','.xml','.json','.js','.css','.txt','.svg','.webmanifest','.md','.mjs'}:
+                  if old.encode() in p.read_bytes(): refs.append(str(p))
+          assert not refs, refs
+          article=(d/'articulos/baskonia-gigante-euroliga/index.html').read_text()
+          for kind in ('og:image','twitter:image'):
+              assert re.search(r'<meta[^>]+(?:property|name)="'+kind+r'"[^>]+content="https://diarionebula.es/imagenes/'+new+r'"',article), kind
+          assert new in article
+          assert len(list(d.rglob('*.html')))>=250
+          print('VERIFICADO: PNG ausente; ninguna referencia del sitio generado; WebP y tarjetas sociales correctos; páginas:',len(list(d.rglob('*.html'))))
+          PY
+      - name: Ensayo de restauración
+        run: |
+          cp "$RUNNER_TEMP/baskonia-original.png" public/imagenes/baskonia_historia_portada.png
+          echo "56109860b69c1ef5ba49c66ca47efc8a0bb9f0c7355df03340ed6d44960cbc17  public/imagenes/baskonia_historia_portada.png" | sha256sum -c
+          test -z "$(git status --porcelain -- public/imagenes/baskonia_historia_portada.png)"
+          echo "VERIFICADO: restauración exacta del original. Sin publicación ni cambios en main."
