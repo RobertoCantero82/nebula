@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "analisis/edad-adn/edad-adn-reproducible.zip",
+      "sha256": "9972e75e887c8b6da7f9d6731f3910187bb762068f43c3f73d245e89bcab6c5b",
+      "bytes": 55962064,
+      "mime": "application/zip",
+      "old": "https://diarionebula.es/analisis/edad-adn/edad-adn-reproducible.zip",
+      "url": "https://media.diarionebula.es/analisis/edad-adn/9972e75e887c8b6da7f9d6731f3910187bb762068f43c3f73d245e89bcab6c5b/edad-adn-reproducible.zip"
+    },
+    {
+      "path": "analisis/edad-adn/data/metilacion_candidatos.npz",
+      "sha256": "00749cfc1fa5423e5fafcd82c00eca1cb3751531ca62c902cfb664cfda2717e4",
+      "bytes": 55837826,
+      "mime": "application/octet-stream",
+      "old": "https://diarionebula.es/analisis/edad-adn/data/metilacion_candidatos.npz",
+      "url": "https://media.diarionebula.es/analisis/edad-adn/data/00749cfc1fa5423e5fafcd82c00eca1cb3751531ca62c902cfb664cfda2717e4/metilacion_candidatos.npz"
+    }
+  ]
+}

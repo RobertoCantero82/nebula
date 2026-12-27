@@ -18,9 +18,11 @@ Quiero predecir edad cronológica en personas reservadas y comprobar si los erro
 
 ## Reproducción desde la copia pública
 
-1. Descargo esta carpeta completa, conservando `data/` y `resultados/`.
+1. Descargo el [paquete reproducible completo](https://media.diarionebula.es/analisis/edad-adn/9972e75e887c8b6da7f9d6731f3910187bb762068f43c3f73d245e89bcab6c5b/edad-adn-reproducible.zip) y lo descomprimo, conservando `data/` y `resultados/`. El ZIP contiene todos los archivos originales, incluida la matriz.
 2. Instalo Python 3.12 y las dependencias de `requirements.txt`: `python -m pip install -r requirements.txt`.
 3. Abro `edad_adn.ipynb` en Jupyter y ejecuto todas las celdas desde esta carpeta.
+
+Si trabajo directamente con una copia del repositorio en lugar del ZIP, descargo la [matriz original](https://media.diarionebula.es/analisis/edad-adn/data/00749cfc1fa5423e5fafcd82c00eca1cb3751531ca62c902cfb664cfda2717e4/metilacion_candidatos.npz) en `data/metilacion_candidatos.npz` antes de ejecutar el cuaderno. La huella SHA-256 de la matriz es `00749cfc1fa5423e5fafcd82c00eca1cb3751531ca62c902cfb664cfda2717e4`. No es necesario reconstruir los datos ni descargarlos por separado si uso el ZIP.
 
 El cuaderno llama a `modelo.py`, repite las particiones, la selección completa de marcas y el entrenamiento. No necesita conectarse a la red para modelar. Los tiempos de ajuste pueden variar; pequeñas diferencias numéricas entre sistemas son posibles.
 
