@@ -84,7 +84,7 @@ También conviene entender la fuente. Horizons no ofrece aquí una medición ind
 
 **La Voyager sigue su camino mientras la Tierra continúa el suyo**. Para entender si algo se aleja, incluso a semejante distancia, hace falta completar la pregunta: ¿de quién?
 
-Puedes revisar el **[notebook reproducible](/analisis/voyager-acercamiento/analisis_voyager_acercamiento.ipynb)** y la **[tabla diaria de comparación](/analisis/voyager-acercamiento/datos/comparacion_diaria.csv)**.
+Puedes revisar el **[notebook reproducible](/analisis/voyager-acercamiento/analisis_voyager_acercamiento.ipynb)** y la **[tabla diaria de comparación](https://media.diarionebula.es/analisis/voyager-acercamiento/datos/1ba34c28bab6330afc7bca8474fc6367974b46557e80f3b7a87aa9d55d96183a/comparacion_diaria.csv)**.
 
 Fuentes: [Horizons y su documentación](https://ssd.jpl.nasa.gov/horizons/manual.html), [API de Horizons](https://ssd-api.jpl.nasa.gov/doc/horizons.html), [NASA: el hito de un día luz](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/), [estado de las Voyager](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) y [noticia de partida de Live Science](https://www.livescience.com/space/space-exploration/out-there-moving-into-the-unknown-as-voyager-1-reaches-one-light-day-from-earth-scientists-reflect-on-its-past-and-its-future).
 

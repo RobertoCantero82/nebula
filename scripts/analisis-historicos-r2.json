@@ -16,6 +16,78 @@
       "mime": "application/octet-stream",
       "old": "https://diarionebula.es/analisis/edad-adn/data/metilacion_candidatos.npz",
       "url": "https://media.diarionebula.es/analisis/edad-adn/data/00749cfc1fa5423e5fafcd82c00eca1cb3751531ca62c902cfb664cfda2717e4/metilacion_candidatos.npz"
+    },
+    {
+      "path": "analisis/colegios-oscuridad-horario-verano/municipios_poblacion_5_17.csv",
+      "old": "https://diarionebula.es/analisis/colegios-oscuridad-horario-verano/municipios_poblacion_5_17.csv",
+      "url": "https://media.diarionebula.es/analisis/colegios-oscuridad-horario-verano/dd6430a02c8fd028d046222d3eda367c79e8babddff1b68adad9be4f29b48324/municipios_poblacion_5_17.csv",
+      "sha256": "dd6430a02c8fd028d046222d3eda367c79e8babddff1b68adad9be4f29b48324",
+      "bytes": 764908,
+      "mime": "text/csv"
+    },
+    {
+      "path": "analisis/colegios-oscuridad-horario-verano/resultados_municipios.csv",
+      "old": "https://diarionebula.es/analisis/colegios-oscuridad-horario-verano/resultados_municipios.csv",
+      "url": "https://media.diarionebula.es/analisis/colegios-oscuridad-horario-verano/ae470d80d9090bbe0a82e09cd884c0e7bc02804e1b3bb768839a9efbfd3ae6b5/resultados_municipios.csv",
+      "sha256": "ae470d80d9090bbe0a82e09cd884c0e7bc02804e1b3bb768839a9efbfd3ae6b5",
+      "bytes": 7493354,
+      "mime": "text/csv"
+    },
+    {
+      "path": "analisis/voyager-acercamiento/datos/comparacion_diaria.csv",
+      "old": "https://diarionebula.es/analisis/voyager-acercamiento/datos/comparacion_diaria.csv",
+      "url": "https://media.diarionebula.es/analisis/voyager-acercamiento/datos/1ba34c28bab6330afc7bca8474fc6367974b46557e80f3b7a87aa9d55d96183a/comparacion_diaria.csv",
+      "sha256": "1ba34c28bab6330afc7bca8474fc6367974b46557e80f3b7a87aa9d55d96183a",
+      "bytes": 2130694,
+      "mime": "text/csv"
+    },
+    {
+      "path": "analisis/voyager-acercamiento/datos/voyager_sol_diario.csv",
+      "old": "https://diarionebula.es/analisis/voyager-acercamiento/datos/voyager_sol_diario.csv",
+      "url": "https://media.diarionebula.es/analisis/voyager-acercamiento/datos/543017733f3fd594c75a717e0790a73de55ce6f03cd1db6813275f8584dfe030/voyager_sol_diario.csv",
+      "sha256": "543017733f3fd594c75a717e0790a73de55ce6f03cd1db6813275f8584dfe030",
+      "bytes": 3699798,
+      "mime": "text/csv"
+    },
+    {
+      "path": "analisis/voyager-acercamiento/datos/voyager_tierra_2026_horario.csv",
+      "old": "https://diarionebula.es/analisis/voyager-acercamiento/datos/voyager_tierra_2026_horario.csv",
+      "url": "https://media.diarionebula.es/analisis/voyager-acercamiento/datos/de7bca950e06ed894f1d6d33cfdb37fb0c5d6047d0d590a1de5101540a0d8607/voyager_tierra_2026_horario.csv",
+      "sha256": "de7bca950e06ed894f1d6d33cfdb37fb0c5d6047d0d590a1de5101540a0d8607",
+      "bytes": 1652916,
+      "mime": "text/csv"
+    },
+    {
+      "path": "analisis/voyager-acercamiento/datos/voyager_tierra_diario.csv",
+      "old": "https://diarionebula.es/analisis/voyager-acercamiento/datos/voyager_tierra_diario.csv",
+      "url": "https://media.diarionebula.es/analisis/voyager-acercamiento/datos/f10be50f74d290ca90c56758a8c45079155298f077505f9f33a943286a85be43/voyager_tierra_diario.csv",
+      "sha256": "f10be50f74d290ca90c56758a8c45079155298f077505f9f33a943286a85be43",
+      "bytes": 3691687,
+      "mime": "text/csv"
+    },
+    {
+      "path": "analisis/voyager-acercamiento/fuentes/horizons_sol.json",
+      "old": "https://diarionebula.es/analisis/voyager-acercamiento/fuentes/horizons_sol.json",
+      "url": "https://media.diarionebula.es/analisis/voyager-acercamiento/fuentes/052a653aeeb990451f760b586fa712bcda26ca82fe294fc432a1550f6a206022/horizons_sol.json",
+      "sha256": "052a653aeeb990451f760b586fa712bcda26ca82fe294fc432a1550f6a206022",
+      "bytes": 6208307,
+      "mime": "application/json"
+    },
+    {
+      "path": "analisis/voyager-acercamiento/fuentes/horizons_tierra_2026_horario.json",
+      "old": "https://diarionebula.es/analisis/voyager-acercamiento/fuentes/horizons_tierra_2026_horario.json",
+      "url": "https://media.diarionebula.es/analisis/voyager-acercamiento/fuentes/0e12f3821a618a2ad29c478c3982aa73ae57ce20a333fda5c6a5848f757f5fd6/horizons_tierra_2026_horario.json",
+      "sha256": "0e12f3821a618a2ad29c478c3982aa73ae57ce20a333fda5c6a5848f757f5fd6",
+      "bytes": 2650665,
+      "mime": "application/json"
+    },
+    {
+      "path": "analisis/voyager-acercamiento/fuentes/horizons_tierra.json",
+      "old": "https://diarionebula.es/analisis/voyager-acercamiento/fuentes/horizons_tierra.json",
+      "url": "https://media.diarionebula.es/analisis/voyager-acercamiento/fuentes/7f5c2c48d7e17ae7469ddf86affd896ea53fb064c03c0e840b10111b7023ad80/horizons_tierra.json",
+      "sha256": "7f5c2c48d7e17ae7469ddf86affd896ea53fb064c03c0e840b10111b7023ad80",
+      "bytes": 6208307,
+      "mime": "application/json"
     }
   ]
 }
