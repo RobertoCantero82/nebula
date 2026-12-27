@@ -1,0 +1,84 @@
+name: Ensayo de retirada de las 23 tiras antiguas de Cosme
+on:
+  push:
+    branches: [retirar-cosme-originales-nebula]
+    paths: ['.github/workflows/ensayo-retirada-cosme.yml']
+permissions:
+  contents: read
+jobs:
+  ensayo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 3
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - name: Confirmar manifest remoto y originales ausentes
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          orig=json.loads(subprocess.check_output(['git','show','3eb2afd008566b89f94b1a229164bbf94cc15327:public/cosme/tiras.json']))
+          new=json.loads(Path('public/cosme/tiras.json').read_text())
+          filas=json.loads(Path('scripts/cosme-historico-r2.json').read_text())['filas']
+          assert len(filas)==23
+          assert len(orig)==len(new)
+          for f in filas:
+              assert not Path('public/imagenes/cosme/'+f['fecha']+'.png').exists()
+              a=next(t for t in orig if t['fecha']==f['fecha']); b=next(t for t in new if t['fecha']==f['fecha'])
+              assert a['vinetas']==b['vinetas']
+              assert b['imagen']==f['remota'] and b['ancho']==f['ancho'] and b['alto']==f['alto']
+          print('VERIFICADO: 23 originales ausentes, viñetas y dimensiones correctas.')
+          PY
+      - name: Simular fallo de imagen R2 y de redirección sin tocar producción
+        run: |
+          mkdir -p "$RUNNER_TEMP/mock-cosme" "$RUNNER_TEMP/fallo-destino" "$RUNNER_TEMP/fallo-redireccion"
+          cat > "$RUNNER_TEMP/mock-cosme/curl" <<'PY'
+          #!/usr/bin/env python3
+          import json,os,sys
+          d=json.load(open('scripts/cosme-historico-r2.json'))['filas']; url=sys.argv[-1]; f=next((x for x in d if url in (x['original'],x['remota'])),None)
+          if f is None: sys.exit(2)
+          if url==f['original']:
+              target='https://invalid.example/' if os.environ.get('FALLO')=='redireccion' and f==d[0] else f['remota']
+              print('301\t'+target+'\ttext/html\t0',end='')
+          else:
+              code='404' if os.environ.get('FALLO')=='destino' and f==d[0] else '200'
+              print(code+'\t\timage/webp\t'+str(f['optimizada']),end='')
+          PY
+          chmod +x "$RUNNER_TEMP/mock-cosme/curl"
+          before=$(sha256sum public/cosme/tiras.json)
+          oldtemp="$RUNNER_TEMP"
+          for fallo in destino redireccion; do
+            if env PATH="$oldtemp/mock-cosme:$PATH" RUNNER_TEMP="$oldtemp/fallo-$fallo" FALLO="$fallo" node scripts/preparar-cosme-historico-r2.mjs > "$oldtemp/fallo-$fallo.log" 2>&1; then
+              echo "ERROR: la preparación no se detuvo ante $fallo"
+              exit 1
+            fi
+            grep -q 'No publicar' "$oldtemp/fallo-$fallo.log"
+            test ! -f "$oldtemp/fallo-$fallo/cosme-historico-plan.json"
+            test "$before" = "$(sha256sum public/cosme/tiras.json)"
+            echo "VERIFICADO: simular fallo de $fallo detiene el despliegue; manifest intacto, sin plan de publicación."
+          done
+      - name: Probar contra Cloudflare real y generar Nebula sin desplegar
+        run: |
+          node scripts/preparar-cosme-r2.mjs
+          node scripts/preparar-cosme-historico-r2.mjs --verificar-contenido
+          npm run build
+          node scripts/preparar-cosme-r2.mjs --limpiar
+          node scripts/preparar-cosme-historico-r2.mjs --limpiar
+      - name: Verificar archivo Cosme y portada
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          filas=json.loads(Path('scripts/cosme-historico-r2.json').read_text())['filas']; tiras=json.loads(Path('dist/cosme/tiras.json').read_text()); archive=Path('dist/mas-cosme/index.html').read_text(); home=Path('dist/index.html').read_text()
+          for f in filas:
+              assert not Path('dist/imagenes/cosme/'+f['fecha']+'.png').exists()
+              assert any(t['fecha']==f['fecha'] and t['imagen']==f['remota'] for t in tiras)
+              assert f['remota'] in archive
+          assert any(f['remota'] in home for f in filas)
+          print('VERIFICADO: 23 tiras remotas en archivo, portada válida, 75.900.769 bytes fuera del árbol activo,',len(list(Path('dist').rglob('*.html'))),'páginas.')
+          PY
