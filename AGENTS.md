@@ -29,7 +29,7 @@ Consult these guides before working on related tasks:
 - El texto debe rondar las 700 palabras, salvo que el encargo indique otra extensión, y usar lenguaje sencillo: frases cortas, tecnicismos explicados y una idea principal fácil de identificar.
 - Hay que separar con claridad hechos observados, previsiones de terceros y afirmaciones de empresas. Las limitaciones del análisis deben quedar visibles.
 - Si el análisis parte de un cuaderno, el artículo debe enlazarlo desde `/nebula/analisis/`. El cuaderno y los datos locales necesarios para reproducirlo deben copiarse a `public/analisis/`.
-- Cada artículo tendrá una portada original en `public/imagenes/`, coherente con las portadas habituales de Nebula y sin texto, logotipos ni marcas de agua. Se declarará mediante `imagenPortada`.
+- Cada artículo tendrá una portada original coherente con las portadas habituales de Nebula y sin texto, logotipos ni marcas de agua. Se optimizará y subirá a Cloudflare R2 antes de añadirse al repositorio; declara la URL pública verificada mediante `imagenPortada`. Sigue el flujo de imágenes descrito abajo.
 - Antes de entregar, ejecutar la compilación del sitio y comprobar que el artículo, la portada y los enlaces locales están incluidos.
 
 ## Criterio visual de Actualidad
@@ -57,3 +57,11 @@ Consult these guides before working on related tasks:
 - Se evitan tecnicismos, abstracciones y formulaciones enrevesadas cuando existe una forma corriente de decir lo mismo. Simplificar el lenguaje no significa perder precisión.
 - Esta norma se aplica también al titular, la descripción, la cifra destacada, su etiqueta y los textos de gráficos e interacciones.
 - La extensión habitual es de 700 a 800 palabras de texto editorial, salvo indicación expresa distinta.
+
+## Publicación de imágenes (Cloudflare R2)
+
+- Todas las nuevas imágenes editoriales, portadas, aperturas, capturas y tiras de Cosme se preparan en `.media-local/` (ignorada por Git) o fuera de la carpeta de Nebula. **No guardar nuevos binarios en `public/imagenes/` ni añadirlos a Git.**
+- Usa `npm run media:subir -- --archivo "<ruta>" --tipo foto|ilustracion|grafico|captura|original --destino portada|cosme|imagen`. Para Cosme incluye `--fecha AAAA-MM-DD`. El programa respalda el original fuera del repositorio, optimiza sin cambiar resolución, comprueba los bytes públicos y devuelve URL, ancho y alto. No se debe declarar una URL hasta verificarla. Mantener JPG/WebP eficientes; fotos e ilustraciones WebP calidad 90, texto/gráficos/capturas sin pérdida.
+- Usa la URL exacta devuelta en `imagenPortada`, `imagenApertura`, las imágenes interiores o `public/cosme/tiras.json` (Cosme también requiere `ancho`, `alto` y viñetas). Respeta créditos, licencias, texto alternativo y la resolución editorial; no copies un enlace de pruebas `pruebas/` a una publicación.
+- Ejecuta `npm run media:verificar` y `npm run build` antes de entregar. Si la credencial o la subida no están disponibles, conserva el original en el respaldo o área de trabajo, indica el impedimento y detén la publicación. No vuelvas al flujo de imágenes pesadas en GitHub. No hagas commit ni push sin autorización.
+- La configuración local de R2 se protege fuera del repositorio y las claves nunca deben escribirse en chat, Markdown o Git. Consulta `docs/publicacion-media.md` para el procedimiento y activación del control local de Git.

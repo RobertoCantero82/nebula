@@ -9,10 +9,18 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "media:subir": "node scripts/subir-media-local.mjs",
+    "media:verificar": "node scripts/verificar-media-local.mjs",
+    "media:configurar": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/configurar-r2-local.ps1",
+    "media:activar-control": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/instalar-control-media.ps1",
+    "media:test": "node --test scripts/media-local.test.mjs"
   },
   "dependencies": {
+    "@aws-sdk/client-s3": "3.1197.0",
     "astro": "^7.3.2",
+    "js-yaml": "4.3.2",
+    "sharp": "0.35.5",
     "ultrahtml": "^1.7.0"
   },
   "allowScripts": {
