@@ -1,0 +1,37 @@
+name: Copiar portada optimizada de Baskonia a R2
+on:
+  push:
+    branches: [prueba-retirada-baskonia-27dic]
+    paths: ['.github/workflows/copiar-baskonia-r2.yml']
+permissions:
+  contents: read
+jobs:
+  copiar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Copiar WebP ya optimizado y verificar sus bytes públicos
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_EC2_METADATA_DISABLED: 'true'
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+        run: |
+          set -euo pipefail
+          origen=public/imagenes/baskonia_historia_portada.webp
+          sha=f5401605618240903b25c42b962974cb1ccfe6878c1271e655c9e3381f6672b1
+          key="historico/portadas/baskonia-historia-portada-original-v1-$sha.webp"
+          destino="https://media.diarionebula.es/$key"
+          endpoint="https://f57e8cbef1d557a04141dc09352a13a4.r2.cloudflarestorage.com"
+          echo "$sha  $origen" | sha256sum -c
+          if ! aws s3api head-object --bucket nebula-media --key "$key" --endpoint-url "$endpoint" >/dev/null 2>&1; then
+            aws s3api put-object --bucket nebula-media --key "$key" --body "$origen" --content-type image/webp --cache-control 'public, max-age=31536000, immutable' --if-none-match '*' --endpoint-url "$endpoint" >/dev/null
+          fi
+          curl -fsSL --retry 3 --max-time 30 "$destino" -o "$RUNNER_TEMP/portada-baskonia.webp"
+          echo "$sha  $RUNNER_TEMP/portada-baskonia.webp" | sha256sum -c
+          cmp "$origen" "$RUNNER_TEMP/portada-baskonia.webp"
+          echo "R2_VERIFICADO $destino $(wc -c < "$origen") bytes"
