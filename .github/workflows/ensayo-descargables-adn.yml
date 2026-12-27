@@ -1,0 +1,28 @@
+name: Ensayo migración descargables ADN
+on:
+  push:
+    branches: [migracion-descargas-adn]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - name: Verificar descargas y contenido
+        run: node scripts/verificar-analisis-r2.mjs --verificar-contenido
+      - run: npm run build
+      - name: Comprobar salida y enlaces del reportaje
+        run: |
+          test ! -f dist/analisis/edad-adn/edad-adn-reproducible.zip
+          test ! -f dist/analisis/edad-adn/data/metilacion_candidatos.npz
+          test -f dist/analisis/edad-adn/edad_adn.ipynb
+          grep -Fq 'https://media.diarionebula.es/analisis/edad-adn/9972e75e887c8b6da7f9d6731f3910187bb762068f43c3f73d245e89bcab6c5b/edad-adn-reproducible.zip' dist/articulos/edad-adn-reloj-epigenetico/index.html
+          grep -Fq 'https://media.diarionebula.es/analisis/edad-adn/data/00749cfc1fa5423e5fafcd82c00eca1cb3751531ca62c902cfb664cfda2717e4/metilacion_candidatos.npz' dist/analisis/edad-adn/README.md
+          du -sh dist/analisis

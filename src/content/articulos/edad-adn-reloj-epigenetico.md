@@ -365,4 +365,4 @@ Comprobar qué significa realmente una cifra también cambió otras historias de
 
 Puedes revisar el [notebook ejecutado](/analisis/edad-adn/edad_adn.ipynb), las [predicciones de prueba](/analisis/edad-adn/resultados/predicciones_prueba.csv) y la [guía con los datos y el código](/analisis/edad-adn/README.md). La fuente original es el [repositorio público GSE40279](/analisis/edad-adn/data/fuentes.json), disponible en [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40279).
 
-También puedes descargar el [paquete reproducible completo (56 MB)](/analisis/edad-adn/edad-adn-reproducible.zip).
+También puedes descargar el [paquete reproducible completo (56 MB)](https://media.diarionebula.es/analisis/edad-adn/9972e75e887c8b6da7f9d6731f3910187bb762068f43c3f73d245e89bcab6c5b/edad-adn-reproducible.zip).

@@ -58,6 +58,8 @@ jobs:
         run: node scripts/preparar-portadas-r2.mjs
       - name: Comprobar y preparar el archivo histórico de Cosme
         run: node scripts/preparar-cosme-historico-r2.mjs
+      - name: Comprobar descargas históricas de análisis en R2
+        run: node scripts/verificar-analisis-r2.mjs
       - name: Generar web
         run: npm run build
       - name: Eliminar duplicados únicamente de la web generada
