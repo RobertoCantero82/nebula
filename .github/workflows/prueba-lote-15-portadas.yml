@@ -1,0 +1,116 @@
+name: Migración de prueba de 15 portadas ya optimizadas
+on:
+  push:
+    branches: [prueba-lote-15-portadas-r2]
+    paths: ['.github/workflows/prueba-lote-15-portadas.yml']
+permissions:
+  contents: read
+jobs:
+  ensayo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - name: Copiar los 15 WebP exactos a Cloudflare y comprobar integridad
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_EC2_METADATA_DISABLED: 'true'
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+        run: |
+          python - <<'PY'
+          import json,os,subprocess,hashlib,concurrent.futures,tempfile
+          from pathlib import Path
+          filas=json.loads(r'''[{"png":"public/imagenes/aves_ruidosas_portada.png","webp":"public/imagenes/aves_ruidosas_portada.webp","png_size":3158623,"webp_size":316962,"png_sha":"fa5bb6ecc9fdac84deac382986012268b6e57fef","webp_sha":"9c313ec03879576d91baa2487268d2e3b4d73a97","png_sha256":"a94debe8a082d37f7f7d62830f74f4dfe1e230ec4961ce1d04562b9593f5fc0a","webp_sha256":"8c39f5fffa5f068234324739baee746321c938f132d37150c77ac68a0fdaf80b","width":1536,"height":1024,"url":"https://media.diarionebula.es/historico/portadas/aves-ruidosas-portada-original-v1-8c39f5fffa5f068234324739baee746321c938f132d37150c77ac68a0fdaf80b.webp"},{"png":"public/imagenes/byd_empleados_portada.png","webp":"public/imagenes/byd_empleados_portada.webp","png_size":2927200,"webp_size":225556,"png_sha":"ed9992ea67a0be4d2d3ca469662b46e33b3f96b9","webp_sha":"8fac541705cfadc10a98d5e415c00f89e9e310ae","png_sha256":"90b6a7dd9fccd64498c9eadc1cb0ec31bdcee1b18ece0ee8816d01f67d85d0a2","webp_sha256":"4de8a362a424ca0dc365885caef1baff8a64f29181070a54427ec4231cb36709","width":1536,"height":1024,"url":"https://media.diarionebula.es/historico/portadas/byd-empleados-portada-original-v1-4de8a362a424ca0dc365885caef1baff8a64f29181070a54427ec4231cb36709.webp"},{"png":"public/imagenes/cuantos_fosiles_dinosaurio_portada.png","webp":"public/imagenes/cuantos_fosiles_dinosaurio_portada.webp","png_size":2385869,"webp_size":89384,"png_sha":"72d5311b988beb07fa183941f1b847b115024f0e","webp_sha":"6da01e6905439d0eb215a524a5750248d026d357","png_sha256":"c09ca3c4b3f67cf861530d249650313340464e5827c1d1c1cc9286bceceedfa2","webp_sha256":"78703de623af8ce1c0cbdb2863d3fabc96a481a450ff6819365734fbbaf702f8","width":1536,"height":1024,"url":"https://media.diarionebula.es/historico/portadas/cuantos-fosiles-dinosaurio-portada-original-v1-78703de623af8ce1c0cbdb2863d3fabc96a481a450ff6819365734fbbaf702f8.webp"},{"png":"public/imagenes/doomsday_mapa_portada.png","webp":"public/imagenes/doomsday_mapa_portada.webp","png_size":2440384,"webp_size":103562,"png_sha":"897ab3857ef8a2b11e29148c99b86c5a25b6b3e0","webp_sha":"88963766831e0dbf3f83536cd88b96ec5cf6b924","png_sha256":"c0a18a91cf97e41c3a8c9519ae38123268c5484e4c41a724e274c2d120df81a9","webp_sha256":"9f79af80b9a0ee7e497e759ad7d578c45f5405c5e9307346e5b54bde51044522","width":1536,"height":1024,"url":"https://media.diarionebula.es/historico/portadas/doomsday-mapa-portada-original-v1-9f79af80b9a0ee7e497e759ad7d578c45f5405c5e9307346e5b54bde51044522.webp"},{"png":"public/imagenes/estallidos_rayos_gamma_portada.png","webp":"public/imagenes/estallidos_rayos_gamma_portada.webp","png_size":2852876,"webp_size":192864,"png_sha":"2c48c8b9899ebffee898c5f56e75b5831e663377","webp_sha":"b837c0d6cd5e8f55f16ca606cb7de953b5fb0d8b","png_sha256":"3816ee2ddffaab14b25c80d749f6af9db4eb7ed75c32d93d8e13a7a27b591264","webp_sha256":"650ba5ceeef9a2685bdbb459c6c1619d93ce6c6c02b29c6bdb659914f8840a12","width":1536,"height":1024,"url":"https://media.diarionebula.es/historico/portadas/estallidos-rayos-gamma-portada-original-v1-650ba5ceeef9a2685bdbb459c6c1619d93ce6c6c02b29c6bdb659914f8840a12.webp"},{"png":"public/imagenes/google_datos_portada.png","webp":"public/imagenes/google_datos_portada.webp","png_size":2953837,"webp_size":263274,"png_sha":"696cf00a5ad6e8161c5416135c5b25e25d5dc293","webp_sha":"2ece28f44ea1d1a53ec2631de144bdc01b633090","png_sha256":"3ae5cbf97adf18008034a2507fb2e613f7d5b9ec45cb7e96283521438270b6b8","webp_sha256":"3ea162fefa69c999cfd43bccd7163aecb5f5b09310c3be13c1650b1dd61d2e29","width":1536,"height":1024,"url":"https://media.diarionebula.es/historico/portadas/google-datos-portada-original-v1-3ea162fefa69c999cfd43bccd7163aecb5f5b09310c3be13c1650b1dd61d2e29.webp"},{"png":"public/imagenes/gta_vi_cine_portada.png","webp":"public/imagenes/gta_vi_cine_portada.webp","png_size":2394684,"webp_size":93818,"png_sha":"f8d365f7e8158d6bc28464ff7ec16f31a51f6ba7","webp_sha":"824700eca3d7aa48ef624e5dff67a4f6ed754385","png_sha256":"dda8404f2feeb6652778fe7b02d3acbe1b0e5a936e20805fe6903c5fc8cfd76a","webp_sha256":"0c55bb9f28e56d5c7f83cc9b600ecf37cde982fe017fbc57bff1f0fe3bdffdeb","width":1536,"height":1024,"url":"https://media.diarionebula.es/historico/portadas/gta-vi-cine-portada-original-v1-0c55bb9f28e56d5c7f83cc9b600ecf37cde982fe017fbc57bff1f0fe3bdffdeb.webp"},{"png":"public/imagenes/gta_vi_fiebre_portada.png","webp":"public/imagenes/gta_vi_fiebre_portada.webp","png_size":2384879,"webp_size":108060,"png_sha":"39cd9803d3656c51baaf623116b3b99612bbf1f6","webp_sha":"fcb029c4fffae2f82c6234fe1ac242a8fab9bff4","png_sha256":"c08a8ae675d2801dad2d3eadd510feb5a520e8070c8ccbfb9199d40e2e324996","webp_sha256":"a24850f1ca927c4c83f56d8ca6d545eb400a2d5fd79ebffd64c31d67c21d6616","width":1536,"height":1024,"url":"https://media.diarionebula.es/historico/portadas/gta-vi-fiebre-portada-original-v1-a24850f1ca927c4c83f56d8ca6d545eb400a2d5fd79ebffd64c31d67c21d6616.webp"},{"png":"public/imagenes/hamnet_arrival.png","webp":"public/imagenes/hamnet_arrival.webp","png_size":2985485,"webp_size":252048,"png_sha":"28b345f750d1a3265d238d50af2c2f22a7dca08f","webp_sha":"76488d42ce4dee8054169167da188c468fabe912","png_sha256":"ed356d479c806b5d82b902e9f064e443d8243dfc76f161c3922ea659bb18cd19","webp_sha256":"ae22bd5afc9683083847226228ff22685dcb6d10389ef7e6618e9499e0669fd4","width":1536,"height":1024,"url":"https://media.diarionebula.es/historico/portadas/hamnet-arrival-original-v1-ae22bd5afc9683083847226228ff22685dcb6d10389ef7e6618e9499e0669fd4.webp"},{"png":"public/imagenes/la-busqueda-dexter-portada.png","webp":"public/imagenes/la-busqueda-dexter-portada.webp","png_size":2377006,"webp_size":91910,"png_sha":"ca1734a66c0f29450b8c35664c0fc30296965aef","webp_sha":"7a0985645692bd895dd16fbc563ba3a05e1f7a12","png_sha256":"5ee514bf83a1b2376f42ce37e3280a17b78bfe3b15ec092088b95f62a5ea273d","webp_sha256":"29e9a4ddc4d920b9cb31b5948415f1fbf9428f0cfc7fcae77d3597bb0ac077b3","width":1536,"height":1024,"url":"https://media.diarionebula.es/historico/portadas/la-busqueda-dexter-portada-original-v1-29e9a4ddc4d920b9cb31b5948415f1fbf9428f0cfc7fcae77d3597bb0ac077b3.webp"},{"png":"public/imagenes/lo_que_te_preocupa_portada.png","webp":"public/imagenes/lo_que_te_preocupa_portada.webp","png_size":2445309,"webp_size":100136,"png_sha":"12fba09ff0f0dd279d2278cd21c22c444161377d","webp_sha":"5daf422f45af4b71061dd19b97a778b0aaa20ae9","png_sha256":"8edfa13a51b5c720ef9f14fb24c20aa599894bb379a604548dcd351fb7f195f3","webp_sha256":"342e7b679b75b81f6133cc41858494d4f7e7ae343fae31f4b7ee92f32f170422","width":1536,"height":1024,"url":"https://media.diarionebula.es/historico/portadas/lo-que-te-preocupa-portada-original-v1-342e7b679b75b81f6133cc41858494d4f7e7ae343fae31f4b7ee92f32f170422.webp"},{"png":"public/imagenes/los_inmortales_the_office.png","webp":"public/imagenes/los_inmortales_the_office.webp","png_size":2758558,"webp_size":174618,"png_sha":"b215fb16b2ffee6b4c3acb3535e36f956ab39dcb","webp_sha":"4d169b124a71cb74b65fc5aab3bb348b0d0bd0c3","png_sha256":"f4b439541a23ee28d604f000807c7ba0d80715324bd5029d6444a4d2e3b457df","webp_sha256":"306ec19c80aa171cbc8f5bbb1942596f149e4bac5fc211010da3554d35b18033","width":1536,"height":1024,"url":"https://media.diarionebula.es/historico/portadas/los-inmortales-the-office-original-v1-306ec19c80aa171cbc8f5bbb1942596f149e4bac5fc211010da3554d35b18033.webp"},{"png":"public/imagenes/planeta_fenix_portada.png","webp":"public/imagenes/planeta_fenix_portada.webp","png_size":3050669,"webp_size":255308,"png_sha":"0c8a0e01c9885ba644e176cbae26605c49ca022a","webp_sha":"89ee3b2210e453319f077108509f6f5859cc3de3","png_sha256":"209283b37256127a8c3cdc2fae2caeae789d37604e53db39b1d94987dfba736c","webp_sha256":"c720cba56260473d6a51a80e97537ac285b718ae17d97d45b2d9e2dcf960ca12","width":1536,"height":1024,"url":"https://media.diarionebula.es/historico/portadas/planeta-fenix-portada-original-v1-c720cba56260473d6a51a80e97537ac285b718ae17d97d45b2d9e2dcf960ca12.webp"},{"png":"public/imagenes/reencarnacion_portada.png","webp":"public/imagenes/reencarnacion_portada.webp","png_size":2820021,"webp_size":165058,"png_sha":"ee1692b9beb2bcef0d590672635cf7999ee8bf48","webp_sha":"54fc6e11a3ba869663490d63039d2e9c675cdcdc","png_sha256":"3f39fd8d199814785e52cc4ee2880080aca50ff6186e10d9c46a4e66cf716386","webp_sha256":"f24fb0cbf22fc963898051d625605bf89c0694214db6e08ef770c7af2b6116cc","width":1536,"height":1024,"url":"https://media.diarionebula.es/historico/portadas/reencarnacion-portada-original-v1-f24fb0cbf22fc963898051d625605bf89c0694214db6e08ef770c7af2b6116cc.webp"},{"png":"public/imagenes/robots_xpeng_portada.png","webp":"public/imagenes/robots_xpeng_portada.webp","png_size":2406838,"webp_size":106866,"png_sha":"70bc6efdfa89ebbec475dd45e41c7f25e1059a0a","webp_sha":"5a558dadd11f690b803bc81d6036c12ad0643536","png_sha256":"2356ec0aa26fc93d40051ada13fb0b7f7d38db8f3b6c1d1eebe96b55f8cb39de","webp_sha256":"c5a3e1d6d95ebd283f7f06cc4d476abf6d94c6376b348dc988582df7c5acdf97","width":1536,"height":1024,"url":"https://media.diarionebula.es/historico/portadas/robots-xpeng-portada-original-v1-c5a3e1d6d95ebd283f7f06cc4d476abf6d94c6376b348dc988582df7c5acdf97.webp"}]''')
+          Path(os.environ['RUNNER_TEMP'],'lote15.json').write_text(json.dumps(filas))
+          endpoint='https://f57e8cbef1d557a04141dc09352a13a4.r2.cloudflarestorage.com'
+          def subir(f):
+              for tipo in ['png','webp']:
+                  p=Path(f[tipo]); b=p.read_bytes()
+                  assert len(b)==f[tipo+'_size'] and hashlib.sha256(b).hexdigest()==f[tipo+'_sha256'], str(p)
+              p=Path(f['webp']); key=f['url'].removeprefix('https://media.diarionebula.es/')
+              assert key.startswith('historico/portadas/') and key.endswith('.webp')
+              common=['--bucket','nebula-media','--key',key,'--endpoint-url',endpoint]
+              if subprocess.run(['aws','s3api','head-object',*common],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode:
+                  subprocess.run(['aws','s3api','put-object',*common,'--body',str(p),'--content-type','image/webp','--cache-control','public, max-age=31536000, immutable','--if-none-match','*'],check=True,stdout=subprocess.DEVNULL)
+              with tempfile.TemporaryDirectory() as td:
+                  dst=Path(td,'portada.webp')
+                  subprocess.run(['curl','-fsSL','--retry','3','--max-time','30',f['url'],'-o',str(dst)],check=True)
+                  assert dst.read_bytes()==p.read_bytes(), str(p)
+              print('R2_VERIFICADO', f['url'],p.stat().st_size,flush=True)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as e:
+              list(e.map(subir,filas))
+          assert len(filas)==15
+          print('VERIFICADAS LAS 15 PORTADAS',sum(f['webp_size'] for f in filas),'bytes en R2')
+          PY
+      - name: Cambiar referencias de imágenes y quitar copias SOLO en el entorno de prueba
+        run: |
+          python - <<'PY'
+          import json,os,subprocess,re
+          from pathlib import Path
+          filas=json.loads(Path(os.environ['RUNNER_TEMP'],'lote15.json').read_text())
+          replacements={}
+          for f in filas:
+              for tipo in ['png','webp']:
+                  path=f[tipo].removeprefix('public')
+                  for prefix in ['https://diarionebula.es','https://www.diarionebula.es','https://robertocantero82.github.io/nebula','']:
+                      replacements[prefix+path]=f['url']
+          # May include absolute or relative image URL, never partial matches.
+          alternatives='|'.join(re.escape(s) for s in sorted(replacements,key=len,reverse=True))
+          pat=re.compile(r'(?<![\w/:])(?:'+alternatives+r')(?![\w.%-])')
+          changed=[]
+          suffixes={'.md','.mdx','.astro','.js','.mjs','.ts','.tsx','.jsx','.json','.html','.css','.scss','.svg','.xml','.txt','.yml','.yaml'}
+          for file in subprocess.check_output(['git','ls-files','-z','src','public']).decode().split('\0'):
+              if not file: continue
+              p=Path(file)
+              if p.suffix.lower() not in suffixes: continue
+              try: s=p.read_text()
+              except UnicodeDecodeError: continue
+              new,count=pat.subn(lambda m:replacements[m.group()],s)
+              if count:
+                  p.write_text(new)
+                  changed.append(file)
+                  print('ARCHIVO_MODIFICADO',file,count,flush=True)
+          Path(os.environ['RUNNER_TEMP'],'lote15-modificados.json').write_text(json.dumps(changed))
+          assert changed
+          for f in filas:
+              for tipo in ['png','webp']:
+                  Path(f[tipo]).unlink()
+          print('BYTES_RETIRADOS_SOLO_PRUEBA',sum(f['png_size']+f['webp_size'] for f in filas))
+          PY
+      - name: Generar web sin desplegar
+        run: |
+          node scripts/preparar-cosme-historico-r2.mjs
+          npm run build
+          node scripts/preparar-cosme-historico-r2.mjs --limpiar
+      - name: Comprobar dist y las tarjetas de cada imagen
+        run: |
+          python - <<'PY'
+          import json,os,re
+          from pathlib import Path
+          filas=json.loads(Path(os.environ['RUNNER_TEMP'],'lote15.json').read_text())
+          d=Path('dist'); refs=[]; found={f['url']:0 for f in filas}; cards={f['url']:0 for f in filas}
+          names=[Path(f[t]).name.encode() for f in filas for t in ['png','webp']]
+          for f in filas:
+              for t in ['png','webp']: assert not (d/f[t].removeprefix('public/')).exists()
+          for p in d.rglob('*'):
+              if p.is_file() and p.suffix.lower() in {'.html','.xml','.json','.js','.css','.txt','.svg','.webmanifest','.md','.mjs'}:
+                  s=p.read_bytes()
+                  if any(n in s for n in names): refs.append(str(p))
+                  if p.suffix=='.html':
+                      for url in found:
+                          if url.encode() in s: found[url]+=1
+                          if ('<meta property="og:image" content="'+url+'"').encode() in s and ('<meta name="twitter:image" content="'+url+'"').encode() in s: cards[url]+=1
+          print('ANTIGUAS_REFERENCIAS',refs)
+          for f in filas: print('PORTADA_COMPROBADA',f['webp'],found[f['url']],cards[f['url']])
+          assert not refs
+          assert all(found.values()) and all(cards.values()), (found,cards)
+          print('VERIFICADO: 30 archivos ausentes, 15 portadas remotas, todas tarjetas sociales, paginas:',len(list(d.rglob('*.html'))))
+          PY
