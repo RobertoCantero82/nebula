@@ -5,7 +5,7 @@ descripcion: "Compara la velocidad por cable, junto al router y desde el sofá c
 categoria: hazlo-facil
 fecha: 2026-12-09
 hora: "12:00"
-imagenPortada: "/imagenes/actualidad/tres-pruebas-wifi-router.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/tres-pruebas-wifi-router-original-v1-9ab59a3d0e4658bacfe4dd45bf60a7a057fbc26f4573dfc4e64b7c9f207b70f5.jpg"
 altImagenApertura: "Un router blanco y negro sobre una superficie clara."
 creditoImagenApertura: "Misha Feshchak / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/modem-router-blanco-y-negro-con-cuatro-luces-syCXK9WndqQ"

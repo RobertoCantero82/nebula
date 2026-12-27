@@ -6,7 +6,7 @@ categoria: ciencia
 fecha: 2026-11-30
 hora: "11:00"
 fondoPortada: "aceite"
-imagenPortada: "/imagenes/actualidad/pvc_plastico_aceite_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/pvc_plastico_aceite_portada-q90-v2-ac5a5db9c2cfddcbdb7a6519b4b2eb49c5c5d794937304794ba16b694395ef33.webp"
 mostrarCifraInterior: false
 formato: visual
 pantallas:

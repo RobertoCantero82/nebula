@@ -4,7 +4,7 @@ descripcion: "Diez temporadas de Euroliga permiten medir cuánto talento pierde 
 tema: "BALONCESTO"
 categoriaClub: extra
 fecha: 2026-09-18
-imagenPortada: "/imagenes/baskonia_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/baskonia_portada-q90-v2-323590fbb9e9374dba11d0db814e211f483318582fb68c756e1776f65f9195d9.webp"
 cifraDestacada: "51,3%"
 etiquetaCifra: "porcentaje medio de la anotación anterior que Baskonia pierde cada verano"
 textoContinuo: "Baskonia pierde cada verano el 51,3 % de la anotación de la plantilla anterior, pero los datos no muestran que esa reconstrucción explique sus resultados en Euroliga"

@@ -5,7 +5,7 @@ descripcion: "Guarda la zona de tu viaje antes de salir y descubre qué indicaci
 categoria: hazlo-facil
 fecha: 2026-12-17
 hora: "16:00"
-imagenPortada: "/imagenes/actualidad/mapas-sin-conexion.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/mapas-sin-conexion-original-v1-393f736fe59f8eb2966e489627b7ec4cf53cc1391350f605ed5fb34efc456155.jpg"
 altImagenApertura: "Una persona consulta una aplicación de navegación en el móvil dentro de un coche."
 creditoImagenApertura: "Ed Wingate / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/persona-que-usa-la-aplicacion-de-navegacion-en-el-telefono-inteligente-dentro-del-automovil-jb-LAz1hGog"

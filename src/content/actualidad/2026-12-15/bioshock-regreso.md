@@ -5,8 +5,8 @@ descripcion: "2K anuncia una nueva versión del juego original para 2028 y prese
 categoria: videojuegos
 fecha: 2026-12-15
 hora: "15:00"
-imagenPortada: "/imagenes/actualidad/bioshock-lightkeeper.jpg"
-imagenApertura: "/imagenes/actualidad/bioshock-lightkeeper.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/bioshock-lightkeeper-original-v1-915f5e8fe713aafdc243642dcd45ac6e6aa78e31de9955f29dabe151af6740d0.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/bioshock-lightkeeper-original-v1-915f5e8fe713aafdc243642dcd45ac6e6aa78e31de9955f29dabe151af6740d0.jpg"
 altImagenApertura: "Una figura se aproxima a un faro iluminado rodeado de hielo y manos gigantes."
 creditoImagenApertura: "Imagen: 2K"
 enlaceImagenApertura: "https://assets.2k.com/1a6ngf98576c/6YpAn7cRSAzWXOM2ZNjqTg/7b6626558f80f4f95616228a141f1b8b/BioShock-Lightkeeper-thumb.jpg"

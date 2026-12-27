@@ -5,8 +5,8 @@ descripcion: "La aplicación permitirá ajustar automatizaciones mediante una co
 categoria: tecnologia
 fecha: 2026-12-23
 hora: "15:00"
-imagenPortada: "/imagenes/actualidad/google-home-automatizaciones.jpg"
-imagenApertura: "/imagenes/actualidad/google-home-automatizaciones.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/google-home-automatizaciones-original-v1-df3a73f544feec1997d5639f8898e059b16cf59f67b45f67a835677bfc7463cd.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/google-home-automatizaciones-original-v1-df3a73f544feec1997d5639f8898e059b16cf59f67b45f67a835677bfc7463cd.jpg"
 altImagenApertura: "Una tableta junto a un altavoz inteligente blanco sobre una mesa."
 creditoImagenApertura: "Alvaro Reyes / Unsplash · Imagen ilustrativa"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/ipad-negro-junto-a-altavoz-portatil-blanco-nXt5EYYrA5k"

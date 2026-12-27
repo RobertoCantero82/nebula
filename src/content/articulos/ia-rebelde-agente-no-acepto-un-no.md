@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/ia_rebelde_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/ia_rebelde_portada-q90-v2-90b2740a7208c0ba4c328e0b73605e60d4c880ed38e0e10aad3468c0d7ccea1a.webp"
 titulo: "Ni consciente ni rebelde: anatomía del incidente de IA en Australia"
 descripcion: "Los titulares hablaron de una IA fuera de control. Los datos revelan un agente que siguió obedeciendo su objetivo mientras ignoraba los límites."
 tema: "INTELIGENCIA ARTIFICIAL"

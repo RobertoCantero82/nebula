@@ -6,7 +6,7 @@ categoria: hazlo-facil
 fecha: 2026-12-03
 hora: "12:00"
 fondoPortada: "música"
-imagenPortada: "/imagenes/actualidad/spotify-gemelo-musical-portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/spotify-gemelo-musical-portada-q90-v2-3083bbcd1d1f3920a78a13b1afdccb5bf725d61a64e2d7b580ddff123195a859.webp"
 antesDeEmpezar:
   - "Quizá en algún lugar del mundo haya alguien que también escuche tu canción favorita una y otra vez. Este año, Spotify quiere ayudarte a descubrirlo con una de las novedades de su resumen anual: el **gemelo musical**."
   - "La función, llamada **Audio Twin**, busca a una persona de otro país con la que compartes algunos gustos. Para hacer la comparación, Spotify tiene en cuenta un artista importante en tus escuchas habituales y otro que destaca por ser diferente al resto."

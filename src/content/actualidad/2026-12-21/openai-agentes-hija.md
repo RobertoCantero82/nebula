@@ -5,8 +5,8 @@ descripcion: "Un experimento interno terminó con poemas, una boda virtual y un 
 categoria: ia
 fecha: 2026-12-21
 hora: "13:00"
-imagenPortada: "/imagenes/actualidad/openai-agentes-hija.jpg"
-imagenApertura: "/imagenes/actualidad/openai-agentes-hija.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/openai-agentes-hija-original-v1-f4ba1f791be11f883e8f6fb5c2b4f96ffe8f9b4cb1b0752c5d328869117e30b2.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/openai-agentes-hija-original-v1-f4ba1f791be11f883e8f6fb5c2b4f96ffe8f9b4cb1b0752c5d328869117e30b2.jpg"
 altImagenApertura: "Ordenador portátil sobre una mesa con ChatGPT en la pantalla."
 creditoImagenApertura: "Zac Wolff / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/un-primer-plano-de-una-computadora-portatil-en-un-escritorio-rv2ooDQuNuI"

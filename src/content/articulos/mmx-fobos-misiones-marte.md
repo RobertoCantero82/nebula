@@ -4,7 +4,7 @@ descripcion: 'La misión japonesa MMX viaja hacia Fobos. Repaso 49 campañas par
 tema: 'CIENCIA'
 categoriaClub: ciencia
 fecha: 2026-10-21
-imagenPortada: '/imagenes/mmx_fobos_portada.png'
+imagenPortada: 'https://media.diarionebula.es/historico/portadas/mmx_fobos_portada-q90-v2-b6740a46442517522104c40e86b349c498a725b3e77e9ea43a38ab18cc0536e5.webp'
 cifraDestacada: '7 de 9'
 etiquetaCifra: 'campañas entre los años 2000–2020 lograron trabajar en el suelo de Marte'
 textoContinuo: "7 de 9 campañas lograron trabajar en el suelo de Marte entre 2000 y 2020, pero ninguna misión ha conseguido hacerlo en sus lunas"

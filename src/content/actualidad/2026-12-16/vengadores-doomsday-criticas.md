@@ -5,8 +5,8 @@ descripcion: "Las primeras reseñas de la película de los hermanos Russo están
 categoria: cine-series
 fecha: 2026-12-16
 hora: "13:00"
-imagenPortada: "/imagenes/actualidad/avengers-doomsday-comics.jpg"
-imagenApertura: "/imagenes/actualidad/avengers-doomsday-comics.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/avengers-doomsday-comics-q90-v2-79ace425dd9c08883ae0480295208aec62568b3792f5a2b19ecff60010612b33.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/avengers-doomsday-comics-q90-v2-79ace425dd9c08883ae0480295208aec62568b3792f5a2b19ecff60010612b33.webp"
 altImagenApertura: "Varios cómics apilados unos sobre otros."
 creditoImagenApertura: "Erik Mclean / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/un-monton-de-comics-uno-encima-del-otro-tNO5weLNt-E"

@@ -6,8 +6,8 @@ categoria: ciencia
 fecha: 2026-12-22
 hora: "10:00"
 fondoPortada: "ciencia"
-imagenPortada: "/imagenes/actualidad/luz-persistente-organica.jpg"
-imagenApertura: "/imagenes/actualidad/luz-persistente-organica.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/luz-persistente-organica-original-v1-1ea56316e68f0078cdb5fd80a87e377ce25e1ba680a28076d1c845bc87dd392a.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/luz-persistente-organica-original-v1-1ea56316e68f0078cdb5fd80a87e377ce25e1ba680a28076d1c845bc87dd392a.jpg"
 altImagenApertura: "Luz verde atraviesa aberturas rectangulares en una pared oscura. Imagen ilustrativa que no muestra el material estudiado."
 creditoImagenApertura: "Justin Smith / Unsplash · imagen ilustrativa recortada"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/lampara-en-blanco-y-negro-aCc90AcIzh4"

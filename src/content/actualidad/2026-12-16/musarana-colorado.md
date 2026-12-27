@@ -6,8 +6,8 @@ categoria: ciencia
 fecha: 2026-12-16
 hora: "16:00"
 fondoPortada: "ciencia"
-imagenPortada: "/imagenes/actualidad/musarana-colorado.jpg"
-imagenApertura: "/imagenes/actualidad/musarana-colorado.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/musarana-colorado-original-v1-cfdb6fbe26ae64d86f25c96fb7a9e14cc85a33936dca0467bd969533a8c5e8d6.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/musarana-colorado-original-v1-cfdb6fbe26ae64d86f25c96fb7a9e14cc85a33936dca0467bd969533a8c5e8d6.jpg"
 altImagenApertura: "Una musaraña común sobre el suelo. La nueva especie de Colorado se parece a ella, pero es más pequeña."
 creditoImagenApertura: "Hanna Knutsson / Flickr · Musaraña común, imagen recortada"
 enlaceImagenApertura: "https://www.flickr.com/photo.gne?id=45646963094"

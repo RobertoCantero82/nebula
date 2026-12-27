@@ -6,7 +6,7 @@ categoria: espacio
 fecha: 2026-12-04
 hora: "10:00"
 fondoPortada: "cosmos"
-imagenPortada: "/imagenes/actualidad/james-webb-punto-rojo-distante-portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/james-webb-punto-rojo-distante-portada-q90-v2-9737549325ba4a56b07c353874030a6d1c68de9153c3997bd4c5af93f0bc0bbf.webp"
 formato: visual
 pantallas:
   - etiqueta: "01 | La señal"

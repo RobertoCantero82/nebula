@@ -4,7 +4,7 @@ descripcion: "Lleva siete semanas como número uno y acumula 38,5 millones de eu
 tema: "CINE"
 categoriaClub: extra
 fecha: 2026-11-10
-imagenPortada: "/imagenes/la_bola_negra_taquilla_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/la_bola_negra_taquilla_portada-q90-v2-4d597d73cfb777fa508b18535162e87e898038413bf53dd475553820172feab1.webp"
 cifraDestacada: "40,1 M€"
 etiquetaCifra: "recaudación final estimada en España"
 textoContinuo: "A 'La bola negra' le basta repetir su peor fin de semana para ser la película más taquillera de 2026 en España"

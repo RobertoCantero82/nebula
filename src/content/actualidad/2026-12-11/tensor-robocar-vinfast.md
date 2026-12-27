@@ -5,8 +5,8 @@ descripcion: "Tensor anuncia el inicio de producción de su Robocar en Vietnam y
 categoria: vehiculos-electricos
 fecha: 2026-12-11
 hora: "14:00"
-imagenPortada: "/imagenes/actualidad/tensor-robocar-vinfast.jpg"
-imagenApertura: "/imagenes/actualidad/tensor-robocar-vinfast.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/tensor-robocar-vinfast-original-v1-d9cf421df8d28089e6a1c39e9c987aa21e1c509cbfa9d890ec5b76fd1d6c2ee9.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/tensor-robocar-vinfast-original-v1-d9cf421df8d28089e6a1c39e9c987aa21e1c509cbfa9d890ec5b76fd1d6c2ee9.jpg"
 altImagenApertura: "Tensor Robocar, el coche autónomo de la compañía Tensor."
 creditoImagenApertura: "Tensor"
 enlaceImagenApertura: "https://www.tensor.auto/"

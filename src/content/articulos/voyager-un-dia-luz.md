@@ -4,7 +4,7 @@ descripcion: 'La sonda se aleja del Sol, pero durante parte de 2026 se acercó a
 tema: 'CIENCIA'
 categoriaClub: ciencia
 fecha: 2026-10-22
-imagenPortada: '/imagenes/voyager_tiempo_portada.png'
+imagenPortada: 'https://media.diarionebula.es/historico/portadas/voyager_tiempo_portada-q90-v2-c9285c2cbe6c0d3c58a43180881558ca547d14be2fea8cb7f0a13ea65378c75d.webp'
 cifraDestacada: '47 h 52 min'
 etiquetaCifra: 'ida y vuelta aproximada de la señal de Voyager 1'
 textoContinuo: "Voyager 1 está a casi un día luz: la señal tarda 47 horas y 52 minutos en ir y volver, pero en 2026 llegó a tardar menos aunque la sonda seguía alejándose del Sol"

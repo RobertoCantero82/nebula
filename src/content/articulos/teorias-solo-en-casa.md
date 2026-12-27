@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/teorias-solo-en-casa-portada.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/teorias-solo-en-casa-portada-original-v1-ab40196c34dcc00909a92011e6d98cc8ba3bfa03985e485d3eaa139e4a21c7e7.jpg"
 titulo: "Las teorías de 'Solo en casa', de la más loca a la que más sentido tiene"
 descripcion: "Un vecino del futuro, un tío sospechoso y un billete en la basura. Ordeno las teorías que han convertido la Navidad de Kevin en un misterio."
 tema: "CINE"

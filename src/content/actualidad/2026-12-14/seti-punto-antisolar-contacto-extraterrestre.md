@@ -5,8 +5,8 @@ descripcion: "Un equipo busca señales de radio en el punto del cielo opuesto al
 categoria: espacio
 fecha: 2026-12-14
 hora: "11:00"
-imagenPortada: "/imagenes/actualidad/seti-punto-antisolar.jpg"
-imagenApertura: "/imagenes/actualidad/seti-punto-antisolar.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/seti-punto-antisolar-original-v1-2d55e83240c33cfd6d5aab3cef8b1e3e6805c67ac3829c12f043aad83394ef47.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/seti-punto-antisolar-original-v1-2d55e83240c33cfd6d5aab3cef8b1e3e6805c67ac3829c12f043aad83394ef47.jpg"
 altImagenApertura: "Radiotelescopio bajo un cielo nocturno lleno de estrellas."
 creditoImagenApertura: "Stephan Widua / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/antena-parabolica-blanca-bajo-el-cielo-azul-durante-la-noche-3YAIvBNlZM4"

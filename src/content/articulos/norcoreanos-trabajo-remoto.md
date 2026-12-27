@@ -4,7 +4,7 @@ descripcion: "Nombres prestados, portátiles y empresas que no sabían a quién 
 tema: "TECNOLOGÍA"
 categoriaClub: tecnologia
 fecha: 2026-10-15T09:00:00+02:00
-imagenPortada: "/imagenes/norcoreanos_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/norcoreanos_portada-q90-v2-e420eb96d330e9c17de1b1366ddb7d93f6da99c080189618e90e83908e28789c.webp"
 cifraDestacada: "3"
 etiquetaCifra: "casos para entender el engaño"
 textoContinuo: "3 casos explican cómo Corea del Norte ocultaba trabajadores tras empleos remotos"

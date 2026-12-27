@@ -5,8 +5,8 @@ descripcion: "Un estudio interno examina hasta qué punto los investigadores sig
 categoria: ia
 fecha: 2026-12-22
 hora: "15:00"
-imagenPortada: "/imagenes/actualidad/supervision-codex.jpg"
-imagenApertura: "/imagenes/actualidad/supervision-codex.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/supervision-codex-original-v1-1c92c7220124da541933876afc2c1cb91dd2e6da26fe031d7e5bfd185968b030.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/supervision-codex-original-v1-1c92c7220124da541933876afc2c1cb91dd2e6da26fe031d7e5bfd185968b030.jpg"
 altImagenApertura: "Símbolo de OpenAI sobre un fondo de tonos morados y verdes."
 creditoImagenApertura: "Mariia Berezovsky / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/un-fondo-purpura-y-verde-con-circulos-entrelazados-nYSdjVD2ayo"

@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/cocodrilo_egipto_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/cocodrilo_egipto_portada-q90-v2-5ac5c4a2b954bb5e6a7465ba0e8dafc17e33cbd01d71dd92d8381aa893257a60.webp"
 titulo: "El cocodrilo que convirtió la Esfinge en una máquina del tiempo"
 descripcion: "Un fósil reclasificado un siglo después revela que la piedra de Guiza nació cuando el norte de Egipto estaba bajo un mar tropical."
 tema: "CIENCIA"

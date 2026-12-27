@@ -5,7 +5,7 @@ descripcion: "El actor británico ha fallecido a los 93 años. Repasamos sus pel
 categoria: cine-series
 fecha: 2026-12-02
 hora: "11:00"
-imagenPortada: "/imagenes/actualidad/michael_caine_legado_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/michael_caine_legado_portada-q90-v2-08ee11779529058c906ff241e31afff6a42ed3c7ec0e75f8a52df99da91f1c84.webp"
 fondoPortada: "luto"
 mostrarCifraInterior: false
 formato: visual

@@ -5,8 +5,8 @@ descripcion: "La Elettra S abre reservas en Tailandia tras iniciar su producció
 categoria: vehiculos-electricos
 fecha: 2026-12-15
 hora: "13:00"
-imagenPortada: "/imagenes/actualidad/lambretta-elettra-s.jpg"
-imagenApertura: "/imagenes/actualidad/lambretta-elettra-s.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/lambretta-elettra-s-q90-v2-91ff1faf907f6f543f1feb4732d7252fc61af4cb62c03810c2d7398f6ff404b1.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/lambretta-elettra-s-q90-v2-91ff1faf907f6f543f1feb4732d7252fc61af4cb62c03810c2d7398f6ff404b1.webp"
 altImagenApertura: "Lambretta Elettra S, un escúter eléctrico de líneas clásicas."
 creditoImagenApertura: "Lambretta Press, vía ABC"
 enlaceImagenApertura: "https://www.abc.es/motor/motos/lambretta-presenta-primer-escuter-electrico-elettra-recupera-20251111120000-nt.html"

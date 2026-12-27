@@ -5,7 +5,7 @@ descripcion: "Revisa tus movimientos, aprende a reconocer los avisos falsos y de
 categoria: hazlo-facil
 fecha: 2026-12-15
 hora: "16:00"
-imagenPortada: "/imagenes/actualidad/redsys-tarjeta.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/redsys-tarjeta-original-v1-ea21262033b7236f8e97353d3b8a49e91e72a3a4dcc97403ae7b0afa900b8846.jpg"
 altImagenApertura: "Una persona sostiene una tarjeta bancaria negra en la mano."
 creditoImagenApertura: "Ales Nesetril / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/persona-con-tarjeta-negra-ex_p4AaBxbs"

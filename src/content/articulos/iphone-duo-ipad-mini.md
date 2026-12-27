@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/iphone_duo_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/iphone_duo_portada-q90-v2-a2fbe46f9fc1a618ab1089ec4647db44d1edb09e5486d4a6ef37610bb19d38b8.webp"
 titulo: "¿Es el iPhone Duo un móvil o un iPad mini plegable?"
 descripcion: "Una comparación de dimensiones, pantalla, peso y precio sitúa al iPhone Duo entre un teléfono plegable y la experiencia de un iPad mini."
 tema: "TECNOLOGÍA"

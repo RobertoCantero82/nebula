@@ -4,7 +4,7 @@ descripcion: "Este recomendador contiene decenas de películas y tiene en cuenta
 tema: "CINE"
 categoriaClub: extra
 fecha: 2026-10-26T00:00:00+01:00
-imagenPortada: "/imagenes/halloween_cine_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/halloween_cine_portada-q90-v2-0f71f64c064e4481ffed79b3a91d405961f8355359521327b8f529e398e2f4f5.webp"
 cifraDestacada: "120"
 etiquetaCifra: "películas para encontrar la que encaja en tu noche"
 textoContinuo: "120 películas para encontrar la que encaja con tus gustos en Halloween"

@@ -5,8 +5,8 @@ descripcion: "El simulador de cementerios medievales está gratis para PC hasta 
 categoria: videojuegos
 fecha: 2026-12-21
 hora: "09:00"
-imagenPortada: "/imagenes/actualidad/graveyard-keeper-epic.jpg"
-imagenApertura: "/imagenes/actualidad/graveyard-keeper-epic.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/graveyard-keeper-epic-original-v1-28edd77f1ea88400adb273267f97addfee60aec7787be4e32b76b29ce23d8f1d.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/graveyard-keeper-epic-original-v1-28edd77f1ea88400adb273267f97addfee60aec7787be4e32b76b29ce23d8f1d.jpg"
 altImagenApertura: "Imagen promocional del videojuego Graveyard Keeper."
 creditoImagenApertura: "Imagen: Lazy Bear Games / tinyBuild, vía Steam"
 enlaceImagenApertura: "https://store.steampowered.com/app/599140/Graveyard_Keeper/"

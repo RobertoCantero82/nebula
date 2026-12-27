@@ -5,8 +5,8 @@ descripcion: "Unas copias de seguridad de Digital Pictures podrían guardar nuev
 categoria: videojuegos
 fecha: 2026-12-24
 hora: "13:00"
-imagenPortada: "/imagenes/actualidad/nintendo-playstation-archivos.jpg"
-imagenApertura: "/imagenes/actualidad/nintendo-playstation-archivos.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/nintendo-playstation-archivos-original-v1-441eca91dc8a2faa2a8cca9a4984e339bf75672f8dc4c0a0149dc28ad9c6cdb8.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/nintendo-playstation-archivos-original-v1-441eca91dc8a2faa2a8cca9a4984e339bf75672f8dc4c0a0149dc28ad9c6cdb8.jpg"
 altImagenApertura: "Consola y mando antiguos entre otros dispositivos electrónicos retro."
 creditoImagenApertura: "Fotografía: Lorenzo Herrera / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/consola-de-juegos-y-joystick-gris-vintage-p0j-mE6mGo4"

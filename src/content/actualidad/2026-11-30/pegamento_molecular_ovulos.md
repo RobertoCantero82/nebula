@@ -6,7 +6,7 @@ categoria: ciencia
 fecha: 2026-11-30
 hora: "00:00"
 fondoPortada: "óvulos"
-imagenPortada: "/imagenes/actualidad/pegamento_molecular_ovulos_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/pegamento_molecular_ovulos_portada-q90-v2-5c5dc5b186b6a13e2dc15b7f3570cb33b3ec70c0de28d4871653d56496c6bfa2.webp"
 mostrarCifraInterior: false
 formato: visual
 pantallas:

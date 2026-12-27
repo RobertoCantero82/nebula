@@ -6,7 +6,7 @@ categoria: cine-series
 fecha: 2026-12-03
 hora: "11:00"
 fondoPortada: "B/N"
-imagenPortada: "/imagenes/actualidad/godzilla-minus-zero-minus-color-portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/godzilla-minus-zero-minus-color-portada-q90-v2-3d0f748989af3230f1a580bda413da3952d996e8867d58df2de63d0e5f3f9109.webp"
 mostrarCifraInterior: false
 formato: visual
 pantallas:

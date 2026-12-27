@@ -4,7 +4,7 @@ descripcion: "Los accidentes del Cybercab parecen ofrecer una respuesta. Al mira
 tema: "TECNOLOGÍA"
 categoriaClub: tecnologia
 fecha: 2026-11-18T14:00:00+01:00
-imagenPortada: "/imagenes/cybercab_seguridad_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/cybercab_seguridad_portada-q90-v2-52507fc20eee7be9b18e52995bbfd0687ff1193714d28053cccd8a6ba22b6c18.webp"
 cifraDestacada: "8 accidentes"
 etiquetaCifra: "del Cybercab, caso a caso"
 textoContinuo: "¿El taxi de Tesla conduce mejor o se enfrenta a menos dificultades? Reviso 8 accidentes del Cybercab"

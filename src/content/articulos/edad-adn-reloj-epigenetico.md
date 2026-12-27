@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/edad_adn_portada_v3.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/edad_adn_portada_v3-q90-v2-cfa7dafae9327d736cfce3983728d480486dd71de19d0843195517757568d454.webp"
 titulo: "¿Puede el ADN decir cuántos años tienes? Entrené un modelo para comprobarlo"
 descripcion: "Lo puse a prueba con muestras de sangre de 127 personas que no había utilizado para entrenarlo. Sus errores cuentan algo que la precisión media esconde."
 tema: "CIENCIA"

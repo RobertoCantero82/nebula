@@ -5,8 +5,8 @@ descripcion: "El vuelo 16 devuelve a la torre el propulsor y la nave después de
 categoria: espacio
 fecha: 2026-12-23
 hora: "11:00"
-imagenPortada: "/imagenes/actualidad/starship-vuelo-16-doble-recuperacion.jpg"
-imagenApertura: "/imagenes/actualidad/starship-vuelo-16-doble-recuperacion.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/starship-vuelo-16-doble-recuperacion-original-v1-ec6cd5a92a17db035a63430f55d2cd1f844536b7fb581086d85acd81ffcb6beb.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/starship-vuelo-16-doble-recuperacion-original-v1-ec6cd5a92a17db035a63430f55d2cd1f844536b7fb581086d85acd81ffcb6beb.jpg"
 altImagenApertura: "El propulsor Super Heavy regresa junto a la torre de lanzamiento de Starbase."
 creditoImagenApertura: "SpaceX"
 enlaceImagenApertura: "https://x.com/SpaceX/status/2135169835537469642/photo/1"

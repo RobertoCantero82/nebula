@@ -5,8 +5,8 @@ descripcion: "El ensayo de Starship se detuvo durante la carga de combustible. L
 categoria: espacio
 fecha: 2026-12-21
 hora: "15:00"
-imagenPortada: "/imagenes/actualidad/starship-aplazamiento.jpg"
-imagenApertura: "/imagenes/actualidad/starship-aplazamiento.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/starship-aplazamiento-original-v1-8408d67d6925854be29ea18df03f710e4277a568ad1f39d60cf49beba2dab57f.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/starship-aplazamiento-original-v1-8408d67d6925854be29ea18df03f710e4277a568ad1f39d60cf49beba2dab57f.jpg"
 altImagenApertura: "Un cohete asciende sobre una nube de humo bajo un cielo anaranjado."
 creditoImagenApertura: "nader saremi / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/un-cohete-vuela-por-el-aire-en-un-dia-de-niebla-o6VKrOogZpw"

@@ -5,7 +5,7 @@ descripcion: "INCIBE alerta de un caso que afectó a móviles sin actualizar. Te
 categoria: hazlo-facil
 fecha: 2026-12-18
 hora: "16:00"
-imagenPortada: "/imagenes/actualidad/iphone-instagram-seguridad.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/iphone-instagram-seguridad-original-v1-d40ee56953ae5f0eb1a6906ae2c4cd090b7dc2cafb87456b0b306955ea7fa926.jpg"
 altImagenApertura: "Primer plano de las cámaras traseras de un iPhone rojo sobre un fondo oscuro."
 creditoImagenApertura: "TheRegisti / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/dispositivo-rojo-y-negro-sobre-superficie-blanca-OTnE6TgxVCM"

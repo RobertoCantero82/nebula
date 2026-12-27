@@ -5,8 +5,8 @@ descripcion: "Andy Serkis dirige y vuelve a interpretar a Gollum en la película
 categoria: cine-series
 fecha: 2026-12-15
 hora: "14:00"
-imagenPortada: "/imagenes/actualidad/gollum-voodoohammer.jpg"
-imagenApertura: "/imagenes/actualidad/gollum-voodoohammer.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/gollum-voodoohammer-original-v1-25f234d2765efbbb6ba32190b6540ac20dac9acd4e677e69f971b2bc3d5b0511.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/gollum-voodoohammer-original-v1-25f234d2765efbbb6ba32190b6540ac20dac9acd4e677e69f971b2bc3d5b0511.jpg"
 altImagenApertura: "Ilustración de Gollum sentado y sujetando un pez."
 creditoImagenApertura: "Ilustración de Gollum"
 enlaceImagenApertura: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/d8a58800-7eea-49d8-8c61-ad13a1c8b8f4/d8w4xm3-9a67c636-3c5a-4a93-8266-dab511f4a03f.jpg/v1/fill/w_913,h_875,q_70,strp/gollum_by_voodoohammer_d8w4xm3-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9OTgyIiwicGF0aCI6Ii9mL2Q4YTU4ODAwLTdlZWEtNDlkOC04YzYxLWFkMTNhMWM4YjhmNC9kOHc0eG0zLTlhNjdjNjM2LTNjNWEtNGE5My04MjY2LWRhYjUxMWY0YTAzZi5qcGciLCJ3aWR0aCI6Ijw9MTAyNCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.62EDHtaIP9Sy3gqbxW36cmahjoecW4kiFtBgLC9vrGQ"

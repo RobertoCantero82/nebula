@@ -5,10 +5,10 @@ import Cabecera from '../components/Cabecera.astro';
 import CloudflareAnalytics from '../components/CloudflareAnalytics.astro';
 
 const ejemplos = [
-  { tema: 'CINE', titulo: "¿Llegará 'La bola negra' a los Oscar?", ruta: 'articulo_la_bola_negra_oscar', imagen: 'bolanegra_portada.png' },
-  { tema: 'MOVILIDAD ELÉCTRICA', titulo: 'Tesla ganó septiembre. BYD puede quedarse con todo el año', ruta: 'byd-adelanta-tesla-electricos-puros-2026', imagen: 'byd_tesla_electricos_portada.png' },
-  { tema: 'TECNOLOGÍA', titulo: '¿Es el iPhone Duo un móvil o un iPad mini plegable?', ruta: 'iphone-duo-ipad-mini', imagen: 'iphone_duo_portada.png' },
-  { tema: 'BALONCESTO', titulo: 'Los 10 récords NBA que el machine learning ve más cerca de romperse', ruta: 'records-nba-predicciones-locas-2026-27', imagen: 'records_nba_portada.png' },
+  { tema: 'CINE', titulo: "¿Llegará 'La bola negra' a los Oscar?", ruta: 'articulo_la_bola_negra_oscar', imagen: 'https://media.diarionebula.es/historico/portadas/bolanegra_portada-q90-v2-a82ec59ad8881767856241c711b3f032749694160168a3414778b7831b63872e.webp' },
+  { tema: 'MOVILIDAD ELÉCTRICA', titulo: 'Tesla ganó septiembre. BYD puede quedarse con todo el año', ruta: 'byd-adelanta-tesla-electricos-puros-2026', imagen: 'https://media.diarionebula.es/historico/portadas/byd_tesla_electricos_portada-q90-v2-21da4ce8856b04309197d7efa48427b3fa4e0ee04e194eae4e933351dd81a645.webp' },
+  { tema: 'TECNOLOGÍA', titulo: '¿Es el iPhone Duo un móvil o un iPad mini plegable?', ruta: 'iphone-duo-ipad-mini', imagen: 'https://media.diarionebula.es/historico/portadas/iphone_duo_portada-q90-v2-a2fbe46f9fc1a618ab1089ec4647db44d1edb09e5486d4a6ef37610bb19d38b8.webp' },
+  { tema: 'BALONCESTO', titulo: 'Los 10 récords NBA que el machine learning ve más cerca de romperse', ruta: 'records-nba-predicciones-locas-2026-27', imagen: 'https://media.diarionebula.es/historico/portadas/records_nba_portada-q90-v2-dac3d68a84520415d105301426fe2b0fb93ae81df190f6963852c1791b6a1110.webp' },
 ];
 ---
 <html lang="es">
@@ -41,7 +41,7 @@ const ejemplos = [
 
   <section class="principio contenedor"><p class="etiqueta">EL COMPROMISO</p><blockquote>“Independencia no significa confrontación.”</blockquote><p>Nebula analiza cada producto y cada historia con honestidad, respeto y voluntad de aportar. Si encontramos algo mejorable, buscamos entenderlo, contextualizarlo y explicarlo de forma útil.</p></section>
 
-  <section class="ejemplos contenedor" aria-labelledby="ejemplos-titulo"><header><div><p class="etiqueta">EL TONO, EN LA PRÁCTICA</p><h2 id="ejemplos-titulo">Historias que ya cuentan cómo trabaja Nebula</h2></div><p>Estos artículos son ejemplos editoriales y no fueron colaboraciones patrocinadas.</p></header><div class="ejemplos-grid">{ejemplos.map(e => <a href={`/articulos/${e.ruta}/`}><img src={`/imagenes/${e.imagen}`} alt="" loading="lazy"/><span>{e.tema}</span><h3>{e.titulo}</h3><small>Leer el artículo →</small></a>)}</div></section>
+  <section class="ejemplos contenedor" aria-labelledby="ejemplos-titulo"><header><div><p class="etiqueta">EL TONO, EN LA PRÁCTICA</p><h2 id="ejemplos-titulo">Historias que ya cuentan cómo trabaja Nebula</h2></div><p>Estos artículos son ejemplos editoriales y no fueron colaboraciones patrocinadas.</p></header><div class="ejemplos-grid">{ejemplos.map(e => <a href={`/articulos/${e.ruta}/`}><img src={e.imagen} alt="" loading="lazy"/><span>{e.tema}</span><h3>{e.titulo}</h3><small>Leer el artículo →</small></a>)}</div></section>
 
   <section class="oportunidades"><div class="contenedor"><p class="etiqueta">AHORA MISMO</p><h2>Buscamos colaboraciones que empiecen por probar y aprender</h2><div class="oportunidades-grid"><article><h3>Productos y vehículos</h3><p>Cesiones para pruebas, especialmente en tecnología y movilidad eléctrica.</p></article><article><h3>Servicios y aplicaciones</h3><p>Acceso suficiente para utilizarlos de verdad y analizar su propuesta.</p></article><article><h3>Afiliación</h3><p>Solo sobre productos o servicios analizados y con aviso transparente.</p></article><article><h3>Sorteos</h3><p>Como complemento opcional de una prueba. La empresa aporta una unidad adicional y la envía directamente a la persona ganadora.</p></article></div><p class="futuro">También estudiamos historias con datos y series patrocinadas cuando existe un encaje editorial claro.</p></div></section>
 

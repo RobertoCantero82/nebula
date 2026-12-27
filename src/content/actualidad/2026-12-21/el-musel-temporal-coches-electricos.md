@@ -5,8 +5,8 @@ descripcion: "El oleaje abrió un hueco en la protección de El Musel y un incen
 categoria: vehiculos-electricos
 fecha: 2026-12-21
 hora: "11:00"
-imagenPortada: "/imagenes/actualidad/el-musel-temporal.jpg"
-imagenApertura: "/imagenes/actualidad/el-musel-temporal.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/el-musel-temporal-original-v1-a6c607a439acbd2e10f9926cb4ee7d732da895d1caa9d37db04f5adeb2a2355b.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/el-musel-temporal-original-v1-a6c607a439acbd2e10f9926cb4ee7d732da895d1caa9d37db04f5adeb2a2355b.jpg"
 altImagenApertura: "Imagen ilustrativa de un coche dañado con humo en su interior, fotografiado en 2018."
 creditoImagenApertura: "Imagen ilustrativa: Pars Sahin / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/coche-blanco-destrozado-cGJFTv66ttQ"

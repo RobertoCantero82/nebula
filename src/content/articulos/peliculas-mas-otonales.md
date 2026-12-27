@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/pelis_otono_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/pelis_otono_portada-q90-v2-c33fcd80d112c69b6eb941c1e42bc2ed78d26aa701d1500b0878dfd2fbc0099f.webp"
 titulo: "¿Cuál es la película más otoñal? Un índice entre hojas, lluvia y melancolía"
 descripcion: "Un índice aplicado a 265 películas revela cuáles capturan mejor el paisaje, los rituales y la melancolía del otoño."
 tema: "CINE"

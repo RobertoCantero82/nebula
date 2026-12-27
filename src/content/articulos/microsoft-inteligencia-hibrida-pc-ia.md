@@ -4,7 +4,7 @@ descripcion: "Los AI PC se multiplican, pero muchos no alcanzan el nivel exigido
 tema: "INTELIGENCIA ARTIFICIAL"
 categoriaClub: tecnologia
 fecha: 2026-10-08T09:00:00+02:00
-imagenPortada: "/imagenes/microsoft_inteligencia_hibrida_portada.webp"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/microsoft_inteligencia_hibrida_portada-original-v1-e0ec72388ba2c2aa9fa35f6924b355ad85bc4c3f9aa7e15e4060a4440b70b655.webp"
 cifraDestacada: "91%"
 etiquetaCifra: "de los AI PC analizados en Europa no alcanzaba la categoría Copilot+"
 textoContinuo: "Microsoft quiere ejecutar la IA en tu ordenador, pero el 91 % de los equipos analizados en Europa no alcanzaba el nivel que exige la propia compañía"

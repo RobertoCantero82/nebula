@@ -5,8 +5,8 @@ descripcion: "El Ayuntamiento quiere evaluar si estas mascotas robóticas ayudan
 categoria: ia
 fecha: 2026-12-23
 hora: "09:00"
-imagenPortada: "/imagenes/actualidad/loros-estepona.jpg"
-imagenApertura: "/imagenes/actualidad/loros-estepona.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/loros-estepona-q90-v2-c77e37ec8e7354d4d5dd71fbf652622878e699771879ba5fd57b65d9bdc60ef8.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/loros-estepona-q90-v2-c77e37ec8e7354d4d5dd71fbf652622878e699771879ba5fd57b65d9bdc60ef8.webp"
 altImagenApertura: "Mascota robótica con forma de loro en un laboratorio."
 creditoImagenApertura: "Ayuntamiento de Estepona"
 enlaceImagenApertura: "https://www.estepona.es/noticias/el-ayuntamiento-pondra-en-marcha-un-proyecto-piloto-con-mascotas-roboticas-dotadas-de-inteligencia-artificial-para-acompanar-a-personas-mayores"

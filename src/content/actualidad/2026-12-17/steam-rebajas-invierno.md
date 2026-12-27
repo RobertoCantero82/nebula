@@ -5,8 +5,8 @@ descripcion: "Valve prepara descuentos, votaciones y un balance de los juegos de
 categoria: videojuegos
 fecha: 2026-12-17
 hora: "11:00"
-imagenPortada: "/imagenes/actualidad/steam-rebajas-invierno.jpg"
-imagenApertura: "/imagenes/actualidad/steam-rebajas-invierno.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/steam-rebajas-invierno-original-v1-370177cc7c088724f3f8b0db27cba5d462f212113fa1ff77fb12c774ab20da40.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/steam-rebajas-invierno-original-v1-370177cc7c088724f3f8b0db27cba5d462f212113fa1ff77fb12c774ab20da40.jpg"
 altImagenApertura: "Una persona sostiene una consola portátil de videojuegos entre las manos."
 creditoImagenApertura: "Fotografía: George Lyamin / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/una-mujer-sosteniendo-un-controlador-de-videojuegos-en-sus-manos-zEZux0DaxYo"

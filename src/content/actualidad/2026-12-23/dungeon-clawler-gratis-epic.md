@@ -5,8 +5,8 @@ descripcion: "La oferta para ordenador termina hoy a las 17:00 en la España pen
 categoria: videojuegos
 fecha: 2026-12-23
 hora: "12:00"
-imagenPortada: "/imagenes/actualidad/dungeon-clawler-epic.jpg"
-imagenApertura: "/imagenes/actualidad/dungeon-clawler-epic.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/dungeon-clawler-epic-q90-v2-c0b5e3f42850a1fcf75beeebb909e8a79483ce6a93515d24f81b62050d283771.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/dungeon-clawler-epic-q90-v2-c0b5e3f42850a1fcf75beeebb909e8a79483ce6a93515d24f81b62050d283771.webp"
 altImagenApertura: "Ilustración promocional del videojuego Dungeon Clawler."
 creditoImagenApertura: "Imagen: Stray Fawn Studio"
 enlaceImagenApertura: "https://strayfawnstudio.com/presskit/sheet.php?p=dungeon_clawler"

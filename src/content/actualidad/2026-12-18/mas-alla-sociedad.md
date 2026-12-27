@@ -5,8 +5,8 @@ descripcion: "'Más allá de la sociedad' reúne a supervivientes y familiares p
 categoria: cine-series
 fecha: 2026-12-18
 hora: "14:00"
-imagenPortada: "/imagenes/actualidad/mas-alla-sociedad.jpg"
-imagenApertura: "/imagenes/actualidad/mas-alla-sociedad.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/mas-alla-sociedad-original-v1-edacfdee2764519e662ba2f692da55d8c0eadba7cbb0abf88d4acd5dc043de84.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/mas-alla-sociedad-original-v1-edacfdee2764519e662ba2f692da55d8c0eadba7cbb0abf88d4acd5dc043de84.jpg"
 altImagenApertura: "J. A. Bayona junto a un equipo de rodaje en un paisaje nevado."
 creditoImagenApertura: "Imagen: Netflix"
 enlaceImagenApertura: "https://about.netflix.com/es_es/news/netflix-presents-a-new-trailer-for-beyond-society"

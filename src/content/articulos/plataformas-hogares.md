@@ -4,7 +4,7 @@ descripcion: "Los servicios para ver series y películas llega a más hogares co
 tema: "TECNOLOGÍA"
 categoriaClub: tecnologia
 fecha: 2026-12-09T15:00:00+01:00
-imagenPortada: "/imagenes/plataformas-hogares-portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/plataformas-hogares-portada-q90-v2-5eac70bc804aff541dcd9efec40a3ac5797c2b1fe0dc56f1762fbd3cfbc37ab6.webp"
 cifraDestacada: "69,8 %"
 etiquetaCifra: "de los hogares con Internet usó plataformas audiovisuales de pago en 2026"
 metodologia: "Análisis exploratorio de los datos publicados por la CNMC para España. Se comparan segundos trimestres y se distinguen los hogares con Internet de los hogares usuarios. Los porcentajes son estimaciones de una encuesta; las pequeñas diferencias no prueban cambios estadísticamente significativos. La serie histórica completa y la continuidad de las preguntas no se han podido verificar en los archivos originales."

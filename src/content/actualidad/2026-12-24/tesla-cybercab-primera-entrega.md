@@ -5,8 +5,8 @@ descripcion: "El coche eléctrico sin volante ya tiene un propietario privado en
 categoria: vehiculos-electricos
 fecha: 2026-12-24
 hora: "12:00"
-imagenPortada: "/imagenes/actualidad/tesla-cybercab-primera-entrega.jpg"
-imagenApertura: "/imagenes/actualidad/tesla-cybercab-primera-entrega.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/tesla-cybercab-primera-entrega-original-v1-6527a44f1e1c41042deb7550e2c0b02a0f85164a5cde89a2b057707d86db332e.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/tesla-cybercab-primera-entrega-original-v1-6527a44f1e1c41042deb7550e2c0b02a0f85164a5cde89a2b057707d86db332e.jpg"
 altImagenApertura: "Vista trasera de un Tesla Cybercab en una exposición en Berlín."
 creditoImagenApertura: "Maxim / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/la-parte-trasera-de-un-automovil-sobre-un-piso-de-baldosas-H86bNigJR70"

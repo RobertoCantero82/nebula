@@ -6,7 +6,7 @@ categoria: espacio
 fecha: 2026-12-02
 hora: "10:00"
 fondoPortada: "órbita"
-imagenPortada: "/imagenes/actualidad/china-arma-espacial-satelites-portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/china-arma-espacial-satelites-portada-q90-v2-0992999986b3e731c4e1c2dbd5a0ae043548d59af348d61b0f84e03141dac1db.webp"
 mostrarCifraInterior: false
 formato: visual
 pantallas:

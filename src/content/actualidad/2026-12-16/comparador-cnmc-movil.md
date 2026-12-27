@@ -5,8 +5,8 @@ descripcion: "La nueva aplicación gratuita compara la última factura de luz o 
 categoria: tecnologia
 fecha: 2026-12-16
 hora: "12:00"
-imagenPortada: "/imagenes/actualidad/comparador-cnmc-movil.jpg"
-imagenApertura: "/imagenes/actualidad/comparador-cnmc-movil.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/comparador-cnmc-movil-original-v1-91f0e150afea593c90de1419b19d047743288acdd2b5d1182d911a87e1809e88.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/comparador-cnmc-movil-original-v1-91f0e150afea593c90de1419b19d047743288acdd2b5d1182d911a87e1809e88.jpg"
 altImagenApertura: "Silueta de una persona que sostiene un teléfono móvil frente a una luz cálida."
 creditoImagenApertura: "Gilles Lambert / Unsplash · Imagen ilustrativa"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/silhouette-photo-of-person-holding-smartphone-pb_lF8VWaPU"

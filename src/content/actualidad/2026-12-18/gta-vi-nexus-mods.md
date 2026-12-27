@@ -5,8 +5,8 @@ descripcion: "Nexus Mods prepara un espacio para las creaciones de la comunidad 
 categoria: videojuegos
 fecha: 2026-12-18
 hora: "15:00"
-imagenPortada: "/imagenes/actualidad/gta-vi-nexus-mods.jpg"
-imagenApertura: "/imagenes/actualidad/gta-vi-nexus-mods.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/gta-vi-nexus-mods-original-v1-2570b17c2c69b241a9cbf79fc783db73420364977e59aa5b8405d010b95f1ca6.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/gta-vi-nexus-mods-original-v1-2570b17c2c69b241a9cbf79fc783db73420364977e59aa5b8405d010b95f1ca6.jpg"
 altImagenApertura: "Imagen promocional de Grand Theft Auto VI publicada por Rockstar Games."
 creditoImagenApertura: "Imagen: Rockstar Games"
 enlaceImagenApertura: "https://www.rockstargames.com/VI/"

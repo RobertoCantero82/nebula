@@ -5,7 +5,7 @@ categoria: vehiculos-electricos
 fecha: 2026-12-04
 hora: "09:00"
 fondoPortada: "MKBHD"
-imagenPortada: "/imagenes/actualidad/cybercab-apuesta-portada-v2.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/cybercab-apuesta-portada-v2-q90-v2-7c40be27a1ee35994fad84abda4014205262b8b1775bc215cccccb9a3ef2ee9f.webp"
 mostrarCifraInterior: false
 formato: visual
 pantallas:

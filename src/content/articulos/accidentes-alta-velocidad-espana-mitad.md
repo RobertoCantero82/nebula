@@ -4,7 +4,7 @@ descripcion: "La misma cuenta sitúa a España entre el 34,8 % y el 72,8 % segú
 tema: "SOCIEDAD"
 categoriaClub: extra
 fecha: 2026-11-05
-imagenPortada: "/imagenes/accidentes_alta_velocidad_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/accidentes_alta_velocidad_portada-q90-v2-a49fa0f7ae1421cfabf9952bc186a5edb26af3caff67495c0f97f1f1a4344f9f.webp"
 cifraDestacada: "47,6 %"
 etiquetaCifra: "con el criterio más amplio"
 textoContinuo: "El análisis de 15 accidentes desmiente la cifra más repetida: España no concentra más de la mitad de las muertes"

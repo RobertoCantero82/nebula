@@ -5,8 +5,8 @@ descripcion: "De la ciencia ficción al terror y la televisión, repaso algunos 
 categoria: cine-series
 fecha: 2026-12-21
 hora: "02:00"
-imagenPortada: "/imagenes/actualidad/lance-henriksen.jpg"
-imagenApertura: "/imagenes/actualidad/lance-henriksen.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/lance-henriksen-original-v1-5a698b603b328b8f5aa0a0931c4e808b74d7335d9c9c523691951ab3ee757461.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/lance-henriksen-original-v1-5a698b603b328b8f5aa0a0931c4e808b74d7335d9c9c523691951ab3ee757461.jpg"
 altImagenApertura: "Lance Henriksen durante el encuentro por el 30 aniversario de Aliens en la Comic-Con de San Diego de 2016."
 creditoImagenApertura: "Gage Skidmore / Wikimedia Commons · CC BY-SA 2.0 · imagen recortada"
 enlaceImagenApertura: "https://commons.wikimedia.org/wiki/File:Lance_Henriksen_(28542121341).jpg"

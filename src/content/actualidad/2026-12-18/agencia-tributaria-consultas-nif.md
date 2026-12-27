@@ -5,8 +5,8 @@ descripcion: "La Agencia Tributaria cerró un formulario que permitía obtener n
 categoria: tecnologia
 fecha: 2026-12-18
 hora: "09:00"
-imagenPortada: "/imagenes/actualidad/agencia-tributaria-consultas-nif.jpg"
-imagenApertura: "/imagenes/actualidad/agencia-tributaria-consultas-nif.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/agencia-tributaria-consultas-nif-original-v1-b2225324656a089037b23a76d8a7b555c3234f12eeb37b7c5a08ed72323eb50d.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/agencia-tributaria-consultas-nif-original-v1-b2225324656a089037b23a76d8a7b555c3234f12eeb37b7c5a08ed72323eb50d.jpg"
 altImagenApertura: "Persona con capucha frente a varias pantallas de ordenador con código."
 creditoImagenApertura: "Julio Lopez / Unsplash · Imagen ilustrativa"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/hacker-con-sudadera-con-capucha-trabajando-en-multiples-pantallas-de-computadora-hLAmfdxGlls"

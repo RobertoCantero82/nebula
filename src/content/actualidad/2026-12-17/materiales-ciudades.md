@@ -6,8 +6,8 @@ categoria: ciencia
 fecha: 2026-12-17
 hora: "10:00"
 fondoPortada: "ciencia"
-imagenPortada: "/imagenes/actualidad/materiales-ciudades.jpg"
-imagenApertura: "/imagenes/actualidad/materiales-ciudades.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/materiales-ciudades-original-v1-6d46538cdd4c82757532011d762fd621de3250b7a8e84956f505de90a21af7a5.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/materiales-ciudades-original-v1-6d46538cdd4c82757532011d762fd621de3250b7a8e84956f505de90a21af7a5.jpg"
 altImagenApertura: "Vista nocturna de los edificios iluminados de Shanghái, China."
 creditoImagenApertura: "Himmel S / Unsplash · Fotografía recortada"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/vibrante-paisaje-urbano-iluminado-por-la-noche-bajo-un-cielo-oscuro-63KgrB_KNns"

@@ -5,8 +5,8 @@ descripcion: "Pekín ha puesto en marcha dos centros para seguir objetos en órb
 categoria: espacio
 fecha: 2026-12-17
 hora: "12:00"
-imagenPortada: "/imagenes/actualidad/china-vigilancia-espacial.jpg"
-imagenApertura: "/imagenes/actualidad/china-vigilancia-espacial.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/china-vigilancia-espacial-original-v1-dbf3e91e992a4ff196f4cacf1f4f88058484e62dfb2328078f2820eb5088f8ce.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/china-vigilancia-espacial-original-v1-dbf3e91e992a4ff196f4cacf1f4f88058484e62dfb2328078f2820eb5088f8ce.jpg"
 altImagenApertura: "Cielo nocturno visto desde un avión, con estrellas sobre el horizonte."
 creditoImagenApertura: "Yifu Wu / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/una-vista-del-cielo-nocturno-desde-un-avion-RQQS0wSuAAo"

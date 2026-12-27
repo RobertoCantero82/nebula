@@ -6,7 +6,7 @@ categoria: espacio
 fecha: 2026-12-03
 hora: "09:00"
 fondoPortada: "vigilante"
-imagenPortada: "/imagenes/actualidad/alisio-1-satelite-canario-portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/alisio-1-satelite-canario-portada-q90-v2-c4f25924d5864b651c93b670ac8e7f3c931b7ed9c1cfb76c43ab7bf2a70dbca3.webp"
 mostrarCifraInterior: false
 formato: visual
 pantallas:

@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/conexiones_imposibles_01.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/conexiones_imposibles_01-q90-v2-a53aa733f230e0345d909e9bf235982a06e7b06926cb04eae6434347dcc0df10.webp"
 titulo: "'Cazafantasmas 2' y 'Las aventuras de Winnie Pooh' están conectadas: ¿adivinas cómo?"
 descripcion: "32 millones de valoraciones, cinco rutas y un pequeño detalle frente a la cámara. Hagan sus apuestas."
 tema: "CINE"

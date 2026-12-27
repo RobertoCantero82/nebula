@@ -6,8 +6,8 @@ categoria: ciencia
 fecha: 2026-12-10
 hora: "10:00"
 fondoPortada: "ciencia"
-imagenPortada: "/imagenes/actualidad/ola-frio-aemet.jpg"
-imagenApertura: "/imagenes/actualidad/ola-frio-aemet.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/ola-frio-aemet-original-v1-4284ea84bcee9a292e64deaf642a410ce82e1ceb4a60672f55109b2a50188065.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/ola-frio-aemet-original-v1-4284ea84bcee9a292e64deaf642a410ce82e1ceb4a60672f55109b2a50188065.jpg"
 altImagenApertura: "Una mujer con gorro y bufanda en un paisaje nevado."
 creditoImagenApertura: "Maxim Yuryshev / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/una-mujer-con-sombrero-y-bufanda-en-la-nieve-Mr1rcSjwWc8"

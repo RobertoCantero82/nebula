@@ -5,8 +5,8 @@ descripcion: "El juego de Rockstar domina la gala de 2026, aunque Zelda le arreb
 categoria: videojuegos
 fecha: 2026-12-11
 hora: "13:00"
-imagenPortada: "/imagenes/actualidad/the-game-awards-2026.jpg"
-imagenApertura: "/imagenes/actualidad/the-game-awards-2026.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/the-game-awards-2026-original-v1-4e4cce6dfd6091841cb6afc47f00462b87d840cf5c4717d3fda1fc2cf5a2b139.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/the-game-awards-2026-original-v1-4e4cce6dfd6091841cb6afc47f00462b87d840cf5c4717d3fda1fc2cf5a2b139.jpg"
 altImagenApertura: "Detalle de la figura alada del trofeo de The Game Awards sobre un fondo oscuro anaranjado."
 creditoImagenApertura: "Imagen: The Game Awards"
 enlaceImagenApertura: "https://assets.thegameawards.com/2026/09/c22cf696-background-image@2x.png"

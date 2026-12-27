@@ -8,7 +8,7 @@ cifraDestacada: "93 de cada 100"
 etiquetaCifra: "grupos genéticos no tienen identificación de especie"
 textoContinuo: "El ADN distingue 42.305 grupos de insectos en California, pero el 93,3 % no tiene identificación de especie."
 metodologia: "EDA de 892.274 ejemplares con código BIN, procedentes de la tabla suplementaria publicada por la California Insect Barcoding Initiative. Reduzco los registros a 42.305 grupos genéticos únicos y defino el índice de anonimato como el porcentaje de BIN sin identificación válida en la columna de especie. Comparo órdenes, familias, ecorregiones y tramos de abundancia observada. Un BIN funciona como aproximación operativa a una especie, pero no demuestra por sí solo que sea una especie nueva."
-imagenPortada: "/imagenes/insectos_california_anonimato_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/insectos_california_anonimato_portada-q90-v2-6d8617fc362888df28edcc9204aba25ef60aecbadd5e503fdc91c247e4ab41c7.webp"
 ---
 
 *En California hay miles de insectos que la ciencia puede distinguir sin saber cómo llamarlos. Tienen fotografía, lugar de captura y un código genético propio. Lo que falta, muchas veces, es el nombre de la especie.*

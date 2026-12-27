@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/records_nba_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/records_nba_portada-q90-v2-dac3d68a84520415d105301426fe2b0fb93ae81df190f6963852c1791b6a1110.webp"
 titulo: "Los 10 récords NBA que el machine learning ve más cerca de romperse esta temporada: Parte I"
 descripcion: "Un modelo ha rastreado 90 récords de franquicia y señala cuáles pueden caer esta temporada: algunos parecen imposibles, pero los datos dicen lo contrario."
 tema: "BALONCESTO"

@@ -6,7 +6,7 @@ categoria: hazlo-facil
 fecha: 2026-12-02
 hora: "12:00"
 fondoPortada: "salud"
-imagenPortada: "/imagenes/actualidad/doomscrolling-noches-sin-movil-portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/doomscrolling-noches-sin-movil-portada-q90-v2-dba7424927233bc7a612867280012dcd7036cfaee94e7beb5757977ee585163f.webp"
 antesDeEmpezar:
   - "Abres el móvil para consultar una noticia y, cuando levantas la vista, has pasado un buen rato saltando de una publicación preocupante a otra. A ese hábito de consumir noticias negativas sin parar se le conoce como **doomscrolling**."
   - "Estar pendiente de contenidos inquietantes, recibir avisos o seguir mirando la pantalla puede alargar el momento de acostarte y hacer más difícil desconectar. **No hace falta renunciar a informarte**: la idea es elegir cuándo hacerlo y reservar un rato tranquilo para el final del día."

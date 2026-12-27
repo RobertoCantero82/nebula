@@ -5,7 +5,7 @@ descripcion: "Antes de conectarte a una red pública, comprueba su nombre, prote
 categoria: hazlo-facil
 fecha: 2026-12-14
 hora: "13:00"
-imagenPortada: "/imagenes/actualidad/wifi-publica-seguridad.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/wifi-publica-seguridad-original-v1-a3bfd00e86f02587c6d227294ac96b671ed4343c34c7ee40fe22294920edc1dd.jpg"
 altImagenApertura: "Una persona sentada junto a una ventana con un teléfono y una bebida."
 creditoImagenApertura: "Spencer Plouzek / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/persona-sentada-en-una-ventana-tomando-cafe-pf4kwGv2sb0"

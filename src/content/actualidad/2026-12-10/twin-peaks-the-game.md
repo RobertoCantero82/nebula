@@ -5,8 +5,8 @@ descripcion: "La aventura situará al agente del FBI entre la segunda y la terce
 categoria: videojuegos
 fecha: 2026-12-10
 hora: "11:00"
-imagenPortada: "/imagenes/actualidad/twin-peaks-the-game.png"
-imagenApertura: "/imagenes/actualidad/twin-peaks-the-game.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/twin-peaks-the-game-lossless-v2-e129ed4e42637e9fe856509442bddb2bdf4e24380bba2ef8bf95d91b554baa96.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/twin-peaks-the-game-lossless-v2-e129ed4e42637e9fe856509442bddb2bdf4e24380bba2ef8bf95d91b554baa96.webp"
 altImagenApertura: "Una carretera entre montañas y árboles pasa junto al cartel de bienvenida a Twin Peaks, en una imagen del videojuego."
 creditoImagenApertura: "Imagen: Twin Peaks: The Game / Steam"
 enlaceImagenApertura: "https://store.steampowered.com/app/3886550/Twin_Peaks_The_Game/"

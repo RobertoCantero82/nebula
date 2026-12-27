@@ -5,7 +5,7 @@ descripcion: "Spotify, Apple Podcasts e iVoox no coronan al mismo programa. Comp
 categoria: cine-series
 fecha: 2026-12-01
 hora: "11:00"
-imagenPortada: "/imagenes/actualidad/podcasts_2026_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/podcasts_2026_portada-q90-v2-aa51973525adf1a1b2000266819097420b9d72b2a857ffef2acc049e26019e9b.webp"
 fondoPortada: "audio"
 mostrarCifraInterior: false
 formato: visual

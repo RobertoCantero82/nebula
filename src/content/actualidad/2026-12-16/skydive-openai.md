@@ -5,8 +5,8 @@ descripcion: "La nueva función de ChatGPT puede actuar sobre aplicaciones y res
 categoria: ia
 fecha: 2026-12-16
 hora: "14:00"
-imagenPortada: "/imagenes/actualidad/skydive-openai.png"
-imagenApertura: "/imagenes/actualidad/skydive-openai.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/skydive-openai-lossless-v2-ad0790417ad53a28dfd7ae3b37c8337747110bf0a92159c3e4b358bd0d12a932.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/skydive-openai-lossless-v2-ad0790417ad53a28dfd7ae3b37c8337747110bf0a92159c3e4b358bd0d12a932.webp"
 altImagenApertura: "Vista de Skydive en la barra de aplicaciones de macOS."
 creditoImagenApertura: "OpenAI"
 enlaceImagenApertura: "https://openai.com/es-ES/index/meet-skydive/"

@@ -4,7 +4,7 @@ descripcion: 'La tarde ganaría una hora de luz, pero mantenerla durante el invi
 tema: 'SOCIEDAD'
 categoriaClub: extra
 fecha: 2026-11-04
-imagenPortada: '/imagenes/colegios_oscuridad_horario_verano_portada.png'
+imagenPortada: 'https://media.diarionebula.es/historico/portadas/colegios_oscuridad_horario_verano_portada-q90-v2-58fbdc69325989a64bb9105da3b0d7722a7fd4bba047177d3e333809d8d8fe22.webp'
 cifraDestacada: '6,2 millones de menores'
 etiquetaCifra: 'afectados al menos una mañana'
 textoContinuo: "Cambiar al horario de verano podría afectar a 6,2 millones de menores"

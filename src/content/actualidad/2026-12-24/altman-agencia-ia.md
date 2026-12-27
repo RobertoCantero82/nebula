@@ -5,8 +5,8 @@ descripcion: "El director de OpenAI propone crear una agencia federal en Estados
 categoria: ia
 fecha: 2026-12-24
 hora: "09:00"
-imagenPortada: "/imagenes/actualidad/altman-agencia-ia.jpg"
-imagenApertura: "/imagenes/actualidad/altman-agencia-ia.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/altman-agencia-ia-original-v1-7755c99ebc0c66d440fdf5b1f42b15ebd196f20261e0ed65103968c9d9e61f82.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/altman-agencia-ia-original-v1-7755c99ebc0c66d440fdf5b1f42b15ebd196f20261e0ed65103968c9d9e61f82.jpg"
 altImagenApertura: "Silueta de una cabeza formada por circuitos frente a un microchip, sobre fondo negro."
 creditoImagenApertura: "Steve Johnson / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/la-cabeza-de-una-persona-con-una-placa-de-circuito-delante-de-ella-WhAQMsdRKMI"

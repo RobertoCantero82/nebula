@@ -5,7 +5,7 @@ descripcion: "Calentar el coche mientras está enchufado y preparar la ruta pued
 categoria: hazlo-facil
 fecha: 2026-12-18
 hora: "13:00"
-imagenPortada: "/imagenes/actualidad/coche-electrico-frio.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/coche-electrico-frio-q90-v2-160d24a19b1db019400a06fb60df688aa3ed3f2fab6d0324a28b86b47c470bbc.webp"
 altImagenApertura: "Un coche blanco circula por una carretera nevada entre árboles."
 creditoImagenApertura: "Yannik Zimmermann / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/un-coche-blanco-conduciendo-por-una-carretera-cubierta-de-nieve-FpF3kSekM20"

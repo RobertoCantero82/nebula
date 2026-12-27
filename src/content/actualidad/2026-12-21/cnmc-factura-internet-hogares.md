@@ -5,8 +5,8 @@ descripcion: "El Panel de Hogares de la CNMC compara el gasto en dos paquetes de
 categoria: tecnologia
 fecha: 2026-12-21
 hora: "16:00"
-imagenPortada: "/imagenes/actualidad/cnmc-factura-internet-hogares.jpg"
-imagenApertura: "/imagenes/actualidad/cnmc-factura-internet-hogares.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/cnmc-factura-internet-hogares-q90-v2-535ad80a65958f68730693432cf6aedb811af3d632e7de258707f92f52caefd9.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/cnmc-factura-internet-hogares-q90-v2-535ad80a65958f68730693432cf6aedb811af3d632e7de258707f92f52caefd9.webp"
 altImagenApertura: "Una mujer sentada utiliza un ordenador portátil."
 creditoImagenApertura: "Brooke Cagle / Unsplash · Imagen ilustrativa"
 enlaceImagenApertura: "https://unsplash.com/photos/xcgh5_-QIXc"

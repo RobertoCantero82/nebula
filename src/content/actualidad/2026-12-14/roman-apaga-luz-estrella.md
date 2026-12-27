@@ -6,8 +6,8 @@ categoria: espacio
 fecha: 2026-12-14
 hora: "10:00"
 fondoPortada: "universo"
-imagenPortada: "/imagenes/actualidad/roman-coronografo.jpg"
-imagenApertura: "/imagenes/actualidad/roman-coronografo.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/roman-coronografo-q90-v2-a9cdcaaac3557b657fd855bc12241b3e7b6b7db0cc5731d9f6ec08db8ebc5685.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/roman-coronografo-q90-v2-a9cdcaaac3557b657fd855bc12241b3e7b6b7db0cc5731d9f6ec08db8ebc5685.webp"
 altImagenApertura: "Recreación artística del telescopio espacial Roman ante un fondo de estrellas y galaxias."
 creditoImagenApertura: "NASA | Recreación artística del telescopio Roman"
 enlaceImagenApertura: "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2023/06/e/edu-stem-stars-nancy-grace-roman-space-telescope.jpg?w=2000&h=1325&fit=clip"

@@ -5,8 +5,8 @@ descripcion: "El actor y director ha fallecido a los 96 años. Su carrera pasó 
 categoria: cine-series
 fecha: 2026-12-23
 hora: "13:00"
-imagenPortada: "/imagenes/actualidad/clint-eastwood.jpg"
-imagenApertura: "/imagenes/actualidad/clint-eastwood.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/clint-eastwood-original-v1-8852fa516f50d432d265ff4e54b4ef09faa22b636c714e48bddbe3bbbf31bae2.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/clint-eastwood-original-v1-8852fa516f50d432d265ff4e54b4ef09faa22b636c714e48bddbe3bbbf31bae2.jpg"
 altImagenApertura: "Clint Eastwood con poncho en una fotografía promocional de Por un puñado de dólares."
 creditoImagenApertura: "Fotografía promocional del estudio / Wikimedia Commons · imagen recortada"
 enlaceImagenApertura: "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_in_A_Fistful_of_Dollars,_1964.jpg"

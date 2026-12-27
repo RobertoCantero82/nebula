@@ -5,8 +5,8 @@ descripcion: "Tráfico advierte de posibles limitaciones durante varios días y 
 categoria: tecnologia
 fecha: 2026-12-22
 hora: "09:00"
-imagenPortada: "/imagenes/actualidad/dgt-ciberataque.jpg"
-imagenApertura: "/imagenes/actualidad/dgt-ciberataque.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/dgt-ciberataque-original-v1-e2cdb3a15b7b81eebe4a285599d88bb862a61c0b1359bf0f5139b398851c7436.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/dgt-ciberataque-original-v1-e2cdb3a15b7b81eebe4a285599d88bb862a61c0b1359bf0f5139b398851c7436.jpg"
 altImagenApertura: "Composición abstracta de texto y efectos digitales que evoca un fallo informático."
 creditoImagenApertura: "Egor Komarov / Unsplash · Imagen ilustrativa"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/arte-digital-abstracto-con-efectos-glitch-y-texto-F6RNOgXyPtM"

@@ -4,7 +4,7 @@ descripcion: "La versión más extrema recurre a diez propulsores, supera 4,6 g 
 tema: "TECNOLOGÍA"
 categoriaClub: tecnologia
 fecha: 2026-10-16T09:00:00+02:00
-imagenPortada: "/imagenes/tesla_roadster_datos_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/tesla_roadster_datos_portada-q90-v2-fed288b9ecfa81f0637293797ec37549ed2f3d408c5f00b2bb91b30dcbdf3132.webp"
 cifraDestacada: "7,9 metros"
 etiquetaCifra: "es la distancia teórica para alcanzar 100 km/h"
 textoContinuo: "El Tesla Roadster ya ha volado: su versión extrema usa 10 propulsores, supera 4,6 g y necesitaría solo 7,9 metros para alcanzar 100 km/h"

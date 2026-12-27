@@ -3,7 +3,7 @@ titulo: "Anthropic dice que Claude no sabotea el trabajo. La polémica sigue abi
 palabraDestacada: "sabotea el trabajo"
 descripcion: "Usuarios acusan a Claude de entorpecer tareas de IA; Anthropic lo niega y reconoce límites en capacidades concretas."
 fondoPortada: "bloqueo"
-imagenPortada: "/imagenes/actualidad/claude_sabotaje_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/claude_sabotaje_portada-q90-v2-b03eae8e447c4a3b07f063f41e4076284f58712e635eabb436c6ae9bd5f8221f.webp"
 categoria: ia
 fecha: 2026-11-30
 hora: "09:00"

@@ -5,8 +5,8 @@ descripcion: "La luz de Hebe apunta a estrellas formadas con gas casi intacto de
 categoria: espacio
 fecha: 2026-12-22
 hora: "11:00"
-imagenPortada: "/imagenes/actualidad/hebe-primeras-estrellas.jpg"
-imagenApertura: "/imagenes/actualidad/hebe-primeras-estrellas.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/hebe-primeras-estrellas-q90-v2-bc4f8c347d3ed5e0d577ef61ec3d516958d33bffdf0538d739ef716f839b0605.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/hebe-primeras-estrellas-q90-v2-bc4f8c347d3ed5e0d577ef61ec3d516958d33bffdf0538d739ef716f839b0605.webp"
 altImagenApertura: "Campo de galaxias observado por el telescopio Webb, con una ampliación de la región donde se encuentra Hebe."
 creditoImagenApertura: "NASA, ESA, CSA, STScI, B. Robertson, S. Tacchella, H. Übler, R. Maiolino, B. Johnson, M. Rieke, D. Eisenstein, JADES Collaboration y GA-NIFS"
 enlaceImagenApertura: "https://esawebb.org/images/weic2623a/"

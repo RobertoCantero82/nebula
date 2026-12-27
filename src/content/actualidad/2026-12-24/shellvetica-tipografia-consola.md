@@ -5,8 +5,8 @@ descripcion: "Shellvetica aprovecha las reglas de las tipografías para imitar u
 categoria: tecnologia
 fecha: 2026-12-24
 hora: "15:00"
-imagenPortada: "/imagenes/actualidad/shellvetica-tipografia.jpg"
-imagenApertura: "/imagenes/actualidad/shellvetica-tipografia.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/shellvetica-tipografia-q90-v2-d0c4177e33bf5136ba66bec4586553e2a62c3b48a58433da938d920ed03f3b91.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/shellvetica-tipografia-q90-v2-d0c4177e33bf5136ba66bec4586553e2a62c3b48a58433da938d920ed03f3b91.webp"
 altImagenApertura: "La palabra hello formada con fichas blancas sobre un fondo oscuro."
 creditoImagenApertura: "Tim Mossholder / Unsplash · Imagen ilustrativa"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/estampado-de-cuadros-blancos-y-negros-z8y36JocqkU"

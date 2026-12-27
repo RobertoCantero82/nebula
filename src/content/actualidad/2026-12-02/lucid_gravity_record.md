@@ -6,7 +6,7 @@ categoria: vehiculos-electricos
 fecha: 2026-12-02
 hora: "09:00"
 fondoPortada: "autonomía"
-imagenPortada: "/imagenes/actualidad/lucid_gravity_record_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/lucid_gravity_record_portada-q90-v2-797e7a8e918413c0a053ec4cf5a611bcecc35b415578440f8cf401eab2c521bb.webp"
 mostrarCifraInterior: false
 formato: visual
 pantallas:

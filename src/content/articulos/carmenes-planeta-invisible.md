@@ -5,7 +5,7 @@ tema: "CIENCIA"
 categoriaClub: ciencia
 fecha: 2026-12-12
 hora: "12:00"
-imagenPortada: "/imagenes/carmenes-planeta-invisible.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/carmenes-planeta-invisible-q90-v2-fa0c209e101e77f51b3a5a4aaa84e2797d9887a54381dadbdc16c9229fa9d96b.webp"
 cifraDestacada: "30 años luz"
 etiquetaCifra: "de distancia hasta el planeta"
 metodologia: "EDA de diez mediciones publicadas por el equipo de CARMENES en 2019. El gráfico muestra un fragmento, no una detección independiente. El periodo procede del estudio y fue revisado en investigaciones posteriores."

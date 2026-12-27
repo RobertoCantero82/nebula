@@ -5,7 +5,7 @@ descripcion: "Google y NORAD preparan mapas y actividades para disfrutar en fami
 categoria: hazlo-facil
 fecha: 2026-12-23
 hora: "16:00"
-imagenPortada: "/imagenes/actualidad/papa-noel-seguimiento.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/papa-noel-seguimiento-original-v1-a149832d21ffb8afcf5db5df55ce8dc9c2b00bbdbf74467690a7a314e9a6c36c.jpg"
 altImagenApertura: "Un disfraz infantil de Papá Noel cuelga de una pared."
 creditoImagenApertura: "Raymond Petrik / Unsplash, imagen recortada"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/un-disfraz-de-papa-noel-infantil-cuelga-en-una-pared-KBL7nyLq8Rk"

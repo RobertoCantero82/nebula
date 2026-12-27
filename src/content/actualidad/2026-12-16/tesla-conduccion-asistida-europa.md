@@ -5,8 +5,8 @@ descripcion: "La autoridad neerlandesa explica la aprobación del sistema TAD y 
 categoria: vehiculos-electricos
 fecha: 2026-12-16
 hora: "10:00"
-imagenPortada: "/imagenes/actualidad/tesla-conduccion-asistida-europa.jpg"
-imagenApertura: "/imagenes/actualidad/tesla-conduccion-asistida-europa.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/tesla-conduccion-asistida-europa-original-v1-d273a8bb6a94331d3a6fb3baffafe93a8cc860b381114c5117023c84adb12e74.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/tesla-conduccion-asistida-europa-original-v1-d273a8bb6a94331d3a6fb3baffafe93a8cc860b381114c5117023c84adb12e74.jpg"
 altImagenApertura: "Interior de un Tesla con el navegador visible en la pantalla central."
 creditoImagenApertura: "Bram Van Oost / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/encendio-el-navegador-gps-del-automovil-en-el-automovil-tesla-WIhlNrqSysc"

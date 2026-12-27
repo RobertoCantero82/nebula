@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/galaxia_lkh_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/galaxia_lkh_portada-q90-v2-74b866f47d63dc7a5609b508dfb12a5bfd85b16974b2295f486a3b6de680e8e0.webp"
 titulo: "La galaxia desaparecida que ayudó a construir la Vía Láctea"
 descripcion: "Antiguos grupos de estrellas ayudan a reconstruir cómo la Vía Láctea creció al absorber otra galaxia."
 tema: "CIENCIA"
