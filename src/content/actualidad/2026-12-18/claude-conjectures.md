@@ -5,8 +5,8 @@ descripcion: "Anthropic abre un catálogo de posibles hallazgos de biología det
 categoria: ia
 fecha: 2026-12-18
 hora: "11:00"
-imagenPortada: "/imagenes/actualidad/claude-conjectures.jpg"
-imagenApertura: "/imagenes/actualidad/claude-conjectures.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/claude-conjectures-q90-v2-f6067743878ce6b2add70ad4204ed6665af5a679c2ed2af7759bd0b9001d411d.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/claude-conjectures-q90-v2-f6067743878ce6b2add70ad4204ed6665af5a679c2ed2af7759bd0b9001d411d.webp"
 altImagenApertura: "Imagen de presentación de Claude Conjectures sobre un fondo de formas celulares verdes y azules."
 creditoImagenApertura: "Anthropic"
 enlaceImagenApertura: "https://www.anthropic.com/conjectures"

@@ -6,8 +6,8 @@ categoria: ciencia
 fecha: 2026-12-18
 hora: "10:00"
 fondoPortada: "ciencia"
-imagenPortada: "/imagenes/actualidad/neandertales-les-pradelles.jpg"
-imagenApertura: "/imagenes/actualidad/neandertales-les-pradelles.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/neandertales-les-pradelles-q90-v2-7c9c400d80ff3d9d7978b3f2f22c5b98598521923652d4d1df23437889721a57.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/neandertales-les-pradelles-q90-v2-7c9c400d80ff3d9d7978b3f2f22c5b98598521923652d4d1df23437889721a57.webp"
 altImagenApertura: "Entrada oscura de una cueva en un acantilado de piedra caliza iluminado por el sol. Imagen ilustrativa, no es el yacimiento estudiado."
 creditoImagenApertura: "Jeffrey Eisen / Unsplash · imagen ilustrativa recortada"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/cueva-del-acantilado-de-piedra-caliza-en-la-hora-dorada-LEk1miHz4h0"

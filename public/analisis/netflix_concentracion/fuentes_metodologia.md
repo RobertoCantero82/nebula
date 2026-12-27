@@ -38,7 +38,7 @@ Requiero Python 3.10 o posterior y solo su biblioteca estándar. Coloco el Excel
 
 Artículo: `nebula/src/content/articulos/netflix_miles_titulos.md`.
 
-Portada: `nebula/public/imagenes/netflix_miles_titulos_portada.png`.
+Portada: `https://media.diarionebula.es/historico/portadas/netflix_miles_titulos_portada-q90-v2-11a9f2e8c8cae4f4174adb7de278208b67e5e450d9e23a303809ffd1b23dcdab.webp`.
 
 Cuadernos, Excel, CSV, preparar_datos.py, resultados.json, notas_originales.json y este documento: `nebula/public/analisis/netflix_concentracion/`.
 

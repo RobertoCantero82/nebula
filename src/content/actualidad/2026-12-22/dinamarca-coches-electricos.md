@@ -5,8 +5,8 @@ descripcion: "La diferencia entre ambos países es grande, pero las matriculacio
 categoria: vehiculos-electricos
 fecha: 2026-12-22
 hora: "16:00"
-imagenPortada: "/imagenes/actualidad/dinamarca-coches-electricos.jpg"
-imagenApertura: "/imagenes/actualidad/dinamarca-coches-electricos.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/dinamarca-coches-electricos-original-v1-a039dede9d886a10f9d07668cd9d74290fe0352532d234d8bb0d60cf68a19b2b.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/dinamarca-coches-electricos-original-v1-a039dede9d886a10f9d07668cd9d74290fe0352532d234d8bb0d60cf68a19b2b.jpg"
 altImagenApertura: "Un coche blanco conectado a un punto de recarga."
 creditoImagenApertura: "JUICE / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/un-coche-blanco-enchufado-a-una-estacion-de-carga-JkTjKEVcckg"

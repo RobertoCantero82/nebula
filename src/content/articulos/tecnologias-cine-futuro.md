@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/tecnologias_cine_portada-v2.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/tecnologias_cine_portada-v2-q90-v2-3af0edbea20677ba86f319b76953f8c314f653d888b45aed8538d9d83dfbf20c.webp"
 titulo: "El cine que inventó el futuro: de 'Planeta prohibido' a 'Her'"
 descripcion: "Un análisis de 100 tecnologías imaginadas por 27 películas revela qué predicciones llegaron a la vida real, cuáles siguen en el laboratorio y dónde el cine continúa décadas por delante."
 tema: "CINE"

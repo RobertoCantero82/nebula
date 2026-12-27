@@ -6,8 +6,8 @@ categoria: ciencia
 fecha: 2026-12-24
 hora: "10:00"
 fondoPortada: "ciencia"
-imagenPortada: "/imagenes/actualidad/muerdago-record.jpg"
-imagenApertura: "/imagenes/actualidad/muerdago-record.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/muerdago-record-q90-v2-3cbad027874ae236402982a938b0aa003a6f32d3b2d0fd2ef68c297510069a56.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/muerdago-record-q90-v2-3cbad027874ae236402982a938b0aa003a6f32d3b2d0fd2ef68c297510069a56.webp"
 altImagenApertura: "Cesta con ramas de coníferas y adornos rojos en una composición navideña. Imagen ilustrativa."
 creditoImagenApertura: "Fernando Dantas / Unsplash · imagen ilustrativa"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/una-canasta-llena-de-frutos-rojos-encima-de-una-mesa-nDry26bKM44"

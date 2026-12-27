@@ -5,7 +5,7 @@ descripcion: "Si has pagado, compartido una contraseña o dejado entrar a alguie
 categoria: hazlo-facil
 fecha: 2026-12-10
 hora: "12:00"
-imagenPortada: "/imagenes/actualidad/fraude-internet-que-hacer.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/fraude-internet-que-hacer-original-v1-477eda573422380c467a40b45ecccb9c9399d558ceac098ef194779e00902eae.jpg"
 altImagenApertura: "Figura con capucha y máscara sentada ante un ordenador sobre fondo naranja."
 creditoImagenApertura: "GuerrillaBuzz / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/icono-SYofhg_IX3A"

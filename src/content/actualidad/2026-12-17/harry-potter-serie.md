@@ -5,8 +5,8 @@ descripcion: "HBO Max anuncia cuándo llegarán a España los ocho capítulos de
 categoria: cine-series
 fecha: 2026-12-17
 hora: "14:00"
-imagenPortada: "/imagenes/actualidad/harry-potter-serie.jpg"
-imagenApertura: "/imagenes/actualidad/harry-potter-serie.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/harry-potter-serie-original-v1-7856cdac0e861bad78708629495c2e66339128b998155960e3335b61d5db9390.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/harry-potter-serie-original-v1-7856cdac0e861bad78708629495c2e66339128b998155960e3335b61d5db9390.jpg"
 altImagenApertura: "Imagen promocional de la nueva serie de Harry Potter."
 creditoImagenApertura: "Imagen: HBO Max"
 enlaceImagenApertura: "https://images.cdn.prd.api.discomax.com/u0ruD/fly8ObM0JfDx8IHyg.jpeg?w=3840"

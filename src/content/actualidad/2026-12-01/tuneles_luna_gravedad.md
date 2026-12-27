@@ -5,7 +5,7 @@ descripcion: "Un nuevo mapa gravitatorio señala cuatro posibles tubos de lava. 
 categoria: espacio
 fecha: 2026-12-01
 hora: "10:00"
-imagenPortada: "/imagenes/actualidad/tuneles_luna_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/tuneles_luna_portada-q90-v2-bc9b74df95d4dd0a040fc8407564fc64489b1489efe9bcd787057147f8ae7baa.webp"
 fondoPortada: "túneles"
 mostrarCifraInterior: false
 formato: visual

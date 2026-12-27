@@ -5,8 +5,8 @@ descripcion: "La serie de Movistar Plus sigue a los vecinos del pueblo leonés d
 categoria: cine-series
 fecha: 2026-12-22
 hora: "13:00"
-imagenPortada: "/imagenes/actualidad/el-gordo-villamanin.jpg"
-imagenApertura: "/imagenes/actualidad/el-gordo-villamanin.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/el-gordo-villamanin-original-v1-010d91e3b9198c38ea78694d9e2b4cc9f20616b5cdd95b4e08c86d775af786f8.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/el-gordo-villamanin-original-v1-010d91e3b9198c38ea78694d9e2b4cc9f20616b5cdd95b4e08c86d775af786f8.jpg"
 altImagenApertura: "Un cartel del número premiado roto sobre la nieve, en una imagen promocional del documental."
 creditoImagenApertura: "Imagen: Movistar Plus"
 enlaceImagenApertura: "https://www.movistarplus.es/documentales/el-gordo-de-villamanin"

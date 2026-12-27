@@ -5,8 +5,8 @@ descripcion: "Un estudio encuentra un grupo de cúmulos estelares que ayuda a re
 categoria: espacio
 fecha: 2026-12-18
 hora: "12:00"
-imagenPortada: "/imagenes/actualidad/via-lactea-colision.jpg"
-imagenApertura: "/imagenes/actualidad/via-lactea-colision.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/via-lactea-colision-original-v1-a71f295472e863a6d65a663f1ff4aa690e494806a71d43621425a46e64d51e3d.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/via-lactea-colision-original-v1-a71f295472e863a6d65a663f1ff4aa690e494806a71d43621425a46e64d51e3d.jpg"
 altImagenApertura: "Una persona contempla un cielo nocturno lleno de estrellas desde un campo."
 creditoImagenApertura: "Manuel Torres Garcia / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/silueta-de-la-persona-de-pie-en-el-campo-de-hierba-durante-la-noche-KhGBiB_mqlg"

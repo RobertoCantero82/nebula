@@ -5,8 +5,8 @@ descripcion: "Un Falcon 9 despegó de California para la Fuerza Espacial de Esta
 categoria: espacio
 fecha: 2026-12-14
 hora: "09:00"
-imagenPortada: "/imagenes/actualidad/spacex-ussf-321.jpg"
-imagenApertura: "/imagenes/actualidad/spacex-ussf-321.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/spacex-ussf-321-original-v1-7651eec722ad116878b2a60ff7d543bf2455f43087509be2de929726b036bdab.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/spacex-ussf-321-original-v1-7651eec722ad116878b2a60ff7d543bf2455f43087509be2de929726b036bdab.jpg"
 altImagenApertura: "Cohete de SpaceX en vuelo sobre un cielo azul."
 creditoImagenApertura: "SpaceX / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/naves-espaciales-volando-por-el-cielo-pnPS3Ox_2vE"

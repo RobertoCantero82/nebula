@@ -6,8 +6,8 @@ categoria: espacio
 fecha: 2026-12-09
 hora: "10:00"
 fondoPortada: "universo"
-imagenPortada: "/imagenes/actualidad/roman-primeras-imagenes.jpg"
-imagenApertura: "/imagenes/actualidad/roman-primeras-imagenes.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/roman-primeras-imagenes-q90-v2-efbeb6498ea1014239eec3dfa3acc800edd6c7b836ac79d54ad36e8f996c8cfd.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/roman-primeras-imagenes-q90-v2-efbeb6498ea1014239eec3dfa3acc800edd6c7b836ac79d54ad36e8f996c8cfd.webp"
 altImagenApertura: "Mosaico de las primeras vistas del telescopio Roman, con nebulosas, galaxias y campos de estrellas."
 creditoImagenApertura: "NASA, Caltech/IPAC y STScI. Procesamiento: Robert Hurt, Alyssa Pagan, Joseph DePasquale, Dario Fadda, Vihang Mehta, Maxime Rizzo, Garreth Ruane y Joon Seo"
 enlaceImagenApertura: "https://ciencia.nasa.gov/universo/primeras-imagenes-telescopio-roman-nasa/"

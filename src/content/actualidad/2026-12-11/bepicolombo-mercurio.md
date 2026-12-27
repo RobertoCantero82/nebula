@@ -6,8 +6,8 @@ categoria: espacio
 fecha: 2026-12-11
 hora: "10:00"
 fondoPortada: "universo"
-imagenPortada: "/imagenes/actualidad/bepicolombo-mercurio.jpg"
-imagenApertura: "/imagenes/actualidad/bepicolombo-mercurio.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/bepicolombo-mercurio-original-v1-fc4d2c95df753691bfdc046959ac80c1fcbdf4f14c31aeb9f77a01e1c87ba3f5.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/bepicolombo-mercurio-original-v1-fc4d2c95df753691bfdc046959ac80c1fcbdf4f14c31aeb9f77a01e1c87ba3f5.jpg"
 altImagenApertura: "Mercurio visto por la cámara científica SIMBIO-SYS de BepiColombo el 18 de octubre de 2026."
 creditoImagenApertura: "ESA, imagen de la cámara SIMBIO-SYS"
 enlaceImagenApertura: "https://www.esa.int/es/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"

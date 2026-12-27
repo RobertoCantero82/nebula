@@ -19,7 +19,7 @@ pantallas:
   - etiqueta: "02 | La película"
     titulo: "El proyecto era *Blade*, con Mahershala Ali."
     tipo: imagen-cine
-    imagen: "/imagenes/actualidad/vida_corta_cine_portada.png"
+    imagen: "https://media.diarionebula.es/historico/portadas/vida_corta_cine_portada-q90-v2-f5ede42534bf8ac4165b4ee391306036acb479a35150c45ca8655ccdf3d988cd.webp"
     altImagen: "Ilustración en acuarela de una silla de director vacía, una gabardina negra, una espada envainada y un guion con las hojas en blanco."
     pieImagen: "Ilustración generada con IA para Nebula. Representación simbólica del proyecto, no una imagen del rodaje."
     texto:

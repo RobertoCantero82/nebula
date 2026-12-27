@@ -5,8 +5,8 @@ descripcion: "Skydive puede usar aplicaciones mientras ve la pantalla. OpenAI ex
 categoria: ia
 fecha: 2026-12-17
 hora: "13:00"
-imagenPortada: "/imagenes/actualidad/chatgpt-acceso-ordenador.jpg"
-imagenApertura: "/imagenes/actualidad/chatgpt-acceso-ordenador.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/chatgpt-acceso-ordenador-original-v1-9b8c4ee5919f1537d0d55dc598aedc841f70085f4f0de6126b598afba247f916.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/chatgpt-acceso-ordenador-original-v1-9b8c4ee5919f1537d0d55dc598aedc841f70085f4f0de6126b598afba247f916.jpg"
 altImagenApertura: "Pantalla de un ordenador portátil con ChatGPT abierto."
 creditoImagenApertura: "Emiliano Vittoriosi / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/un-primer-plano-de-la-pantalla-de-una-computadora-con-un-menu-en-ella-fvxNerA8uk0"

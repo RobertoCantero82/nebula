@@ -6,8 +6,8 @@ categoria: ciencia
 fecha: 2026-12-21
 hora: "14:00"
 fondoPortada: "ciencia"
-imagenPortada: "/imagenes/actualidad/pan-indigena-amazonia.jpg"
-imagenApertura: "/imagenes/actualidad/pan-indigena-amazonia.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/pan-indigena-amazonia-original-v1-901dff55fc4aebe6ea6deed830c93a0ae3ad5355d3861b6fbf7a34a38e36fba7.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/pan-indigena-amazonia-original-v1-901dff55fc4aebe6ea6deed830c93a0ae3ad5355d3861b6fbf7a34a38e36fba7.jpg"
 altImagenApertura: "Una barra de pan sobre papel. Fotografía ilustrativa que no muestra los panes amazónicos estudiados."
 creditoImagenApertura: "Doğu Tuncer / Unsplash · imagen ilustrativa"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/una-barra-de-pan-encima-de-un-pedazo-de-papel-BhhAN6b4ffk"

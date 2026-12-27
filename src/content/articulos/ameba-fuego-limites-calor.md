@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/ameba_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/ameba_portada-q90-v2-36ff466d208db455cc50c2eff8eb34c671aeb3cdd320651acc301f0892fe7444.webp"
 titulo: "Esta ameba resiste 70 °C, se reproduce a 63 °C y ha hecho tropezar a la propia NASA"
 descripcion: "Los datos de la ameba de fuego muestran cómo pierde capacidades a medida que sube la temperatura y aclaran un error de NASA en español."
 tema: "CIENCIA"

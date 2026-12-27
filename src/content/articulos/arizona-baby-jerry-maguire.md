@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/arizona-baby-jerry-maguire-encuentro.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/arizona-baby-jerry-maguire-encuentro-q90-v2-1f2f4c32631b501ea141d451d2ac6c9ab1bdc24981940662606376e599e6b782.webp"
 titulo: "'Arizona Baby' y 'Jerry Maguire' esconden una conexión que cuesta imaginar"
 descripcion: "Nicolas Cage y Tom Cruise protagonizaron dos películas muy distintas, separadas por nueve años. Hay un detalle real que las une."
 tema: "CINE"

@@ -5,8 +5,8 @@ descripcion: "Una encuesta en España apunta al uso de asistentes para las compr
 categoria: ia
 fecha: 2026-12-15
 hora: "11:00"
-imagenPortada: "/imagenes/actualidad/ia-compras-navidad.jpg"
-imagenApertura: "/imagenes/actualidad/ia-compras-navidad.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/ia-compras-navidad-original-v1-971f30eb34317a837a48b35901cc801c6f671c9bfe72bf391e5e1b4299fb5f3d.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/ia-compras-navidad-original-v1-971f30eb34317a837a48b35901cc801c6f671c9bfe72bf391e5e1b4299fb5f3d.jpg"
 altImagenApertura: "Una mujer sentada ante un ordenador portátil consulta su teléfono móvil."
 creditoImagenApertura: "Julio Lopez / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/una-mujer-sentada-frente-a-una-computadora-portatil-sosteniendo-un-telefono-celular-O3t84DQ5Wwg"

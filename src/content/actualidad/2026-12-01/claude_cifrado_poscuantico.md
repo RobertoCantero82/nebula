@@ -5,7 +5,7 @@ descripcion: "Anthropic presenta un método matemático relacionado con dos herr
 categoria: ia
 fecha: 2026-12-01
 hora: "09:00"
-imagenPortada: "/imagenes/actualidad/claude_cifrado_poscuantico_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/claude_cifrado_poscuantico_portada-q90-v2-7251fe90a7e5476af9662f64b05867e4a2d2470a90ee3c7ac7a4072373f670d8.webp"
 fondoPortada: "secreto"
 mostrarCifraInterior: false
 formato: visual

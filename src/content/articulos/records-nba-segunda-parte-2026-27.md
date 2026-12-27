@@ -4,7 +4,7 @@ descripcion: "Un triple más puede traer otro récord. Unas derrotas más, tambi
 tema: "BALONCESTO"
 categoriaClub: extra
 fecha: 2026-10-19T08:00:00+02:00
-imagenPortada: "/imagenes/records_nba_segunda_parte_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/records_nba_segunda_parte_portada-q90-v2-5fcb40dd1284a3d48c41cafa77b83b056ce170f4dd4d6e2ab9f5a5fc8bac3e50.webp"
 cifraDestacada: "71 derrotas"
 etiquetaCifra: "necesitarían los Nets para superar su peor total en la NBA"
 textoContinuo: "5 récords para celebrar y 5 para olvidar muestran las dos maneras de hacer historia en la NBA"

@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/github_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/github_portada-lossless-v2-431b39185a28d5447205d7ed2644cc1103127ec96dd737eae1091912331aa18d.webp"
 titulo: "El software que viene ya se está construyendo en GitHub"
 descripcion: "Trece repositorios muestran el avance de los productos autoalojables, los agentes de IA y las alternativas abiertas al software de suscripción."
 tema: "TECNOLOGÍA"

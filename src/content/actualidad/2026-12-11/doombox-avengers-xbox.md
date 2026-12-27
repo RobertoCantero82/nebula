@@ -5,8 +5,8 @@ descripcion: "La DOOMBOX celebra el estreno de Avengers: Doomsday con una Xbox S
 categoria: videojuegos
 fecha: 2026-12-11
 hora: "11:00"
-imagenPortada: "/imagenes/actualidad/doombox-avengers-xbox.jpg"
-imagenApertura: "/imagenes/actualidad/doombox-avengers-xbox.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/doombox-avengers-xbox-original-v1-526498f000b45dbec0e9c0a9ffc10f40445f0139c169729a20fb06d35474f7f8.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/doombox-avengers-xbox-original-v1-526498f000b45dbec0e9c0a9ffc10f40445f0139c169729a20fb06d35474f7f8.jpg"
 altImagenApertura: "Consola Xbox personalizada como Doctor Doom, con armadura plateada y capa verde, junto a su mando."
 creditoImagenApertura: "Imagen: Xbox"
 enlaceImagenApertura: "https://news.xbox.com/en-us/2026/12/10/xbox-avengers-doomsday-doombox-controller/"

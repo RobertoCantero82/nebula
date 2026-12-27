@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/apuestas_nba_beasley_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/apuestas_nba_beasley_portada-q90-v2-7abd333a4950e9a71d3abafdd4deef3ecce660d249d3ca9169b45e3d454ab10d.webp"
 titulo: "¿Se puede reconocer un partido amañado de la NBA mirando sus estadísticas?"
 descripcion: "Cuatro encuentros de Malik Beasley están bajo sospecha. Los números cuentan una historia mucho menos evidente de lo esperado."
 tema: "BALONCESTO"

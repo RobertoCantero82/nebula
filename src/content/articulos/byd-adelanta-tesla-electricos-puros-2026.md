@@ -4,7 +4,7 @@ descripcion: "BYD llega al último trimestre con 746 eléctricos de ventaja. Ana
 tema: "TECNOLOGÍA"
 categoriaClub: tecnologia
 fecha: 2026-10-15T09:00:00+02:00
-imagenPortada: "/imagenes/byd_tesla_electricos_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/byd_tesla_electricos_portada-q90-v2-21da4ce8856b04309197d7efa48427b3fa4e0ee04e194eae4e933351dd81a645.webp"
 cifraDestacada: ">99%"
 etiquetaCifra: "probabilidad estimada de que BYD termine 2026 por delante"
 textoContinuo: "BYD tiene más de un 99 % de probabilidad estimada de terminar 2026 por delante de Tesla"

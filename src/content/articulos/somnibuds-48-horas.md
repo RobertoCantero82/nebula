@@ -9,7 +9,7 @@ fecha: 2026-12-21
 hora: "12:00"
 serie: a-prueba
 etiquetasSecciones: ["EL PRODUCTO", "LA CAJA", "CARACTERÍSTICAS", "EN USO", "PRIMER VEREDICTO"]
-imagenPortada: "/imagenes/a-prueba/somnibuds/auriculares.webp"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/auriculares-original-v1-6e62cd87c959aa1a1487562a5c830f18abdf9d7559dffa83cf93c71f603b9ee9.webp"
 cifraDestacada: "85"
 etiquetaCifra: "Primera nota | provisional"
 ---
@@ -71,7 +71,7 @@ El aparato es **silencioso casi siempre**, aunque su ventilador se activa de vez
 
 Mis **primeros días** han sido **muy positivos**. Puedo dormir de lado sin que me hagan daño y ofrecen un gran sonido. El volumen no es muy alto, pero, junto con los tapones, me resulta suficiente para aislarme del exterior.
 
-![Los auriculares SomniBuds con sus tapones](/imagenes/a-prueba/somnibuds/auriculares.webp)
+![Los auriculares SomniBuds con sus tapones](https://media.diarionebula.es/historico/portadas/auriculares-original-v1-6e62cd87c959aa1a1487562a5c830f18abdf9d7559dffa83cf93c71f603b9ee9.webp)
 
 El sonido es mono: ambos auriculares reproducen la misma señal. Además, **no hace falta una aplicación específica** para escuchar audio desde un dispositivo compatible con Bluetooth.
 

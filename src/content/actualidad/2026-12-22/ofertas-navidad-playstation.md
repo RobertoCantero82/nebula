@@ -5,8 +5,8 @@ descripcion: "Sony anuncia descuentos de hasta el 75 % y recomienda consultar la
 categoria: videojuegos
 fecha: 2026-12-22
 hora: "12:00"
-imagenPortada: "/imagenes/actualidad/ofertas-navidad-playstation.png"
-imagenApertura: "/imagenes/actualidad/ofertas-navidad-playstation.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/ofertas-navidad-playstation-original-v1-87954ed34cd46eb93ee8a2983d1ccee911d098c3593f07df563763698000e724.png"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/ofertas-navidad-playstation-original-v1-87954ed34cd46eb93ee8a2983d1ccee911d098c3593f07df563763698000e724.png"
 altImagenApertura: "Imagen promocional de las ofertas navideñas de PlayStation Store."
 creditoImagenApertura: "Imagen: PlayStation"
 enlaceImagenApertura: "https://blog.es.playstation.com/2026/12/21/las-ofertas-navidenas-de-la-playstation-store-empiezan-el-21-de-diciembre/"

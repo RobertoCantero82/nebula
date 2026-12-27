@@ -4,7 +4,7 @@ descripcion: "Salvar el mundo no siempre significa controlar la situación. El h
 tema: "CINE"
 categoriaClub: extra
 fecha: 2026-11-17
-imagenPortada: "/imagenes/james_bond_pesimo_espia_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/james_bond_pesimo_espia_portada-q90-v2-a2483ef44cfacd9a58feb6f4a5972cee2b5e62a261bcbdc5cc04b0381846a49a.webp"
 cifraDestacada: "23 de 25"
 etiquetaCifra: "películas con captura documentada"
 textoContinuo: "¿Y si James Bond fuese un pésimo espía? En sus 25 películas, se pone a prueba la imagen de un héroe que lo controla todo"

@@ -5,8 +5,8 @@ descripcion: "Los dos estrenos compiten en los cines. Los ingresos y las opinion
 categoria: cine-series
 fecha: 2026-12-24
 hora: "16:00"
-imagenPortada: "/imagenes/actualidad/vengadores-dune-publico.jpg"
-imagenApertura: "/imagenes/actualidad/vengadores-dune-publico.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/vengadores-dune-publico-original-v1-954873605eaec4cb20a36de892b858b95e000819fcdc4c16fc654b569356d804.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/vengadores-dune-publico-original-v1-954873605eaec4cb20a36de892b858b95e000819fcdc4c16fc654b569356d804.jpg"
 altImagenApertura: "Público sentado en una sala de cine, en una fotografía en blanco y negro."
 creditoImagenApertura: "Daniel Guerra / Unsplash · imagen recortada"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/una-foto-en-blanco-y-negro-de-una-multitud-de-personas-MjZwrERreuY"

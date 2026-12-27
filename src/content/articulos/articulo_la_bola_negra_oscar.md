@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/bolanegra_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/bolanegra_portada-q90-v2-a82ec59ad8881767856241c711b3f032749694160168a3414778b7831b63872e.webp"
 titulo: "¿Llegará 'La bola negra' a los Oscar? Mi modelo le da muchas opciones de entrar en la preselección"
 descripcion: "Un modelo entrenado con 1.264 candidaturas estima las opciones de La bola negra de alcanzar la preselección y la nominación al Oscar."
 tema: "CINE"

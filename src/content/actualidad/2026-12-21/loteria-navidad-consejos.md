@@ -5,7 +5,7 @@ descripcion: "Un acuerdo por escrito, una copia del décimo y una revisión de l
 categoria: hazlo-facil
 fecha: 2026-12-21
 hora: "10:00"
-imagenPortada: "/imagenes/actualidad/loteria-navidad-consejos.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/loteria-navidad-consejos-original-v1-8f2dda575fb85f3c6045d8fbf07141aa30d720bfe2c401bafdbdb0713046f210.jpg"
 altImagenApertura: "Una persona sostiene un décimo de Lotería de Navidad junto a su cartera."
 creditoImagenApertura: "Imagen facilitada a través de Los 40"
 enlaceImagenApertura: "https://cloudfront-eu-central-1.images.arcpublishing.com/prisaradiolos40/5CPGW377VVEATKZFRJWRDC44U4.jpg"

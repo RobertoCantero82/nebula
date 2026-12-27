@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/starship_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/starship_portada-q90-v2-63ad0a058f191f024927c5ea6a938ca36dee85a658d640affb07b00135bfefa3.webp"
 titulo: "De explotar en el aire a desplegar 26 satélites: los datos que explican la evolución de Starship"
 descripcion: "Los datos de sus 14 vuelos revelan el accidentado camino de SpaceX hasta la órbita."
 tema: "TECNOLOGÍA"

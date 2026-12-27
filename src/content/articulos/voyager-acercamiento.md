@@ -4,7 +4,7 @@ descripcion: "Parece imposible: seguir escapando al espacio y estar cada vez má
 tema: "CIENCIA"
 categoriaClub: ciencia
 fecha: 2026-11-16
-imagenPortada: "/imagenes/voyager_acercamiento_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/voyager_acercamiento_portada-q90-v2-915aa256ebc8b30fcac6968bd3b5bf00a3863eeb015936c22e0a3409792d12cd.webp"
 cifraDestacada: "93,5 días"
 etiquetaCifra: "acercándose a la Tierra"
 textoContinuo: "La Voyager se acercó 40 millones de kilómetros a la Tierra sin cambiar de rumbo. Los datos explican cómo"

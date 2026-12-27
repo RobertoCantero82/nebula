@@ -3,7 +3,7 @@ titulo: 'Voyager 1 está a casi un día luz. ¿Por qué a veces tarda menos en c
 descripcion: 'La sonda se aleja del Sol, pero durante parte de 2026 se acercó a la Tierra. Los datos de NASA explican esa aparente contradicción.'
 tema: 'CIENCIA'
 fecha: 2026-10-22
-imagenPortada: '/nebula/imagenes/voyager_tiempo_portada.png'
+imagenPortada: 'https://media.diarionebula.es/historico/portadas/voyager_tiempo_portada-q90-v2-c9285c2cbe6c0d3c58a43180881558ca547d14be2fea8cb7f0a13ea65378c75d.webp'
 cifraDestacada: '47 h 52 min'
 etiquetaCifra: 'ida y vuelta aproximada de la señal de Voyager 1'
 metodologia: 'EDA de efemérides geométricas de JPL Horizons. Comparo seis destinos el 22 de octubre de 2026 a las 00:00 UTC, 599 posiciones de Voyager 1 cada 30 días desde 1977 y 295 posiciones diarias de 2026 desde la Tierra y desde el Sol. Distancia dividida por la velocidad de la luz y doble demora como aproximación de ida y vuelta. No son mensajes observados ni una predicción propia. Excluyo filas posteriores al corte. El hito del 18 de noviembre es una previsión publicada por NASA.'

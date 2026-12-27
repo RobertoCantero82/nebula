@@ -6,8 +6,8 @@ categoria: videojuegos
 fecha: 2026-12-04
 hora: "11:00"
 fondoPortada: "BSO"
-imagenPortada: "/imagenes/actualidad/gta-vi-album-rockstar.png"
-imagenApertura: "/imagenes/actualidad/gta-vi-album-rockstar.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/gta-vi-album-rockstar-lossless-v2-6607bc1ab8575bccaad6d89d05d8f82a9308fe7b7452688941dc008d1040499c.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/gta-vi-album-rockstar-lossless-v2-6607bc1ab8575bccaad6d89d05d8f82a9308fe7b7452688941dc008d1040499c.webp"
 altImagenApertura: "Portada y ediciones físicas de Grand Theft Auto VI: The Album, con ilustraciones azules y rosas."
 creditoImagenApertura: "Imagen: Rockstar Games"
 enlaceImagenApertura: "https://www.rockstargames.com/es/newswire/article/7599a881942544/announcing-grand-theft-auto-vi-the-album-coming-november-19"

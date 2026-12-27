@@ -5,7 +5,7 @@ descripcion: "Un mensaje que anuncia un premio puede ser un engaño. La AEPD y L
 categoria: hazlo-facil
 fecha: 2026-12-22
 hora: "14:00"
-imagenPortada: "/imagenes/actualidad/loteria-navidad-estafas.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/loteria-navidad-estafas-q90-v2-6b623c1ec59e5053a8d4746b60b10492f72fda6f5fbebb212add83da27cc1128.webp"
 altImagenApertura: "Personas hacen cola para comprar lotería de Navidad en la Puerta del Sol de Madrid."
 creditoImagenApertura: "Barcex / Wikimedia Commons, CC BY-SA 3.0, imagen recortada"
 enlaceImagenApertura: "https://commons.wikimedia.org/wiki/File:Madrid_-_Loter%C3%ADa_Navidad_-_141203_110431.jpg"

@@ -4,7 +4,7 @@ descripcion: "Mi sencillo modelo de machine learning dibuja el posible cruce ent
 tema: "TECNOLOGÍA"
 categoriaClub: tecnologia
 fecha: 2026-12-07T15:00:00+01:00
-imagenPortada: "/imagenes/cuota-electricos-portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/cuota-electricos-portada-q90-v2-5d422d0f98f04cd0703beccc39ab6af52ca57d146e4ffc10c2cad0ef1ac45485.webp"
 cifraDestacada: "1 de cada 5"
 etiquetaCifra: "coches nuevos ya es eléctrico puro"
 metodologia: "Machine learning: regresión lineal sobre la cuota mensual de turismos eléctricos puros en los microdatos de la DGT de enero de 2023 a octubre de 2026. Para cada uno de los 12 meses de prueba, de noviembre de 2025 a octubre de 2026, se entrena con los 24 meses anteriores al origen y se predice a 12 meses. Se compara con repetir la cuota del mismo mes un año antes. El cruce del 50 % prolonga la línea nueve años, mucho más allá del horizonte evaluado. El informe de ANFAC de noviembre se cita por separado."

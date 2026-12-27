@@ -5,8 +5,8 @@ descripcion: "Dos astronautas tienen previsto salir al exterior tras la avería 
 categoria: ciencia
 fecha: 2026-12-24
 hora: "11:00"
-imagenPortada: "/imagenes/actualidad/estacion-espacial-reparacion-nochebuena.jpg"
-imagenApertura: "/imagenes/actualidad/estacion-espacial-reparacion-nochebuena.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/estacion-espacial-reparacion-nochebuena-q90-v2-b29b74bc13cedd3692672b561479a0042f0472113f5853a4bdd968db0200875f.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/estacion-espacial-reparacion-nochebuena-q90-v2-b29b74bc13cedd3692672b561479a0042f0472113f5853a4bdd968db0200875f.webp"
 altImagenApertura: "Cuatro miembros de la Expedición 75 posan con adornos navideños dentro de la Estación Espacial Internacional."
 creditoImagenApertura: "NASA"
 enlaceImagenApertura: "https://www.nasa.gov/image-detail/iss075e0311075/"

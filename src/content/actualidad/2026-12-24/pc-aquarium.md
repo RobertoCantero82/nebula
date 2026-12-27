@@ -5,7 +5,7 @@ descripcion: "PC Aquarium transforma la actividad del ordenador en un fondo anim
 categoria: hazlo-facil
 fecha: 2026-12-24
 hora: "14:00"
-imagenPortada: "/imagenes/actualidad/pc-aquarium-peces.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/pc-aquarium-peces-original-v1-2c7171f45376583a2204b94f0ed31f9881f0ed16be6c8ac7b7c887f4a7016eff.jpg"
 altImagenApertura: "Pez rojo fotografiado de cerca sobre un fondo oscuro."
 creditoImagenApertura: "David Clode / Unsplash, imagen recortada"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/fotografia-de-primer-plano-de-peces-rojos-ekthrVC_DVs"

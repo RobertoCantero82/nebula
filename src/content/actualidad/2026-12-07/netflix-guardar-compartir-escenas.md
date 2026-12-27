@@ -5,7 +5,7 @@ descripcion: "La aplicación permite elegir el principio y el final de un moment
 categoria: hazlo-facil
 fecha: 2026-12-07
 hora: "12:00"
-imagenPortada: "/imagenes/actualidad/netflix-guardar-compartir-escenas.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/netflix-guardar-compartir-escenas-original-v1-f05f7f22da4a046917b2648d9ccbbfb0d3a0c5f21a464f02b6867790bb28408e.jpg"
 altImagenApertura: "Una letra N roja sobre un fondo oscuro, símbolo de Netflix."
 creditoImagenApertura: "Dima Solomin / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/un-cuadrado-negro-con-una-n-roja-sOU09hnONrQ"

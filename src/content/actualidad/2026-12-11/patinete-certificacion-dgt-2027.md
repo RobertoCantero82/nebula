@@ -5,7 +5,7 @@ descripcion: "Busca la placa y comprueba el modelo antes del 22 de enero. Si no 
 categoria: hazlo-facil
 fecha: 2026-12-11
 hora: "12:00"
-imagenPortada: "/imagenes/actualidad/patinete-certificacion-dgt-2027.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/patinete-certificacion-dgt-2027-q90-v2-967fb09c90429bbca3a22b47f1e70866ce1e43c6fda1746e7009ed1b64d481a3.webp"
 altImagenApertura: "Una mujer con casco circula en patinete eléctrico por una calle."
 creditoImagenApertura: "JavyGo / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/chica-en-vestido-rosa-montando-patinete-en-la-carretera-durante-el-dia-7f6dk5M2XMs"

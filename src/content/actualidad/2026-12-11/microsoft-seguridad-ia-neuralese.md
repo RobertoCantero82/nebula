@@ -5,8 +5,8 @@ descripcion: "La empresa propone cinco medidas de seguridad y nos descubre neura
 categoria: ia
 fecha: 2026-12-11
 hora: "09:00"
-imagenPortada: "/imagenes/actualidad/microsoft-seguridad-ia-neuralese.jpg"
-imagenApertura: "/imagenes/actualidad/microsoft-seguridad-ia-neuralese.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/microsoft-seguridad-ia-neuralese-original-v1-374f60db0359a2bfbf554279e54ee544087a3a79b12b67c2791b573e6a205f3e.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/microsoft-seguridad-ia-neuralese-original-v1-374f60db0359a2bfbf554279e54ee544087a3a79b12b67c2791b573e6a205f3e.jpg"
 altImagenApertura: "Dos figuras de robots grises sentadas en el suelo, espalda con espalda."
 creditoImagenApertura: "Brett Jordan / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/dos-figuras-de-accion-de-plastico-gris-sentadas-en-el-suelo-espalda-con-espalda-5L0R8ZqPZHk"

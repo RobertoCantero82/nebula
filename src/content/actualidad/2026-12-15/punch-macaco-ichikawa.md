@@ -6,8 +6,8 @@ categoria: ciencia
 fecha: 2026-12-15
 hora: "10:00"
 fondoPortada: "ciencia"
-imagenPortada: "/imagenes/actualidad/punch-ichikawa.png"
-imagenApertura: "/imagenes/actualidad/punch-ichikawa.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/punch-ichikawa-q90-v2-b1d5828e452a8ff7171371c08873d02543571f0c356cb5b2ca9399d40784e455.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/punch-ichikawa-q90-v2-b1d5828e452a8ff7171371c08873d02543571f0c356cb5b2ca9399d40784e455.webp"
 altImagenApertura: "Punch, un joven macaco japonés, junto a su peluche de orangután en el zoológico de Ichikawa."
 creditoImagenApertura: "Daiei Onoguchi / Wikimedia Commons · CC BY-SA 4.0 · imagen recortada"
 enlaceImagenApertura: "https://commons.wikimedia.org/wiki/File:Punch_the_Monkey_Ichikawa_City_Zoo_2026_2.png"

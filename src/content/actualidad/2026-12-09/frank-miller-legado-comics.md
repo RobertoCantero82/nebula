@@ -5,8 +5,8 @@ descripcion: "El autor de Sin City y 300 falleció a los 69 años. Una selecció
 categoria: cine-series
 fecha: 2026-12-09
 hora: "11:00"
-imagenPortada: "/imagenes/actualidad/frank-miller-batman-bence-balla-schottner.jpg"
-imagenApertura: "/imagenes/actualidad/frank-miller-batman-bence-balla-schottner.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/frank-miller-batman-bence-balla-schottner-original-v1-b8fb0c9bd20af5a49189b2161321f3a6a7f45a42e705f99745bd23b4b3b15a03.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/frank-miller-batman-bence-balla-schottner-original-v1-b8fb0c9bd20af5a49189b2161321f3a6a7f45a42e705f99745bd23b4b3b15a03.jpg"
 altImagenApertura: "Símbolo de un murciélago pintado en una pared, en una fotografía en blanco y negro."
 creditoImagenApertura: "Foto: Bence Balla-Schottner / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/foto-en-escala-de-grises-de-batarang-pintada-en-la-pared-52XDZtxnbgo"

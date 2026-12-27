@@ -4,7 +4,7 @@ descripcion: 'Reconstruí sus últimas semanas en órbita. Al principio, el mode
 tema: 'CIENCIA'
 categoriaClub: ciencia
 fecha: 2026-11-06
-imagenPortada: '/imagenes/swift_reentrada_portada.png'
+imagenPortada: 'https://media.diarionebula.es/historico/portadas/swift_reentrada_portada-q90-v2-79f22ee95e92c507bbf3440202b96ea25de2f2dedbec336e7f66313b3c421492.webp'
 cifraDestacada: '4 minutos'
 etiquetaCifra: 'entre la predicción y la caída'
 textoContinuo: "La predicción de la caída de Swift pasó de equivocarse por más de 4 días a desviarse solo 4 minutos poco antes de la reentrada"

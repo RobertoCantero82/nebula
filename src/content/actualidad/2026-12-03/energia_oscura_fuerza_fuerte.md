@@ -6,7 +6,7 @@ categoria: ciencia
 fecha: 2026-12-03
 hora: "10:00"
 fondoPortada: "universo"
-imagenPortada: "/imagenes/actualidad/energia-oscura-fuerza-fuerte-portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/energia-oscura-fuerza-fuerte-portada-q90-v2-0da246270801f92baafff5f41116ff4f8a507c2377270cc4daa985319b646861.webp"
 mostrarCifraInterior: false
 formato: visual
 pantallas:

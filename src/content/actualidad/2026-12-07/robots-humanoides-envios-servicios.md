@@ -5,8 +5,8 @@ descripcion: "Counterpoint calcula que se enviaron más de 16.000 robots humanoi
 categoria: tecnologia
 fecha: 2026-12-07
 hora: "09:00"
-imagenPortada: "/imagenes/actualidad/robots-humanoides-katja-ano.jpg"
-imagenApertura: "/imagenes/actualidad/robots-humanoides-katja-ano.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/robots-humanoides-katja-ano-original-v1-c897d5d54f5248da0894c19250830d811f8d2bda87c839cb6060534a37056b42.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/robots-humanoides-katja-ano-original-v1-c897d5d54f5248da0894c19250830d811f8d2bda87c839cb6060534a37056b42.jpg"
 altImagenApertura: "Una niña toca el dedo de una mano robótica blanca."
 creditoImagenApertura: "Katja Ano / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/photos/child-touching-white-robotic-hand-_7ceGXTAtyQ"

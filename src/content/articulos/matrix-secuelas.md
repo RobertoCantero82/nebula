@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/matrix_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/matrix_portada-q90-v2-34578682429c1b38a46e2eda4f2d67983f5df5b3dfe39bba6fabaf9944416301.webp"
 titulo: "'The Matrix' a examen: tres mitos de la saga contrastados con datos"
 descripcion: "Presupuestos, efectos visuales, lenguaje y diálogos permiten comprobar tres creencias sobre The Matrix y sus secuelas."
 tema: "CINE"

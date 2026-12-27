@@ -5,8 +5,8 @@ descripcion: "El actor que interpreta a Frodo ha explicado que 'The Hunt for Gol
 categoria: cine-series
 fecha: 2026-12-07
 hora: "11:00"
-imagenPortada: "/imagenes/actualidad/gollum-aleksas-stan.jpg"
-imagenApertura: "/imagenes/actualidad/gollum-aleksas-stan.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/gollum-aleksas-stan-original-v1-572f2c823886b07bf06108b894a1c7e6257ff200ae2f5afc3d8ae04ad0613626.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/gollum-aleksas-stan-original-v1-572f2c823886b07bf06108b894a1c7e6257ff200ae2f5afc3d8ae04ad0613626.jpg"
 altImagenApertura: "Figura de Gollum expuesta en un evento en Vilna."
 creditoImagenApertura: "Foto: Aleksas Stan / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/se-representa-a-gollum-de-el-senor-de-los-anillos-SEmqAtFolDc"

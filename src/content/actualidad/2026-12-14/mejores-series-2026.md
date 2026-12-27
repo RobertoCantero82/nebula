@@ -5,8 +5,8 @@ descripcion: "Nueve estrenos y cuatro recomendaciones más para descubrir entre 
 categoria: cine-series
 fecha: 2026-12-14
 hora: "12:00"
-imagenPortada: "/imagenes/actualidad/mejores-series-2026.jpg"
-imagenApertura: "/imagenes/actualidad/mejores-series-2026.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/mejores-series-2026-original-v1-ec1249cfa5ce04cb8249ef9a6df7a5250b5450d12ec7edf61f352fbf7bc28086.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/mejores-series-2026-original-v1-ec1249cfa5ce04cb8249ef9a6df7a5250b5450d12ec7edf61f352fbf7bc28086.jpg"
 altImagenApertura: "Un televisor antiguo encendido ilumina una habitación oscura."
 creditoImagenApertura: "Fotografía: ajing_ / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/televisor-crt-encendido-UuGGxuBfYic"

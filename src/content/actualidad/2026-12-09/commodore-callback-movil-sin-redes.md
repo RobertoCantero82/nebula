@@ -5,8 +5,8 @@ descripcion: "El Callback 8020 recupera los botones y permite usar WhatsApp, per
 categoria: tecnologia
 fecha: 2026-12-09
 hora: "09:00"
-imagenPortada: "/imagenes/actualidad/commodore-callback-starlight.jpg"
-imagenApertura: "/imagenes/actualidad/commodore-callback-starlight.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/commodore-callback-starlight-original-v1-4ffcbb9d9ba182d45b17daf80a350be8179496eb5fa6d5bbd8146465fb3cd635.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/commodore-callback-starlight-original-v1-4ffcbb9d9ba182d45b17daf80a350be8179496eb5fa6d5bbd8146465fb3cd635.jpg"
 altImagenApertura: "Un Commodore Callback 8020 transparente sostenido en una mano."
 creditoImagenApertura: "Jolla / Commodore"
 enlaceImagenApertura: "https://jolla.com/press/"

@@ -5,7 +5,7 @@ descripcion: "Localiza incidencias y consulta los avisos importantes antes de em
 categoria: hazlo-facil
 fecha: 2026-12-16
 hora: "15:00"
-imagenPortada: "/imagenes/actualidad/mapa-trafico-dgt.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/mapa-trafico-dgt-q90-v2-b6fe78b618bfd50197725b36e69ef314215e9a3b929335fd250f14f6d3be839d.webp"
 altImagenApertura: "Estelas de luces de vehículos en una carretera de montaña al anochecer."
 creditoImagenApertura: "Jonathan Bean / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/toma-de-lapso-de-tiempo-de-la-carretera-v22-zrDg3zI"

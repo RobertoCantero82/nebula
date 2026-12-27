@@ -5,8 +5,8 @@ descripcion: "Valve reúne los juegos más utilizados, los logros y otros datos 
 categoria: videojuegos
 fecha: 2026-12-16
 hora: "11:00"
-imagenPortada: "/imagenes/actualidad/steam-replay-2026.jpg"
-imagenApertura: "/imagenes/actualidad/steam-replay-2026.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/steam-replay-2026-original-v1-0d17e2fa3a283f392a8a35ae113587890c7a85f3d33f1686a88cd394c8552918.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/steam-replay-2026-original-v1-0d17e2fa3a283f392a8a35ae113587890c7a85f3d33f1686a88cd394c8552918.jpg"
 altImagenApertura: "Consola portátil con una biblioteca de videojuegos en la pantalla."
 creditoImagenApertura: "Fotografía: Gavin Phillips / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/dispositivo-de-juego-portatil-que-muestra-la-biblioteca-de-juegos-ZxX43UolNHo"

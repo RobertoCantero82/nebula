@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/conexiones_imposibles_02.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/conexiones_imposibles_02-q90-v2-eece690cb434f931c2ed5668d42acdfb428d9e33cfa69942362f1c46ea409888.webp"
 titulo: "'Big' y 'Men in Black' están conectadas: ¿a través de los datos o hay algo más?"
 descripcion: "15.741 espectadores, un director, dos hermanos y una canción que llevaba nueve años esperando."
 tema: "CINE"

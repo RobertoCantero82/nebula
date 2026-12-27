@@ -4,7 +4,7 @@ descripcion: "La cifra provincial oculta dos realidades opuestas: municipios cas
 tema: "SOCIEDAD"
 categoriaClub: extra
 fecha: 2026-11-09
-imagenPortada: "/imagenes/valencia_mapas_inundacion_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/valencia_mapas_inundacion_portada-q90-v2-0addd78f208020042dc684d8c75dc2385c528021e63d1bec71fb585e29963164.webp"
 cifraDestacada: "51,1 %"
 etiquetaCifra: "de las viviendas fuera de toda zona oficial"
 textoContinuo: "El 51,1 % de las viviendas afectadas por la DANA en Valencia estaba fuera de las zonas que los mapas oficiales señalaban como inundables"

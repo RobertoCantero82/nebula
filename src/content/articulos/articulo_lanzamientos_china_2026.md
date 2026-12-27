@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/lanzamientoschina_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/lanzamientoschina_portada-q90-v2-447060a51c7bdbd440ed2b6b3ab115530aa2766fa47bb2d3902476bda62ca9ad.webp"
 titulo: "China lanza cuatro cohetes en 45 horas: analizo los datos para saber si el país va camino de un récord"
 descripcion: "El análisis de 802 lanzamientos orbitales estima si la aceleración espacial de China puede terminar 2026 con un nuevo récord."
 tema: "TECNOLOGÍA"

@@ -5,8 +5,8 @@ descripcion: "El servicio YOYO ya admite pasajeros en algunas zonas de Cantón. 
 categoria: vehiculos-electricos
 fecha: 2026-12-23
 hora: "14:00"
-imagenPortada: "/imagenes/actualidad/xpeng-yoyo-robotaxi.jpg"
-imagenApertura: "/imagenes/actualidad/xpeng-yoyo-robotaxi.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/xpeng-yoyo-robotaxi-original-v1-fc2059ee705f3100b3e35c195a1445cdc8183112c0bfee8301cfc51ead50a7b3.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/xpeng-yoyo-robotaxi-original-v1-fc2059ee705f3100b3e35c195a1445cdc8183112c0bfee8301cfc51ead50a7b3.jpg"
 altImagenApertura: "Interior de un robotaxi de XPENG con una pantalla que muestra el tráfico y una persona en el asiento del conductor."
 creditoImagenApertura: "XPENG"
 enlaceImagenApertura: "https://www.xpeng.com/news/yoyo-robotaxi-service"

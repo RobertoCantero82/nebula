@@ -4,7 +4,7 @@ descripcion: "La demanda de electricidad permite observar cuánto se separó la 
 tema: "TECNOLOGÍA"
 categoriaClub: tecnologia
 fecha: 2026-11-11
-imagenPortada: "/imagenes/huelga_11n_demanda_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/huelga_11n_demanda_portada-q90-v2-32cfda5adfbf4b509073e6d138e4e295a403ed4876faf3a3e8a34659cba61c71.webp"
 cifraDestacada: "−3,75 %"
 etiquetaCifra: "de demanda eléctrica frente a la previsión en el conjunto del día"
 textoContinuo: "La curva eléctrica mide el impacto de la huelga general del 11N"

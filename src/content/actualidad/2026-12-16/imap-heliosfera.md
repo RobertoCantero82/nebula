@@ -6,8 +6,8 @@ categoria: espacio
 fecha: 2026-12-16
 hora: "09:00"
 fondoPortada: "universo"
-imagenPortada: "/imagenes/actualidad/imap-heliosfera.jpg"
-imagenApertura: "/imagenes/actualidad/imap-heliosfera.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/imap-heliosfera-original-v1-f26d182e1d057a166ca1f52415db68378b5c85e4eac2046b8ffaaced0006e308.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/imap-heliosfera-original-v1-f26d182e1d057a166ca1f52415db68378b5c85e4eac2046b8ffaaced0006e308.jpg"
 altImagenApertura: "Visualización científica de la heliosfera, con el viento solar y grandes regiones de plasma de distintos colores."
 creditoImagenApertura: "NASA Scientific Visualization Studio / AJ Christensen | Visualización científica"
 enlaceImagenApertura: "https://science.nasa.gov/svs/filament-structure-found-at-solar-systems-edge-with-nasas-imap/"

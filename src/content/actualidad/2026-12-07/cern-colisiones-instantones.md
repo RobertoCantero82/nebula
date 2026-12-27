@@ -6,8 +6,8 @@ categoria: ciencia
 fecha: 2026-12-07
 hora: "10:00"
 fondoPortada: "universo"
-imagenPortada: "/imagenes/actualidad/cern-colisiones-instantones.jpg"
-imagenApertura: "/imagenes/actualidad/cern-colisiones-instantones.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/cern-colisiones-instantones-q90-v2-703750913e95579ea93ddde864077fff2fa578cc02333afdbd27ba35bac27ecb.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/cern-colisiones-instantones-q90-v2-703750913e95579ea93ddde864077fff2fa578cc02333afdbd27ba35bac27ecb.webp"
 altImagenApertura: "Interior del experimento CMS del CERN, con su estructura y cableado."
 creditoImagenApertura: "Antonio Vivace / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/una-habitacion-muy-grande-llena-de-muchos-cables-cga3OMWD058"

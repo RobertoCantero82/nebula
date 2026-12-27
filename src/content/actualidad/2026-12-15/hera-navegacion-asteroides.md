@@ -6,8 +6,8 @@ categoria: espacio
 fecha: 2026-12-15
 hora: "12:00"
 fondoPortada: "universo"
-imagenPortada: "/imagenes/actualidad/hera-navegacion.jpg"
-imagenApertura: "/imagenes/actualidad/hera-navegacion.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/hera-navegacion-q90-v2-dc4b23ee1dff1105cce36519341da35b3d698738e3808356c6993d2f0fd3a983.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/hera-navegacion-q90-v2-dc4b23ee1dff1105cce36519341da35b3d698738e3808356c6993d2f0fd3a983.webp"
 altImagenApertura: "Recreación artística de la nave Hera junto a un asteroide."
 creditoImagenApertura: "ESA–Science Office | Recreación artística de Hera"
 enlaceImagenApertura: "https://www.esa.int/ESA_Multimedia/Images/2018/06/Hera_spacecraft2"

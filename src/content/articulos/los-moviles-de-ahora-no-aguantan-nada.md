@@ -4,7 +4,7 @@ descripcion: 'El Nokia 3310 entra en el debate. Comparo doce smartphones de una 
 tema: 'TECNOLOGÍA'
 categoriaClub: tecnologia
 fecha: 2026-10-20
-imagenPortada: '/imagenes/moviles_resistencia_portada.png'
+imagenPortada: 'https://media.diarionebula.es/historico/portadas/moviles_resistencia_portada-q90-v2-eac58bcea5bb87e79d617fc47bd59f27d20fcc6cdc31d4a39f36c7ed28e2124f.webp'
 cifraDestacada: '+128 %'
 etiquetaCifra: 'autonomía del Galaxy S25 frente al S6 en la prueba Wi-Fi'
 textoContinuo: "¿Los móviles de antes duraban más? El Galaxy S25 ofrece un 128 % más de autonomía Wi-Fi que el S6, pero la resistencia no se decide con una sola cifra"

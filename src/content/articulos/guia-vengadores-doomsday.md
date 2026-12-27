@@ -6,7 +6,7 @@ categoriaClub: extra
 etiquetasSecciones: ["EL CHASQUIDO", "EL MULTIVERSO", "LAS INCURSIONES", "LOS EQUIPOS", "DOCTOR DOOM", "EL REPASO"]
 fecha: 2026-12-14
 hora: "12:00"
-imagenPortada: "/imagenes/guia-vengadores-doomsday.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/guia-vengadores-doomsday-q90-v2-067cf82c8d1997d91d26ebff4c2809b92e66a32e1159406f4b204af50103dedd.webp"
 metodologia: "Guía elaborada a partir de las películas y series citadas y del material oficial de Marvel y Disney disponible hasta el 14 de diciembre de 2026. Las conexiones entre historias no garantizan que sea necesario conocerlas para entender la nueva película."
 ---
 

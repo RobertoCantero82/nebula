@@ -5,8 +5,8 @@ descripcion: "El Parlamento Europeo ha votado una propuesta para impulsar vehíc
 categoria: vehiculos-electricos
 fecha: 2026-12-17
 hora: "15:00"
-imagenPortada: "/imagenes/actualidad/europa-flotas-empresa.jpg"
-imagenApertura: "/imagenes/actualidad/europa-flotas-empresa.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/europa-flotas-empresa-q90-v2-cad48c58fc272503d58aeefbab6edfbb9b78ccf353bca369ebfcbd8ab0f02433.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/europa-flotas-empresa-q90-v2-cad48c58fc272503d58aeefbab6edfbb9b78ccf353bca369ebfcbd8ab0f02433.webp"
 altImagenApertura: "Una mujer junto a un coche azul."
 creditoImagenApertura: "JUICE / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/una-mujer-parada-junto-a-un-coche-azul-YX-BmnafcJE"

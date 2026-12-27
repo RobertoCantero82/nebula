@@ -6,7 +6,7 @@ descripcion: "Un recetario, una pantalla para tus fotos o un rincón para leer. 
 categoria: hazlo-facil
 fecha: 2026-11-30
 hora: "12:00"
-imagenPortada: "/imagenes/actualidad/tablet_vieja_nueve_usos_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/tablet_vieja_nueve_usos_portada-q90-v2-484934b7c992948518bbccee1095fcd1c0bc0426d012e460737a8164ac3b5d5a.webp"
 tituloAntesDeEmpezar: "Antes de empezar"
 tituloPasos: "Nueve ideas para darle otra vida"
 tituloResultado: "Consejo"

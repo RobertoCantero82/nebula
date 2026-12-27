@@ -4,7 +4,7 @@ descripcion: "He ordenado las horas vistas de películas y temporadas para descu
 tema: "CINE"
 categoriaClub: extra
 fecha: 2026-11-20T17:00:00+01:00
-imagenPortada: "/imagenes/netflix_miles_titulos_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/netflix_miles_titulos_portada-q90-v2-11a9f2e8c8cae4f4174adb7de278208b67e5e450d9e23a303809ffd1b23dcdab.webp"
 cifraDestacada: "775 títulos"
 etiquetaCifra: "reúnen la mitad de las horas vistas"
 textoContinuo: "Tenemos miles de títulos para elegir, pero ¿cuánto de lo que vemos se concentra en unos pocos?"

@@ -4,7 +4,7 @@ descripcion: "Precio, familia, parejas y tecnología: una comparación de 36 el�
 tema: "TECNOLOGÍA"
 categoriaClub: tecnologia
 fecha: 2026-10-07T09:00:00+02:00
-imagenPortada: "/imagenes/electricos_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/electricos_portada-q90-v2-e0d72b464ad7043c6ed078b4d48e4effb43da901f736c34a7a68a798720d0fe5.webp"
 cifraDestacada: "36"
 etiquetaCifra: "modelos eléctricos distintos, una sola versión por coche"
 textoContinuo: "36 modelos eléctricos demuestran que no existe un coche perfecto para todo el mundo"

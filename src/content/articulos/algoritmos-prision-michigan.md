@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/algoritmos_prision_portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/algoritmos_prision_portada-q90-v2-d336f4a7ecafeed8aafe0f7dac84851fec5c1608587f6696619e35c999184702.webp"
 titulo: "Michigan promete predecir mejor la violencia en prisión. El 30 % que anuncia es imposible de comprobar"
 descripcion: "El nuevo sistema decidirá niveles de seguridad sin que se conozcan su métrica ni el reparto de sus errores."
 tema: "INTELIGENCIA ARTIFICIAL"

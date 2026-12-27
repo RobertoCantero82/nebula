@@ -6,8 +6,8 @@ categoria: ciencia
 fecha: 2026-12-23
 hora: "10:00"
 fondoPortada: "ciencia"
-imagenPortada: "/imagenes/actualidad/terremoto-cacin.jpg"
-imagenApertura: "/imagenes/actualidad/terremoto-cacin.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/terremoto-cacin-original-v1-2713b24668213711f185359544569aa91ad2f175e1a7f5022ca22a66c1edfc59.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/terremoto-cacin-original-v1-2713b24668213711f185359544569aa91ad2f175e1a7f5022ca22a66c1edfc59.jpg"
 altImagenApertura: "Grieta en el asfalto de una carretera. Fotografía ilustrativa tomada en Rusia, ajena al terremoto de Cacín."
 creditoImagenApertura: "Anastasia R. / Unsplash · imagen ilustrativa"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/una-grieta-en-el-asfalto-de-una-carretera-TGDATKr4CLg"

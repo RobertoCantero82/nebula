@@ -5,8 +5,8 @@ descripcion: "El Candela P-12 se ha presentado en la ciudad india. Su fabricante
 categoria: vehiculos-electricos
 fecha: 2026-12-10
 hora: "09:00"
-imagenPortada: "/imagenes/actualidad/candela-p12-ferri.webp"
-imagenApertura: "/imagenes/actualidad/candela-p12-ferri.webp"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/candela-p12-ferri-original-v1-1639d9364cf973ab53591201644b51e1682ed77059fd6cb54c8a49eec99b5ced.webp"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/candela-p12-ferri-original-v1-1639d9364cf973ab53591201644b51e1682ed77059fd6cb54c8a49eec99b5ced.webp"
 altImagenApertura: "Un ferri eléctrico Candela P-12 se eleva sobre el agua con sus hidroalas."
 creditoImagenApertura: "Candela"
 enlaceImagenApertura: "https://candela.com/wp-content/uploads/2025/09/P-12-Nov-23-Hero-16.webp"

@@ -5,8 +5,8 @@ descripcion: "La plataforma de pagos dice que unas 500.000 tarjetas pudieron que
 categoria: tecnologia
 fecha: 2026-12-15
 hora: "09:00"
-imagenPortada: "/imagenes/actualidad/redsys-ciberataque.jpg"
-imagenApertura: "/imagenes/actualidad/redsys-ciberataque.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/redsys-ciberataque-original-v1-afef79521d7c249e9e3c430d83bbf73a78258663cf245094730c2db167e94a29.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/redsys-ciberataque-original-v1-afef79521d7c249e9e3c430d83bbf73a78258663cf245094730c2db167e94a29.jpg"
 altImagenApertura: "Una persona acerca una tarjeta a un lector de pagos junto a un plato de comida."
 creditoImagenApertura: "SumUp / Unsplash · Imagen ilustrativa de un pago presencial"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/una-persona-que-sostiene-una-tarjeta-de-credito-sobre-un-plato-de-comida-ieqmC1QlHG0"

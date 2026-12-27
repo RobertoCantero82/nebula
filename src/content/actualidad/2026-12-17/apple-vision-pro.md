@@ -5,8 +5,8 @@ descripcion: "Bloomberg informa de una caída de existencias en las tiendas de E
 categoria: tecnologia
 fecha: 2026-12-17
 hora: "09:00"
-imagenPortada: "/imagenes/actualidad/vision-pro-portada.jpg"
-imagenApertura: "/imagenes/actualidad/vision-pro-portada.jpg"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/vision-pro-portada-original-v1-0034d34bb3440ab82971d28c8b058c453c2bdf0ebb4ff91c83d553748c3c8210.jpg"
+imagenApertura: "https://media.diarionebula.es/historico/portadas/vision-pro-portada-original-v1-0034d34bb3440ab82971d28c8b058c453c2bdf0ebb4ff91c83d553748c3c8210.jpg"
 altImagenApertura: "Un visor de realidad mixta Apple Vision Pro apoyado sobre una superficie."
 creditoImagenApertura: "Bram Van Oost / Unsplash"
 enlaceImagenApertura: "https://unsplash.com/es/fotos/un-primer-plano-de-un-cepillo-de-pelo-sobre-una-mesa-Bo6nokvvKR0"

@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/trama-flea-regreso-lebowski.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/trama-flea-regreso-lebowski-q90-v2-4ada712d504c5af5e15bc32935c1014f0072735319700bfec42239f33f4e6470.webp"
 titulo: "'Regreso al futuro' y 'El gran Lebowski' compartieron a un músico que quizá no reconociste"
 descripcion: "Un desafío en un semáforo y una visita incómoda al Nota esconden una conexión inesperada entre dos mundos del cine."
 tema: "CINE"

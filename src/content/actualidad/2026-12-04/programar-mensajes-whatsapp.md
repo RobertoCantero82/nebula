@@ -6,7 +6,7 @@ categoria: hazlo-facil
 fecha: 2026-12-04
 hora: "12:00"
 fondoPortada: "horario"
-imagenPortada: "/imagenes/actualidad/programar-mensajes-whatsapp-portada.png"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/programar-mensajes-whatsapp-portada-q90-v2-3878a085de429541574b1ad9de392faa9280e2d94dcaca8a35283904c34f2cf5.webp"
 antesDeEmpezar:
   - "Te acuerdas de felicitar un cumpleaños antes de acostarte, pero todavía no ha llegado el día. Ahora puedes escribir el mensaje y dejar que WhatsApp lo envíe después."
   - "Según WhatsApp, la función sirve para mensajes de texto, fotos y vídeos, tanto en conversaciones individuales como en grupos. Puedes elegir una hora entre **10 minutos y 14 días** después de programarlo."
