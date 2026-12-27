@@ -1,7 +1,7 @@
 [
   {
     "fecha": "2026-11-23",
-    "imagen": "/imagenes/cosme/2026-11-23.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-11-23-q90-v1-c45145816c88c2541a432308e4fa134fc35e2269b9f55af435aa0be69565d606.webp",
     "ancho": 2163,
     "alto": 727,
     "vinetas": [
@@ -12,7 +12,7 @@
   },
   {
     "fecha": "2026-11-24",
-    "imagen": "/imagenes/cosme/2026-11-24.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-11-24-q90-v1-c681560b875cab85d6b198fca4696e7960eaa5be4dbf28482fe27b52cac027f0.webp",
     "ancho": 2172,
     "alto": 724,
     "vinetas": [
@@ -23,7 +23,7 @@
   },
   {
     "fecha": "2026-11-25",
-    "imagen": "/imagenes/cosme/2026-11-25.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-11-25-q90-v1-875e4881649941010214555f9d2b6682917762d0404d5d64dd475764c0fe1863.webp",
     "ancho": 2172,
     "alto": 724,
     "vinetas": [
@@ -34,7 +34,7 @@
   },
   {
     "fecha": "2026-11-26",
-    "imagen": "/imagenes/cosme/2026-11-26.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-11-26-q90-v1-be809fdaa4026a132662b458a03ea657e3a683687cffba2a8593919272769c71.webp",
     "ancho": 2172,
     "alto": 724,
     "vinetas": [
@@ -45,7 +45,7 @@
   },
   {
     "fecha": "2026-11-27",
-    "imagen": "/imagenes/cosme/2026-11-27.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-11-27-q90-v1-3da3640733c49649863126e14cca232d20622f23b3e754af107d3bedc11d9674.webp",
     "ancho": 2172,
     "alto": 724,
     "vinetas": [
@@ -56,7 +56,7 @@
   },
   {
     "fecha": "2026-11-30",
-    "imagen": "/imagenes/cosme/2026-11-30.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-11-30-q90-v1-973690015a0be488f792e24d1574788cc17c140255c7e2bf7a47cca37e10b22b.webp",
     "ancho": 2172,
     "alto": 724,
     "vinetas": [
@@ -67,7 +67,7 @@
   },
   {
     "fecha": "2026-12-01",
-    "imagen": "/imagenes/cosme/2026-12-01.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-12-01-q90-v1-e30de84bec464c4da77e83a4e7f50775d355dde5c8e28daca0a51e28921cc1de.webp",
     "ancho": 2172,
     "alto": 724,
     "vinetas": [
@@ -78,8 +78,8 @@
   },
   {
     "fecha": "2026-12-02",
-    "imagen": "/imagenes/cosme/2026-12-02.png",
-    "ancho": 2163,
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-12-02-q90-v1-6ac0bd1b741ff8aaaef69554e2d6da2200d9fc1640146976efa5980dee254cdd.webp",
+    "ancho": 2164,
     "alto": 727,
     "vinetas": [
       "A las once de la noche, Cosme mira el móvil en la cama mientras unas noticias comienzan a salir de la pantalla.",
@@ -89,8 +89,8 @@
   },
   {
     "fecha": "2026-12-03",
-    "imagen": "/imagenes/cosme/2026-12-03.png",
-    "ancho": 2163,
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-12-03-q90-v1-566ab8899e1f8b6843029d4c178d940327d358a3e6dc269fee87031e8eec5a23.webp",
+    "ancho": 2167,
     "alto": 725,
     "vinetas": [
       "Cosme espera sonriente con un cuenco de palomitas mientras la luz ilumina la pantalla.",
@@ -100,7 +100,7 @@
   },
   {
     "fecha": "2026-12-04",
-    "imagen": "/imagenes/cosme/2026-12-04.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-12-04-q90-v1-8e11254cccfbe318a0bfd044db2d3e670dbd979c6ea2515f4b6037749749b12f.webp",
     "ancho": 2172,
     "alto": 724,
     "vinetas": [
@@ -111,7 +111,7 @@
   },
   {
     "fecha": "2026-12-07",
-    "imagen": "/imagenes/cosme/2026-12-07.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-12-07-q90-v1-3f55fa2e7104a74257cb764bec5fcb73a31fef6f440ea45765a1e03dd58d9ea2.webp",
     "ancho": 2167,
     "alto": 725,
     "vinetas": [
@@ -122,7 +122,7 @@
   },
   {
     "fecha": "2026-12-09",
-    "imagen": "/imagenes/cosme/2026-12-09.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-12-09-q90-v1-20693fa44074361d31f72a2225c87c732c3c54443c7e571e30310ef076fe7517.webp",
     "ancho": 2163,
     "alto": 727,
     "vinetas": [
@@ -134,7 +134,7 @@
   {
     "fecha": "2026-12-10",
     "textoPortada": "Cosme solo quería jugar al videojuego de ‘Twin Peaks’. No esperaba que el universo de David Lynch llamara a su puerta.",
-    "imagen": "/imagenes/cosme/2026-12-10.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-12-10-q90-v1-5b99c19ca88305345f385f8c99ad317331183c11213934510ca6ca5c6e4afaba.webp",
     "ancho": 2172,
     "alto": 724,
     "vinetas": [
@@ -146,7 +146,7 @@
   {
     "fecha": "2026-12-11",
     "textoPortada": "En casa de Cosme, cuando empieza una inspección, nadie se libra.",
-    "imagen": "/imagenes/cosme/2026-12-11.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-12-11-q90-v1-bd139f4544709696cef02f88e11999e4c5c4bdcba780d557c06c515827cb6f4b.webp",
     "ancho": 2163,
     "alto": 727,
     "vinetas": [
@@ -158,7 +158,7 @@
   {
     "fecha": "2026-12-14",
     "textoPortada": "Explorando los sonidos del cosmos, hubo una revelación. Pero no era la que Cosme esperaba.",
-    "imagen": "/imagenes/cosme/2026-12-14.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-12-14-q90-v1-a864b851d0c9a075b7704d3d45d39b676567ba51717efed4d30396c525c1a328.webp",
     "ancho": 2164,
     "alto": 727,
     "vinetas": [
@@ -170,7 +170,7 @@
   {
     "fecha": "2026-12-15",
     "textoPortada": "Dina vio cómo miraba Cosme a Punch. Y supo cuál sería el regalo perfecto.",
-    "imagen": "/imagenes/cosme/2026-12-15.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-12-15-q90-v1-67075b62e13b34fd20b7d36f369e1bb2f560802995296e16b7b76f97302536d8.webp",
     "ancho": 2163,
     "alto": 727,
     "vinetas": [
@@ -182,7 +182,7 @@
   {
     "fecha": "2026-12-16",
     "textoPortada": "Antes del viaje, Cosme comprobó si había atascos. Pero el primer imprevisto estaba más cerca de lo que pensaba.",
-    "imagen": "/imagenes/cosme/2026-12-16.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-12-16-q90-v1-3f1e489d8f0ebdad4e2544d6c854184023d2f1517d4cc91faf994cef6214c21c.webp",
     "ancho": 2172,
     "alto": 724,
     "vinetas": [
@@ -194,7 +194,7 @@
   {
     "fecha": "2026-12-17",
     "textoPortada": "Cosme dejó que la inteligencia artificial trabajara por él. No contó con que el ratón también quisiera una pausa para el café.",
-    "imagen": "/imagenes/cosme/2026-12-17.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-12-17-q90-v1-805639a9ebf72691c4187a266562fef6735dfe65bfdf348a4b14cce9e573e9f7.webp",
     "ancho": 2163,
     "alto": 727,
     "vinetas": [
@@ -206,7 +206,7 @@
   {
     "fecha": "2026-12-18",
     "textoPortada": "Cosme calentó el coche antes de salir de viaje. En su interior había otros planes.",
-    "imagen": "/imagenes/cosme/2026-12-18.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-12-18-q90-v1-599d074e1986eb2a9795f0e9029d9bbade19537fc58116b781fb274652332237.webp",
     "ancho": 2163,
     "alto": 727,
     "vinetas": [
@@ -218,7 +218,7 @@
   {
     "fecha": "2026-12-21",
     "textoPortada": "Cosme ya sabe qué haría si le tocara la lotería. Lo que no sabe es cómo recuperar el décimo.",
-    "imagen": "/imagenes/cosme/2026-12-21.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-12-21-q90-v1-237054934b2974c0fd56bc084f37fe137a4bc88dad2336d416a5696e24c2b93a.webp",
     "ancho": 2163,
     "alto": 727,
     "vinetas": [
@@ -230,7 +230,7 @@
   {
     "fecha": "2026-12-22",
     "textoPortada": "Cosme apagó la tablet después de leer sobre cosas que brillan en la oscuridad. Entonces vio algo al otro lado de la puerta.",
-    "imagen": "/imagenes/cosme/2026-12-22.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-12-22-q90-v1-eb024967cefb06a2744b0b4935170fb6debabb355e68ce12e98abba126a28d4c.webp",
     "ancho": 2163,
     "alto": 727,
     "vinetas": [
@@ -242,7 +242,7 @@
   {
     "fecha": "2026-12-23",
     "textoPortada": "Cosme presentó a Dina el nuevo loro robótico. Ninguno de los dos esperaba aquella reacción.",
-    "imagen": "/imagenes/cosme/2026-12-23.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-12-23-q90-v1-9254d8f07e5be67894436f3683ecd85cb8315f44221f70a305054eb9d6fa9e0d.webp",
     "ancho": 2163,
     "alto": 727,
     "vinetas": [
@@ -254,7 +254,7 @@
   {
     "fecha": "2026-12-24",
     "textoPortada": "Cosme llenó el ordenador de peces. Dina quiso comprobar dónde se escondían.",
-    "imagen": "/imagenes/cosme/2026-12-24.png",
+    "imagen": "https://media.diarionebula.es/historico/cosme/2026-12-24-q90-v1-f2fd3838b71c9d8bb734502e15903ef6062e252b887a610ccdc800df962ece6b.webp",
     "ancho": 2163,
     "alto": 727,
     "vinetas": [

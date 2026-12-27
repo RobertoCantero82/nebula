@@ -7,7 +7,8 @@
       "bytes": 3678850,
       "optimizada": 666458,
       "ancho": 2163,
-      "alto": 727
+      "alto": 727,
+      "sha256": "574d605c7430e8d82e13aed6cc04e6439c692f5778875e09aaceb42b2755db24"
     },
     {
       "fecha": "2026-11-24",
@@ -16,7 +17,8 @@
       "bytes": 3260977,
       "optimizada": 553120,
       "ancho": 2172,
-      "alto": 724
+      "alto": 724,
+      "sha256": "835b0a3d66410f26c6bcc9c42bf7ca3bf61ed459cfb71c886bac04e0892e496d"
     },
     {
       "fecha": "2026-11-25",
@@ -25,7 +27,8 @@
       "bytes": 2929117,
       "optimizada": 481488,
       "ancho": 2172,
-      "alto": 724
+      "alto": 724,
+      "sha256": "ad22ed7bd5b76a08ee1996c3a7596197e10de392fc659de4e1bc1f3cee74c31c"
     },
     {
       "fecha": "2026-11-26",
@@ -34,7 +37,8 @@
       "bytes": 3233219,
       "optimizada": 555960,
       "ancho": 2172,
-      "alto": 724
+      "alto": 724,
+      "sha256": "be182170846807e1aac3a11e251ec8675f190a90e0a5890b96cb081a315f0e8d"
     },
     {
       "fecha": "2026-11-27",
@@ -43,7 +47,8 @@
       "bytes": 3355960,
       "optimizada": 554794,
       "ancho": 2172,
-      "alto": 724
+      "alto": 724,
+      "sha256": "92cd59d7669be3771809fb08d10810a425f44c05cf2d3204f685b1fc2e80e355"
     },
     {
       "fecha": "2026-11-30",
@@ -52,7 +57,8 @@
       "bytes": 3053047,
       "optimizada": 520092,
       "ancho": 2172,
-      "alto": 724
+      "alto": 724,
+      "sha256": "981f2fd22c24ed60943caf44a45f8af029aac271dba5ee48c022be2224d511da"
     },
     {
       "fecha": "2026-12-01",
@@ -61,7 +67,8 @@
       "bytes": 3377099,
       "optimizada": 606770,
       "ancho": 2172,
-      "alto": 724
+      "alto": 724,
+      "sha256": "bc31c63fb28317d67b31520d0dceff8f4986d0c222161f0db7384367b30c8eea"
     },
     {
       "fecha": "2026-12-02",
@@ -70,7 +77,8 @@
       "bytes": 4047798,
       "optimizada": 753740,
       "ancho": 2164,
-      "alto": 727
+      "alto": 727,
+      "sha256": "e2320311bc886ceb2e5e9ca7e361681c773d6f65fa5c25e263d4169a1be3680b"
     },
     {
       "fecha": "2026-12-03",
@@ -79,7 +87,8 @@
       "bytes": 3125073,
       "optimizada": 507558,
       "ancho": 2167,
-      "alto": 725
+      "alto": 725,
+      "sha256": "857f9ee7657b8341933c91b5792e5c656d3dfa80c4372881f7e557e381dd684a"
     },
     {
       "fecha": "2026-12-04",
@@ -88,7 +97,8 @@
       "bytes": 3352831,
       "optimizada": 573696,
       "ancho": 2172,
-      "alto": 724
+      "alto": 724,
+      "sha256": "669309a5ac1bab717a1feb4ae5c6d7c44cd2ec0e6552591617af6e81d2c3b327"
     },
     {
       "fecha": "2026-12-07",
@@ -97,7 +107,8 @@
       "bytes": 3192823,
       "optimizada": 564866,
       "ancho": 2167,
-      "alto": 725
+      "alto": 725,
+      "sha256": "330606b3f3c509deaedf63e9229cfd59d6a57ef8a106b74a1f711ce35f29722e"
     },
     {
       "fecha": "2026-12-09",
@@ -106,7 +117,8 @@
       "bytes": 3520187,
       "optimizada": 644210,
       "ancho": 2163,
-      "alto": 727
+      "alto": 727,
+      "sha256": "b606f96da7093d5f1588654628b84f24cd6c31ca199c2401738344d4b3cf26ea"
     },
     {
       "fecha": "2026-12-10",
@@ -115,7 +127,8 @@
       "bytes": 3152001,
       "optimizada": 582994,
       "ancho": 2172,
-      "alto": 724
+      "alto": 724,
+      "sha256": "4c6556ff1107738e43f62837d60b8ea96f94bd161bab7809147eac926302ed11"
     },
     {
       "fecha": "2026-12-11",
@@ -124,7 +137,8 @@
       "bytes": 2810473,
       "optimizada": 458538,
       "ancho": 2163,
-      "alto": 727
+      "alto": 727,
+      "sha256": "be4d06d74461bf47816bacec3393c77e194ef97646fc2a82dfe7352e899b0be6"
     },
     {
       "fecha": "2026-12-14",
@@ -133,7 +147,8 @@
       "bytes": 3641964,
       "optimizada": 647488,
       "ancho": 2164,
-      "alto": 727
+      "alto": 727,
+      "sha256": "af6fbcc509f5cf5658ac5d16c0c119d2cdadd76639f078c2fc0495836cebab47"
     },
     {
       "fecha": "2026-12-15",
@@ -142,7 +157,8 @@
       "bytes": 3236189,
       "optimizada": 557694,
       "ancho": 2163,
-      "alto": 727
+      "alto": 727,
+      "sha256": "9a9f4bca7c826be38039a646d847a4d343af663b18823d852475b4052434be31"
     },
     {
       "fecha": "2026-12-16",
@@ -151,7 +167,8 @@
       "bytes": 3091735,
       "optimizada": 568510,
       "ancho": 2172,
-      "alto": 724
+      "alto": 724,
+      "sha256": "7c386601a2e9de7a3695130a04280b67bb589744843748d426f53c519f2f7ecb"
     },
     {
       "fecha": "2026-12-17",
@@ -160,7 +177,8 @@
       "bytes": 3263243,
       "optimizada": 576954,
       "ancho": 2163,
-      "alto": 727
+      "alto": 727,
+      "sha256": "34f3d4ac07af0d73063ac83652fd61cd045886bc5c7e5db5bbd7fb243002acf2"
     },
     {
       "fecha": "2026-12-18",
@@ -169,7 +187,8 @@
       "bytes": 3599005,
       "optimizada": 685058,
       "ancho": 2163,
-      "alto": 727
+      "alto": 727,
+      "sha256": "a6053de9c1212a9183c61a46a790e1e4c00045f91d9c7c667287d20978c3587f"
     },
     {
       "fecha": "2026-12-21",
@@ -178,7 +197,8 @@
       "bytes": 3706281,
       "optimizada": 672926,
       "ancho": 2163,
-      "alto": 727
+      "alto": 727,
+      "sha256": "b697094db273b7e4f19d73f172c7bede5afcf28ac169e205c16d187d98401e85"
     },
     {
       "fecha": "2026-12-22",
@@ -187,7 +207,8 @@
       "bytes": 3021376,
       "optimizada": 415618,
       "ancho": 2163,
-      "alto": 727
+      "alto": 727,
+      "sha256": "e7c0acc6a208574c6c7112dcc3f4b5225441dde35f8b1dc06a3f7f24f2ee6727"
     },
     {
       "fecha": "2026-12-23",
@@ -196,7 +217,8 @@
       "bytes": 3001780,
       "optimizada": 488978,
       "ancho": 2163,
-      "alto": 727
+      "alto": 727,
+      "sha256": "ee0e1928c8c7ce3ea419fdd04de4015a46f326354a857f3f9bd3c02028bcc886"
     },
     {
       "fecha": "2026-12-24",
@@ -205,11 +227,8 @@
       "bytes": 3249741,
       "optimizada": 542596,
       "ancho": 2163,
-      "alto": 727
+      "alto": 727,
+      "sha256": "989979583986c41fddc3395eddd20d092b787ac482a5994a3b2f30feee903761"
     }
-  ],
-  "suma": [
-    75900769,
-    13180106
   ]
 }
