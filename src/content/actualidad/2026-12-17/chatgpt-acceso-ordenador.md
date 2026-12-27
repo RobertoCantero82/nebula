@@ -50,7 +50,7 @@ pantallas:
     tipo: cierre
     texto:
       - "Que Skydive pueda actuar no significa que siempre acierte. Antes de dejarle trabajar, merece la pena **cerrar lo que no quieres mostrar** y observar las acciones delicadas. Las pausas son una protección, no una garantía de que no haya errores."
-      - "La **herramienta puede ser útil** para quien necesita otra forma de manejar un ordenador. La decisión pasa por conocer sus permisos y límites, igual que ocurre con [otros riesgos de la inteligencia artificial](/nebula/actualidad/2026-12-11/microsoft-seguridad-ia-neuralese/)."
+      - "La **herramienta puede ser útil** para quien necesita otra forma de manejar un ordenador. La decisión pasa por conocer sus permisos y límites, igual que ocurre con [otros riesgos de la inteligencia artificial](/actualidad/2026-12-11/microsoft-seguridad-ia-neuralese/)."
 fuentes:
   - nombre: "OpenAI | Presentación de Skydive"
     url: "https://openai.com/index/meet-skydive/"

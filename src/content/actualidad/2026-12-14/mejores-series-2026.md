@@ -80,7 +80,7 @@ pantallas:
       - "***Blade Runner 2099*** | [Prime Video](https://www.primevideo.com/detail/0LB7N1ZYZ2AFOEXO5IJ1YUWQVF). Volver a este mundo cyberpunk siempre impone, pero entre Hunter Schafer y Michelle Yeoh es difícil no querer quedarse a explorar. Tiene ese futuro tan fascinante como poco apetecible en el que uno prefiere entrar desde el sofá."
       - "***The Ghost in the Shell*** | [Prime Video](https://www.primevideo.com/detail/0MRWXUDE3L303XFEJRNWB20S3O). Si te gusta la ciencia ficción que te entretiene mientras te deja pensando, aquí tienes para rato. Science SARU vuelve a este universo con una serie que mezcla acción, tecnología y preguntas de esas que siguen dando vueltas cuando termina el capítulo."
       - "***El mapa de los anhelos*** | [Netflix](https://www.netflix.com/es/title/81750599). Prepara los pañuelos, pero también déjate llevar. Es una historia de pérdida y de aprender a seguir adelante que sabe encontrar momentos de luz incluso cuando sus personajes lo están pasando realmente mal."
-      - "Y si te apetece seguir explorando mundos conocidos, también puedes leer cómo [*Twin Peaks* prepara su regreso como videojuego](/nebula/actualidad/2026-12-10/twin-peaks-the-game/)."
+      - "Y si te apetece seguir explorando mundos conocidos, también puedes leer cómo [*Twin Peaks* prepara su regreso como videojuego](/actualidad/2026-12-10/twin-peaks-the-game/)."
     videos:
       - parrafo: 1
         videoId: "C4ZZQcQjnxI"

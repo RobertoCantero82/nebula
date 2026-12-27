@@ -26,7 +26,7 @@ pantallas:
     videoId: "oDOgIH9jj5g"
     pieImagen: "La Cuna de Halicarnaso resume el proceso de evolución humana y presenta distintas especies de nuestros antepasados y parientes. El vídeo es anterior al estudio."
     texto:
-      - "Los **neandertales** fueron un grupo humano que vivió en Eurasia. Su historia también ha dejado huellas en [el ADN de personas actuales](/nebula/actualidad/2026-11-18/neandertal-adn-esquizofrenia/)."
+      - "Los **neandertales** fueron un grupo humano que vivió en Eurasia. Su historia también ha dejado huellas en [el ADN de personas actuales](/actualidad/2026-11-18/neandertal-adn-esquizofrenia/)."
       - "El vídeo ofrece contexto sobre la **evolución humana**. No explica el hallazgo de Les Pradelles ni forma parte de la investigación."
   - etiqueta: "03 | Las pistas"
     titulo: "¿Qué comparó el equipo?"

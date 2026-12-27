@@ -118,4 +118,4 @@ Solo siete de los catorce vuelos ampliaron la frontera técnica estudiada. Los d
 
 La llegada a órbita no elimina los problemas pendientes ni convierte a Starship en un sistema completamente reutilizable. Sí muestra algo más concreto: **el vehículo orbital surgió de acumular avances que rara vez aparecieron juntos** y que, en varias ocasiones, parecieron desaparecer antes de regresar.
 
-Puedes revisar los datos, reproducir los gráficos y consultar la clasificación de los hitos técnicos en el **[notebook de Jupyter del análisis de Starship](/analisis/analisis-evolucion-starship.ipynb)**.
+Puedes revisar los datos, reproducir los gráficos y consultar la clasificación de los hitos técnicos en el **[notebook de Jupyter del análisis de Starship](/analisis/analisis_evolucion_starship.ipynb)**.

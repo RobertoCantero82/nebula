@@ -79,9 +79,9 @@ La historia, por ahora, tiene dos respuestas. Tesla comunica que ha pasado de pr
 
 Este es un **análisis exploratorio de datos (EDA)** de ocho registros seleccionados y transcritos de cuatro informes trimestrales de Tesla: cierre de 2025 y los tres primeros trimestres de 2026. Se comparan estados, planes y capacidad declarados; no se hace una predicción ni una auditoría independiente. Corte: 4 de diciembre de 2026. El cuaderno usa el archivo de datos incluido y funciona sin descargar paquetes adicionales.
 
-- [Cuaderno reproducible](/nebula/analisis/tesla-promesas-produccion/cronologia.ipynb)
-- [Datos de la cronología](/nebula/analisis/tesla-promesas-produccion/cronologia.csv)
-- [Fuentes y límites](/nebula/analisis/tesla-promesas-produccion/fuentes.md)
+- [Cuaderno reproducible](/analisis/tesla-promesas-produccion/cronologia.ipynb)
+- [Datos de la cronología](/analisis/tesla-promesas-produccion/cronologia.csv)
+- [Fuentes y límites](/analisis/tesla-promesas-produccion/fuentes.md)
 - [Informe de cierre de 2025, Tesla](https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf)
 - [Primer trimestre de 2026, Tesla](https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q1-2026-Update.pdf)
 - [Segundo trimestre de 2026, Tesla](https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q2-2026-Update.pdf)

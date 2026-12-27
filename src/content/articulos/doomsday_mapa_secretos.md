@@ -59,4 +59,4 @@ El mapa deja filtrar los detalles reportados, las hipótesis y el contexto ofici
 - [ScreenCrush](https://screencrush.com/avengers-doomsday-final-trailer-full-easter-egg-breakdown/)
 - [Ars Technica](https://arstechnica.com/culture/2026/11/marvel-crams-every-superhero-ever-into-avengers-doomsday-final-trailer/)
 
-[Cuaderno de preparación](/nebula/analisis/doomsday_mapa/01_preparacion.ipynb) · [EDA ejecutado](/nebula/analisis/doomsday_mapa/02_eda.ipynb) · [Datos CSV](/nebula/analisis/doomsday_mapa/pistas.csv)
+[Cuaderno de preparación](/analisis/doomsday_mapa/01_preparacion.ipynb) · [EDA ejecutado](/analisis/doomsday_mapa/02_eda.ipynb) · [Datos CSV](/analisis/doomsday_mapa/pistas.csv)

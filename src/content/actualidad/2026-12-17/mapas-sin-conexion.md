@@ -24,7 +24,7 @@ pasos:
   - titulo: "Usa la ruta y conoce sus límites"
     texto:
       - "Si la conexión falla o es lenta, Google Maps puede darte indicaciones para conducir siempre que **toda la ruta esté dentro de los mapas descargados**."
-      - "Sin conexión **no tendrás información del tráfico ni rutas alternativas**. Tampoco podrás obtener indicaciones para ir a pie, en bicicleta o en transporte público. Antes de salir, puedes consultar también el [mapa de tráfico de la DGT](/nebula/actualidad/2026-12-16/mapa-trafico-dgt/)."
+      - "Sin conexión **no tendrás información del tráfico ni rutas alternativas**. Tampoco podrás obtener indicaciones para ir a pie, en bicicleta o en transporte público. Antes de salir, puedes consultar también el [mapa de tráfico de la DGT](/actualidad/2026-12-16/mapa-trafico-dgt/)."
   - titulo: "Mantén el mapa actualizado"
     texto:
       - "Los mapas descargados caducan. Para revisarlos, vuelve a **Mapas sin conexión**, selecciona el que necesites y toca **Actualizar** si está caducado o a punto de caducar."

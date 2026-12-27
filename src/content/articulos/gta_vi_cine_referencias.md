@@ -107,4 +107,4 @@ Lo que sí permite el catálogo es cambiar la pregunta. Además de buscar qué p
 - [Ghostbusters News](https://www.patreon.com/ghostbustersnews/posts/grand-theft-auto-176112465)
 - [Reddit · propuesta sobre Los Soprano](https://www.reddit.com/r/thesopranos/comments/1y09mg2/sopranos_homage_in_grand_theft_auto_vi_that_made/)
 
-[Preparación de datos](/nebula/analisis/gta_vi_cine/01_preparacion.ipynb) · [EDA ejecutado](/nebula/analisis/gta_vi_cine/02_eda.ipynb) · [Datos CSV](/nebula/analisis/gta_vi_cine/referencias.csv) · [Fuentes y notas](/nebula/analisis/gta_vi_cine/fuentes.json) · [Decisiones y exclusiones](/nebula/analisis/gta_vi_cine/exclusiones.json)
+[Preparación de datos](/analisis/gta_vi_cine/01_preparacion.ipynb) · [EDA ejecutado](/analisis/gta_vi_cine/02_eda.ipynb) · [Datos CSV](/analisis/gta_vi_cine/referencias.csv) · [Fuentes y notas](/analisis/gta_vi_cine/fuentes.json) · [Decisiones y exclusiones](/analisis/gta_vi_cine/exclusiones.json)

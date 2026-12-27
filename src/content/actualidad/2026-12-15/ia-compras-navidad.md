@@ -50,7 +50,7 @@ pantallas:
     tipo: cierre
     texto:
       - "Un asistente puede ahorrar tiempo y sugerir opciones que no conocías. Pero que una marca aparezca en la respuesta **no demuestra por sí solo que sea la mejor** ni que el precio siga vigente."
-      - "Pedir las **fuentes y contrastarlas** ayuda a decidir con más información. Como ocurre con [otros riesgos de la IA](/nebula/actualidad/2026-12-11/microsoft-seguridad-ia-neuralese/), conviene distinguir lo que dice una herramienta de lo que podemos comprobar."
+      - "Pedir las **fuentes y contrastarlas** ayuda a decidir con más información. Como ocurre con [otros riesgos de la IA](/actualidad/2026-12-11/microsoft-seguridad-ia-neuralese/), conviene distinguir lo que dice una herramienta de lo que podemos comprobar."
 fuentes:
   - nombre: "Observatorio Cetelem | Compras navideñas en España"
     url: "https://elobservatoriocetelem.es/el-gasto-navideno-previsto-por-los-espanoles-crece-un-4-y-supera-los-600-e/"

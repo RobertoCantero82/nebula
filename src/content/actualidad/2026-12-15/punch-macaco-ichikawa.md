@@ -50,7 +50,7 @@ pantallas:
     titulo: "Una vida breve seguida desde lejos"
     tipo: cierre
     texto:
-      - "La historia de Punch **despertó cariño** dentro y fuera de Japón. Su caso también recuerda que conocer la salud de un animal exige pruebas, igual que ocurre al [estudiar a las ballenas a partir de su soplo](/nebula/actualidad/2026-11-18/ballenas-mocos-drones-adn/)."
+      - "La historia de Punch **despertó cariño** dentro y fuera de Japón. Su caso también recuerda que conocer la salud de un animal exige pruebas, igual que ocurre al [estudiar a las ballenas a partir de su soplo](/actualidad/2026-11-18/ballenas-mocos-drones-adn/)."
       - "Por ahora, **el zoo se ha comprometido a compartir lo que averigüe**. Hasta entonces, encontrar un parásito y saber por qué murió son dos cosas distintas."
 fuentes:
   - nombre: "Ayuntamiento de Ichikawa | Comunicado del 11 de diciembre"

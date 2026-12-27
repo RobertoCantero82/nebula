@@ -27,7 +27,7 @@ pasos:
       - "Los avisos pueden referirse a **obras, cortes, retenciones o condiciones meteorológicas**. Una incidencia puede cambiar mientras viajas, así que revisa el mapa de nuevo antes de salir."
   - titulo: "Prepara el viaje si hay nieve"
     texto:
-      - "Si encuentras un **aviso por nieve o hielo**, o te preocupa una [ola de frío](/nebula/actualidad/2026-12-10/ola-frio-aemet/), consulta las restricciones y prepara el vehículo y el equipo adecuados para las condiciones previstas. La DGT también ofrece en su [página de información de tráfico](https://www.dgt.es/es/el-trafico/camaras-de-trafico/) listados de carreteras afectadas."
+      - "Si encuentras un **aviso por nieve o hielo**, o te preocupa una [ola de frío](/actualidad/2026-12-10/ola-frio-aemet/), consulta las restricciones y prepara el vehículo y el equipo adecuados para las condiciones previstas. La DGT también ofrece en su [página de información de tráfico](https://www.dgt.es/es/el-trafico/camaras-de-trafico/) listados de carreteras afectadas."
       - "En el vídeo que encontrarás más abajo, por cierto, puedes encontrar **consejos de conducción sobre nieve**. Como con cualquier recomendación, adapta tus decisiones a las condiciones reales de la vía."
 resultado: "Tendrás una primera idea de las incidencias que afectan a tu trayecto y podrás **preparar la salida con más información**. El mapa es informativo y la situación puede cambiar."
 consejo: "Consulta el mapa **antes de conducir** o pide a un acompañante que lo revise. Sigue siempre la señalización y las indicaciones de los agentes. Si necesitas ampliar información, la DGT ofrece el teléfono 011."

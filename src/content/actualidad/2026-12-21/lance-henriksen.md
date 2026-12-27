@@ -50,7 +50,7 @@ pantallas:
     tipo: cierre
     texto:
       - "Su **filmografía** también incluye *Encuentros en la tercera fase*, *Elegidos para la gloria* y *Falling*. Ese recorrido muestra a un intérprete que pasó por la ciencia ficción, el terror y el drama."
-      - "Recordar a Bishop es una buena forma de volver a verlo. También lo es descubrir a Frank Black o cualquiera de los personajes que interpretó durante décadas. **Si buscas más historias** para ver, puedes consultar [mi selección de series de 2026](/nebula/actualidad/2026-12-14/mejores-series-2026/)."
+      - "Recordar a Bishop es una buena forma de volver a verlo. También lo es descubrir a Frank Black o cualquiera de los personajes que interpretó durante décadas. **Si buscas más historias** para ver, puedes consultar [mi selección de series de 2026](/actualidad/2026-12-14/mejores-series-2026/)."
 fuentes:
   - nombre: "Globos de Oro | Lance Henriksen"
     url: "https://goldenglobes.com/person/lance-henriksen/"

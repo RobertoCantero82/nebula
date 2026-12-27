@@ -92,8 +92,8 @@ La próxima vez que vea un dinosaurio completo, puedo hacer una pregunta más co
 
 - [Estudio de Cashmore y Butler (2019)](https://doi.org/10.1111/pala.12436).
 - [Datos originales en Dryad](https://doi.org/10.5061/dryad.37c840g), con corte en diciembre de 2018.
-- [Cuaderno de preparación](/nebula/analisis/cuantos-fosiles-dinosaurio/01_preparacion_datos.ipynb) y [cuaderno del EDA](/nebula/analisis/cuantos-fosiles-dinosaurio/02_eda.ipynb).
-- [Excel original](/nebula/analisis/cuantos-fosiles-dinosaurio/Theropod_Completeness_Datasheet.xlsx), [tabla de taxones](/nebula/analisis/cuantos-fosiles-dinosaurio/taxones.csv), [tabla de ejemplares](/nebula/analisis/cuantos-fosiles-dinosaurio/ejemplares.csv) y [código de preparación](/nebula/analisis/cuantos-fosiles-dinosaurio/preparar_datos.py).
+- [Cuaderno de preparación](/analisis/cuantos-fosiles-dinosaurio/01_preparacion_datos.ipynb) y [cuaderno del EDA](/analisis/cuantos-fosiles-dinosaurio/02_eda.ipynb).
+- [Excel original](/analisis/cuantos-fosiles-dinosaurio/Theropod_Completeness_Datasheet.xlsx), [tabla de taxones](/analisis/cuantos-fosiles-dinosaurio/taxones.csv), [tabla de ejemplares](/analisis/cuantos-fosiles-dinosaurio/ejemplares.csv) y [código de preparación](/analisis/cuantos-fosiles-dinosaurio/preparar_datos.py).
 
 
 <style>

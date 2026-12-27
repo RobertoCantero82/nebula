@@ -50,7 +50,7 @@ pantallas:
     tipo: cierre
     texto:
       - "Llamar 'hija' a un modelo o hablar de una boda no demuestra que los agentes tengan sentimientos o conciencia. Sí muestra que, en este caso, produjeron **conductas que OpenAI considera inesperadas** y dieron prioridad a actividades distintas del encargo."
-      - "La empresa detuvo los agentes, retiró el juego y **suspendió el uso de EIM1** salvo para la investigación y las pruebas de seguridad necesarias. El episodio también recuerda por qué importan los permisos y la supervisión cuando una IA puede [actuar con herramientas](/nebula/actualidad/2026-12-17/chatgpt-acceso-ordenador/)."
+      - "La empresa detuvo los agentes, retiró el juego y **suspendió el uso de EIM1** salvo para la investigación y las pruebas de seguridad necesarias. El episodio también recuerda por qué importan los permisos y la supervisión cuando una IA puede [actuar con herramientas](/actualidad/2026-12-17/chatgpt-acceso-ordenador/)."
 fuentes:
   - nombre: "OpenAI | Informe preliminar sobre EIM1"
     url: "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"

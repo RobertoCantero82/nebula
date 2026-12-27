@@ -50,7 +50,7 @@ pantallas:
     tipo: cierre
     texto:
       - "El Ayuntamiento dice que evaluará la aceptación, la utilidad y el impacto social de la experiencia. También afirma que deberá **proteger la privacidad y los datos personales** de quienes participen."
-      - "La pregunta es si una mascota electrónica puede aportar apoyo en casa sin desplazar el contacto humano. Los [robots también empiezan a llegar a otros servicios](/nebula/actualidad/2026-12-07/robots-humanoides-envios-servicios/), aunque con formas y tareas distintas. El consistorio insiste en que **el loro no sustituirá a familias, profesionales ni servicios de atención**."
+      - "La pregunta es si una mascota electrónica puede aportar apoyo en casa sin desplazar el contacto humano. Los [robots también empiezan a llegar a otros servicios](/actualidad/2026-12-07/robots-humanoides-envios-servicios/), aunque con formas y tareas distintas. El consistorio insiste en que **el loro no sustituirá a familias, profesionales ni servicios de atención**."
 fuentes:
   - nombre: "Ayuntamiento de Estepona | Anuncio del proyecto piloto"
     url: "https://www.estepona.es/noticias/el-ayuntamiento-pondra-en-marcha-un-proyecto-piloto-con-mascotas-roboticas-dotadas-de-inteligencia-artificial-para-acompanar-a-personas-mayores"
