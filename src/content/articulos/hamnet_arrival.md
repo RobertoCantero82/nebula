@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/hamnet_arrival.webp"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/hamnet-arrival-original-v1-ae22bd5afc9683083847226228ff22685dcb6d10389ef7e6618e9499e0669fd4.webp"
 titulo: "'Hamnet' y 'Arrival' esconden una conexión que quizá has sentido sin darte cuenta"
 descripcion: "Shakespeare, una lingüista y nueve años de distancia. Dos películas aparentemente alejadas comparten un detalle que cambia la forma de acercarse a ellas."
 tema: "CINE"

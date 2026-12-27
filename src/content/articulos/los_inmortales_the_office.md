@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/los_inmortales_the_office.webp"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/los-inmortales-the-office-original-v1-306ec19c80aa171cbc8f5bbb1942596f149e4bac5fc211010da3554d35b18033.webp"
 titulo: "Esta sí que no la has visto venir: 'Los inmortales' esconde una conexión con 'The Office'"
 descripcion: "Una espada, una oficina y diecinueve años de distancia. La pista que une estas dos ficciones está escrita en un rincón de la pantalla."
 tema: "CINE"

@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/la-busqueda-dexter-portada.webp"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/la-busqueda-dexter-portada-original-v1-29e9a4ddc4d920b9cb31b5948415f1fbf9428f0cfc7fcae77d3597bb0ac077b3.webp"
 titulo: "La conexión entre 'La búsqueda' y 'Dexter' estaba delante de nosotros"
 descripcion: "Una aventura en busca de un tesoro y una serie criminal esconden una conexión que quizá se te haya pasado por alto."
 tema: "CINE"

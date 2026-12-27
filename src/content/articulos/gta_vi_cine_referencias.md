@@ -4,7 +4,7 @@ descripcion: "De la pareja de 'Bonnie y Clyde' al coche de 'A todo gas': un cat�
 tema: "CINE"
 categoriaClub: extra
 fecha: 2026-11-26T15:00:00+01:00
-imagenPortada: "/imagenes/gta_vi_cine_portada.webp"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/gta-vi-cine-portada-original-v1-0c55bb9f28e56d5c7f83cc9b600ecf37cde982fe017fbc57bff1f0fe3bdffdeb.webp"
 cifraDestacada: "38"
 etiquetaCifra: "referencias y pistas documentadas"
 metodologia: "EDA de una selección manual de cobertura y declaraciones, consultadas el 26/11/2026. Una obra o familia por ficha; 14 influencias declaradas (cuatro referentes generales del estudio), 15 referencias reportadas y nueve pistas pendientes. Fuentes por fila, límites y exclusiones. Sin revisión visual completa por Nebula ni pretensión de exhaustividad. No estima el total de homenajes del juego."

@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/aves_ruidosas_portada.webp"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/aves-ruidosas-portada-original-v1-8c39f5fffa5f068234324739baee746321c938f132d37150c77ac68a0fdaf80b.webp"
 titulo: "El concurso para encontrar el ave más ruidosa tenía una regla injusta"
 descripcion: "Tres aves parecían disputarse el récord mundial. Al darles las mismas oportunidades, la campeona cambió."
 tema: "CIENCIA"

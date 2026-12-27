@@ -4,7 +4,7 @@ descripcion: "La atención ya está cayendo. Un modelo experimental anticipa cu�
 tema: "TECNOLOGÍA"
 categoriaClub: tecnologia
 fecha: 2026-11-23T15:00:00+01:00
-imagenPortada: "/imagenes/gta_vi_fiebre_portada.webp"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/gta-vi-fiebre-portada-original-v1-a24850f1ca927c4c83f56d8ca6d545eb400a2d5fd79ebffd64c31d67c21d6616.webp"
 cifraDestacada: "12 %"
 etiquetaCifra: "del estreno: previsión para la tercera semana"
 textoContinuo: "¿Cuánto dura la curiosidad cuando por fin llega el juego que llevabas años esperando?"

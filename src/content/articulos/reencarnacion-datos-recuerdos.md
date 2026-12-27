@@ -1,5 +1,5 @@
 ---
-imagenPortada: "/imagenes/reencarnacion_portada.webp"
+imagenPortada: "https://media.diarionebula.es/historico/portadas/reencarnacion-portada-original-v1-f24fb0cbf22fc963898051d625605bf89c0694214db6e08ef770c7af2b6116cc.webp"
 titulo: "¿Qué revelan realmente 1.678 supuestos casos de reencarnación?"
 descripcion: "Estos relatos sitúan los nuevos nacimientos más cerca de las muertes inesperadas. Los datos revelan el verdadero alcance del patrón."
 tema: "CIENCIA"
