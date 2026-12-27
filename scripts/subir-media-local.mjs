@@ -42,7 +42,7 @@ async function credenciales(){
  if(id||key){if(!id||!key)throw Error('Falta una de las dos credenciales R2.');return {accessKeyId:id,secretAccessKey:key};}
  if(process.platform!=='win32')throw Error('Configura las credenciales R2 en el entorno de ejecución autorizado.');
  // Lee exclusivamente la credencial que Roberto guarda de forma deliberada en su perfil Windows.
- const comando="$ErrorActionPreference='Stop'; $p=Join-Path $env:LOCALAPPDATA 'Nebula\\R2-Credencial.xml'; if(!(Test-Path -LiteralPath $p)){throw 'Falta la credencial local'}; $c=Import-Clixml -LiteralPath $p; @{accessKeyId=$c.UserName;secretAccessKey=$c.GetNetworkCredential().Password}|ConvertTo-Json -Compress";
+ const comando="$ErrorActionPreference='Stop'; $p=Join-Path $env:USERPROFILE 'AppData\\Local\\Nebula\\R2-Credencial.xml'; if(!(Test-Path -LiteralPath $p)){$p=Join-Path $env:LOCALAPPDATA 'Nebula\\R2-Credencial.xml'}; if(!(Test-Path -LiteralPath $p)){throw 'Falta la credencial local'}; $c=Import-Clixml -LiteralPath $p; @{accessKeyId=$c.UserName;secretAccessKey=$c.GetNetworkCredential().Password}|ConvertTo-Json -Compress";
  let valor;
  try{const r=await exec('powershell.exe',['-NoProfile','-NonInteractive','-Command',comando],{windowsHide:true,timeout:10000});valor=JSON.parse(r.stdout.trim());}catch{throw Error('Falta configurar R2 en este ordenador o no se puede leer su credencial. Ejecuta npm run media:configurar; no pegues claves en el chat.');}
  if(!valor?.accessKeyId||!valor?.secretAccessKey)throw Error('La credencial local de R2 no es válida');
