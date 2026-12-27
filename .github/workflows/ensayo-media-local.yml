@@ -1,3 +1,4 @@
+# Validar también la versión final del acceso local Windows.
 name: Ensayo de subida local de imágenes y control de Git
 on:
   push:
