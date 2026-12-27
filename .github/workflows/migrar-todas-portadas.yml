@@ -1,0 +1,122 @@
+name: Migración masiva de todas las portadas históricas, sin publicar
+on:
+  push:
+    branches: [migrar-todas-portadas-nebula]
+    paths: ['.github/workflows/migrar-todas-portadas.yml']
+permissions:
+  contents: read
+jobs:
+  migrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - name: Inventario de todas las portadas locales y respaldo exacto
+        run: |
+          node scripts/prueba-migracion-todas-portadas.mjs inventario
+          python - <<'PY'
+          import json,os,zipfile,hashlib
+          from pathlib import Path
+          d=Path(os.environ['RUNNER_TEMP'],'nebula-portadas-migracion')
+          src=d/'respaldo'
+          filas=json.loads((d/'inventario.json').read_text())['filas']
+          out=d/'Nebula-respaldo-portadas-restantes.zip'
+          with zipfile.ZipFile(out,'w',zipfile.ZIP_STORED) as z:
+              for f in filas: z.write(src/f['path'],f['path'])
+              z.write(src/'inventario.json','inventario.json')
+              z.writestr('LEEME.txt','Conservar el ZIP fuera del repositorio. Contiene las rutas originales y sus hashes. Para recuperar un original, consultar inventario.json y restaurar el archivo de la ruta exacta. La redirección activa debe corregirse o restaurar el destino R2 si falla.\n')
+          with zipfile.ZipFile(out) as z:
+              assert z.testzip() is None
+              for f in filas: assert hashlib.sha256(z.read(f['path'])).hexdigest()==f['source_sha256'],f['path']
+          print('RESPALDO_VERIFICADO',len(filas),out.stat().st_size)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Nebula-respaldo-portadas-restantes
+          path: ${{ runner.temp }}/nebula-portadas-migracion/Nebula-respaldo-portadas-restantes.zip
+          retention-days: 30
+          compression-level: 0
+      - name: Optimizar y copiar cada portada en R2, conservando tamaño y verificando bytes
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_EC2_METADATA_DISABLED: 'true'
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+        run: node scripts/prueba-migracion-todas-portadas.mjs subir
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Nebula-inventario-todas-portadas
+          path: ${{ runner.temp }}/nebula-portadas-migracion/mapa.json
+          retention-days: 30
+      - name: Reescribir referencias y retirar las copias solo en el entorno de prueba
+        run: |
+          python - <<'PY'
+          import json,os,subprocess,re
+          from pathlib import Path
+          from urllib.parse import quote
+          dir=Path(os.environ['RUNNER_TEMP'],'nebula-portadas-migracion')
+          filas=json.loads((dir/'mapa.json').read_text()); replacements={}
+          for f in filas:
+              path=f['path'].removeprefix('public'); enc=quote(path,safe='/')
+              for variant in {path,enc}:
+                  for prefix in ['https://diarionebula.es','http://diarionebula.es','https://www.diarionebula.es','http://www.diarionebula.es','https://robertocantero82.github.io/nebula','']:
+                      replacements[prefix+variant]=f['url']
+          alternatives='|'.join(re.escape(s) for s in sorted(replacements,key=len,reverse=True))
+          pat=re.compile(r'(?<![\w/:])(?:'+alternatives+r')(?![\w./%-])')
+          changed=[]
+          suffixes={'.md','.mdx','.astro','.js','.mjs','.ts','.tsx','.jsx','.json','.html','.css','.scss','.svg','.xml','.txt','.yml','.yaml'}
+          for file in subprocess.check_output(['git','ls-files','-z','src','public']).decode().split('\0'):
+              if not file: continue
+              p=Path(file)
+              if p.suffix.lower() not in suffixes: continue
+              try: s=p.read_text()
+              except UnicodeDecodeError: continue
+              new,count=pat.subn(lambda m:replacements[m.group()],s)
+              if count:
+                  p.write_text(new)
+                  changed.append(file)
+                  print('ARCHIVO_MODIFICADO',file,count,flush=True)
+          (dir/'modificados.json').write_text(json.dumps(changed))
+          assert changed
+          for f in filas: Path(f['path']).unlink()
+          print('BYTES_RETIRADOS_SOLO_PRUEBA',sum(f['bytes'] for f in filas),'ARCHIVOS',len(filas),'FUENTES_MODIFICADAS',len(changed))
+          PY
+      - name: Probar la web generada sin desplegar
+        run: |
+          node scripts/preparar-cosme-historico-r2.mjs
+          npm run build
+          node scripts/preparar-cosme-historico-r2.mjs --limpiar
+      - name: Comprobar todas las antiguas rutas y portadas activas en las páginas generadas
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from urllib.parse import quote
+          filas=json.loads(Path(os.environ['RUNNER_TEMP'],'nebula-portadas-migracion','mapa.json').read_text()); d=Path('dist')
+          nombres={}; encontradas=set(); tarjetas=set(); refs=[]
+          for f in filas:
+              assert not (d/f['path'].removeprefix('public/')).exists()
+              p=f['path'].removeprefix('public/')
+              for variant in {p,quote(p,safe='/')}: nombres[variant.encode()]=f['path']
+          for p in d.rglob('*'):
+              if p.is_file() and p.suffix.lower() in {'.html','.xml','.json','.js','.css','.txt','.svg','.webmanifest','.md','.mjs'}:
+                  s=p.read_bytes()
+                  for fragment,path in nombres.items():
+                      if fragment in s: refs.append((str(p),path))
+                  if p.suffix=='.html':
+                      for f in filas:
+                          url=f['url'].encode()
+                          if url in s: encontradas.add(f['path'])
+                          if (b'<meta property="og:image" content="'+url+b'"') in s: tarjetas.add(f['path'])
+          print('REFERENCIAS_ANTIGUAS',json.dumps(refs))
+          print('IMAGENES_EN_HTML',len(encontradas),'TARJETAS',len(tarjetas),'PAGINAS',len(list(d.rglob('*.html'))))
+          assert not refs
+          print('VERIFICADO: todas las copias de portadas fuera de dist, sin referencias antiguas.')
+          PY
