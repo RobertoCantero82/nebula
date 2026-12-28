@@ -51,7 +51,7 @@ pantallas:
     tipo: cierre
     texto:
       - "El premio reconoce el tamaño del genoma **secuenciado y ensamblado a escala cromosómica**. No significa que el muérdago tenga el genoma más grande de todos los seres vivos ni que más ADN lo haga más complejo."
-      - "La secuencia es una herramienta para investigar cómo se organiza tanto material genético y cómo ha evolucionado. Como ocurre cuando [el ADN ayuda a estudiar a las ballenas](/nebula/actualidad/2026-11-18/ballenas-mocos-drones-adn/), disponer de información genética abre preguntas, pero no las responde todas por sí sola."
+      - "La secuencia es una herramienta para investigar cómo se organiza tanto material genético y cómo ha evolucionado. Como ocurre cuando [el ADN ayuda a estudiar a las ballenas](/actualidad/2026-11-18/ballenas-mocos-drones-adn/), disponer de información genética abre preguntas, pero no las responde todas por sí sola."
 fuentes:
   - nombre: "Wellcome Open Research | Genoma del muérdago europeo"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13058578/"

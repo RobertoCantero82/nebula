@@ -50,7 +50,7 @@ pantallas:
     tipo: cierre
     texto:
       - "Anthropic anuncia hasta **100 millones de dólares en ayudas** para que científicos investiguen estas propuestas. Es un límite anunciado, no dinero que ya se haya concedido ni una garantía de resultados."
-      - "La IA puede **ayudar a encontrar preguntas entre montañas de datos**. La respuesta exige trabajo, revisión y experimentos, una cautela que también importa al usar [otras herramientas de inteligencia artificial](/nebula/actualidad/2026-12-17/chatgpt-acceso-ordenador/)."
+      - "La IA puede **ayudar a encontrar preguntas entre montañas de datos**. La respuesta exige trabajo, revisión y experimentos, una cautela que también importa al usar [otras herramientas de inteligencia artificial](/actualidad/2026-12-17/chatgpt-acceso-ordenador/)."
 fuentes:
   - nombre: "Anthropic | Claude Conjectures"
     url: "https://www.anthropic.com/conjectures"

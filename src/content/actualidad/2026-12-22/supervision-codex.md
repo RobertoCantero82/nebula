@@ -51,7 +51,7 @@ pantallas:
     tipo: cierre
     texto:
       - "El **estudio** es **interno** y examina una parte concreta del trabajo de OpenAI. No demuestra que la IA haya tomado el control de la investigación ni que todas sus decisiones fueran erróneas. La empresa señala que muchos experimentos tienen poca trascendencia y que las decisiones importantes pasan por más controles."
-      - "La pregunta sigue siendo relevante: **cuanto más trabajo delegamos, más importa poder comprobar qué se ha hecho**. Es una cuestión distinta de la que planteó el [experimento de los agentes que crearon una 'hija'](/nebula/actualidad/2026-12-21/openai-agentes-hija/), aunque ambos casos muestran la importancia de la supervisión."
+      - "La pregunta sigue siendo relevante: **cuanto más trabajo delegamos, más importa poder comprobar qué se ha hecho**. Es una cuestión distinta de la que planteó el [experimento de los agentes que crearon una 'hija'](/actualidad/2026-12-21/openai-agentes-hija/), aunque ambos casos muestran la importancia de la supervisión."
 fuentes:
   - nombre: "OpenAI | Supervisión humana de la investigación con IA"
     url: "https://openai.com/index/human-oversight-of-ai-research/"

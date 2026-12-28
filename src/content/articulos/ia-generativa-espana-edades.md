@@ -111,6 +111,6 @@ La **IA generativa** ya aparece en la **vida de más de la mitad de la població
 
 - [INE: encuesta TIC en los hogares de 2026, nota y tabla de IA generativa](https://www.ine.es/dyngs/Prensa/TICH2026.pdf).
 - [INE: resultados y documentación de la encuesta](https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176741&idp=1254735576692&menu=ultiDatos).
-- [Preparación de los datos](/nebula/analisis/ia-generativa-espana/01_preparacion.ipynb) y [análisis reproducible](/nebula/analisis/ia-generativa-espana/02_eda.ipynb).
+- [Preparación de los datos](/analisis/ia-generativa-espana/01_preparacion.ipynb) y [análisis reproducible](/analisis/ia-generativa-espana/02_eda.ipynb).
 
 Los porcentajes de la tabla del INE están redondeados. He transcrito los datos agregados y calculado las diferencias en puntos porcentuales; el análisis no utiliza microdatos ni hace predicciones.

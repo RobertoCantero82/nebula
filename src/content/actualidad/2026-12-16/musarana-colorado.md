@@ -52,7 +52,7 @@ pantallas:
     tipo: cierre
     texto:
       - "Según la Universidad de Colorado Boulder, es el **primer mamífero terrestre de Estados Unidos descrito a partir de ejemplares recién recogidos desde 1938**. El matiz importa: entretanto también se han identificado especies al estudiar animales que ya estaban en museos."
-      - "El área conocida es pequeña y los autores consideran que la especie podría necesitar atención para su conservación. Aún falta buscar en más lugares para saber **dónde vive y cuántas hay**. Como al [estudiar a las ballenas a partir de su soplo](/nebula/actualidad/2026-11-18/ballenas-mocos-drones-adn/), conocer mejor a un animal empieza por reunir pruebas."
+      - "El área conocida es pequeña y los autores consideran que la especie podría necesitar atención para su conservación. Aún falta buscar en más lugares para saber **dónde vive y cuántas hay**. Como al [estudiar a las ballenas a partir de su soplo](/actualidad/2026-11-18/ballenas-mocos-drones-adn/), conocer mejor a un animal empieza por reunir pruebas."
 fuentes:
   - nombre: "Journal of Mammalogy | Estudio original"
     url: "https://academic.oup.com/jmammal/advance-article/doi/10.1093/jmammal/gyag112/9230146"

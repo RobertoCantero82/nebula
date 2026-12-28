@@ -44,7 +44,7 @@ pantallas:
     datos: ["Regresan: Serkis, McKellen y Wood", "Se incorporan: Dornan, Taylor-Joy y Winslet"]
     texto:
       - "La productora Philippa Boyens sitúa la historia después de la fiesta de cumpleaños de Bilbo y antes de las minas de Moria. El equipo ha explicado que la cuenta **desde el punto de vista de Gollum**."
-      - "En Nebula ya conté [por qué la información de Gollum importa](/nebula/actualidad/2026-12-07/hunt-for-gollum/), a partir de las declaraciones de Elijah Wood sobre la película."
+      - "En Nebula ya conté [por qué la información de Gollum importa](/actualidad/2026-12-07/hunt-for-gollum/), a partir de las declaraciones de Elijah Wood sobre la película."
   - etiqueta: "05 | La espera"
     titulo: "Todavía queda mucho por descubrir"
     tipo: cierre

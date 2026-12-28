@@ -27,7 +27,7 @@ pantallas:
     pieImagen: "Ciudad Ciencia presenta experimentos sobre fluorescencia, fosforescencia y quimioluminiscencia. El vídeo aporta contexto y no muestra el estudio de Okinawa."
     texto:
       - "**Algunos objetos responden a la luz** de inmediato y dejan de brillar enseguida. Otros mantienen un resplandor después. El vídeo de Ciudad Ciencia, con personal investigador del CSIC, explica fenómenos relacionados mediante experimentos."
-      - "La [luz ultravioleta también ha servido para estudiar pinturas de la cueva de Chauvet](/nebula/actualidad/2026-11-12/barniz-calcita-cueva-chauvet/). Son aplicaciones distintas: en Okinawa interesa **guardar energía y recuperarla** después."
+      - "La [luz ultravioleta también ha servido para estudiar pinturas de la cueva de Chauvet](/actualidad/2026-11-12/barniz-calcita-cueva-chauvet/). Son aplicaciones distintas: en Okinawa interesa **guardar energía y recuperarla** después."
   - etiqueta: "03 | Por dentro"
     titulo: "¿Cómo se guarda la energía?"
     tipo: interactivo-datos

@@ -117,9 +117,9 @@ Además, igualar el beneficio bruto de los coches no equivale a superar el benef
 
 He analizado **siete trimestres de resultados publicados por XPeng**, entre enero de 2025 y septiembre de 2026. Las cifras son no auditadas y están redondeadas. He convertido los importes originales en yuanes a euros con el cambio de referencia del Banco Central Europeo del 30 de noviembre de 2026: 1 euro = 7,2472 yuanes. Para que las comparaciones sean coherentes, aplico ese mismo cambio a todos los trimestres; no representa el tipo vigente en cada periodo. El beneficio bruto estimado se obtiene multiplicando los ingresos de vehículos por el margen declarado. **El precio y el margen del robot son variables ilustrativas, no predicciones**. La declaración de Bloomberg se ha contrastado mediante su reproducción en The Straits Times, pues no he podido acceder al artículo original.
 
-- [Notebook ejecutado y reproducible](/nebula/analisis/robots-xpeng/analisis_xpeng.ipynb)
-- [Datos transcritos de las cuentas](/nebula/analisis/robots-xpeng/cuentas.csv)
-- [Fuentes y limitaciones](/nebula/analisis/robots-xpeng/fuentes.md)
+- [Notebook ejecutado y reproducible](/analisis/robots-xpeng/analisis_xpeng.ipynb)
+- [Datos transcritos de las cuentas](/analisis/robots-xpeng/cuentas.csv)
+- [Fuentes y limitaciones](/analisis/robots-xpeng/fuentes.md)
 - [Resultados del tercer trimestre de 2026, XPeng](https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-reports-third-quarter-2026-unaudited-financial-results)
 - [Planes de producción de IRON, XPeng](https://www.xpeng.com/news/01a22a694384a1e838d68a02a211027c)
 - [Ventas de robots de servicio en 2025, IFR](https://ifr.org/ifr-press-releases/news/record-4-million-robots-work-in-factories-around-the-globe)

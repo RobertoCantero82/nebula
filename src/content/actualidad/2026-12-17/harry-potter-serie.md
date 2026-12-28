@@ -44,7 +44,7 @@ pantallas:
     datos: ["25 de diciembre: dos episodios", "Del 4 de enero al 8 de febrero: uno cada lunes"]
     texto:
       - "El estreno doble deja ver de golpe el comienzo de la historia. Después habrá que esperar para seguir el **primer curso de Harry** en Hogwarts."
-      - "Es **otra forma de regresar** a una historia ya llevada al cine. Si buscas más ideas para tu lista, aquí tienes [mis series de 2026](/nebula/actualidad/2026-12-14/mejores-series-2026/)."
+      - "Es **otra forma de regresar** a una historia ya llevada al cine. Si buscas más ideas para tu lista, aquí tienes [mis series de 2026](/actualidad/2026-12-14/mejores-series-2026/)."
   - etiqueta: "05 | Antes de darle al play"
     titulo: "La serie llega a todos los planes"
     tipo: cierre

@@ -50,7 +50,7 @@ pantallas:
     titulo: "Un mapa útil, con márgenes de duda"
     tipo: cierre
     texto:
-      - "Los autores proponen usar la base para **estudiar los materiales que podrían necesitarse** tras un **desastre**, el impacto ambiental de los edificios o las diferencias entre regiones. Igual que en otras formas de [observar la Tierra desde un satélite](/nebula/actualidad/2026-12-03/alisio-1-satelite-canario/), los datos vistos desde arriba necesitan interpretación."
+      - "Los autores proponen usar la base para **estudiar los materiales que podrían necesitarse** tras un **desastre**, el impacto ambiental de los edificios o las diferencias entre regiones. Igual que en otras formas de [observar la Tierra desde un satélite](/actualidad/2026-12-03/alisio-1-satelite-canario/), los datos vistos desde arriba necesitan interpretación."
       - "Hay un límite importante: el mapa refleja **fuentes** de alrededor de **2020** y **no conoce la composición exacta de cada edificio**. Por eso ofrece varias estimaciones, no una cifra definitiva. Los datos pueden mejorar cuando se actualicen sus fuentes."
 fuentes:
   - nombre: "Scientific Data | Estudio y metodología de MaterialCities"

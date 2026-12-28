@@ -24,7 +24,7 @@ pasos:
   - titulo: "Avisa al banco si hay un cargo desconocido"
     texto:
       - "Comunica **de inmediato** el pago que no has autorizado. Bloquea la tarjeta desde la aplicación si tienes esa opción y pide al banco que te indique cómo protegerla. Guarda el extracto y los datos de la operación."
-      - "Si además has entregado datos o claves a alguien, consulta [qué hacer después de caer en una estafa](/nebula/actualidad/2026-12-10/fraude-internet-que-hacer/)."
+      - "Si además has entregado datos o claves a alguien, consulta [qué hacer después de caer en una estafa](/actualidad/2026-12-10/fraude-internet-que-hacer/)."
   - titulo: "Reclama la devolución por escrito"
     texto:
       - "Escribe al **Servicio de Atención al Cliente** de tu banco. Indica la fecha, el importe y los últimos cuatro dígitos de la tarjeta, explica que no autorizaste el pago y solicita la devolución. Guarda una copia de la reclamación y de la respuesta."

@@ -50,7 +50,7 @@ pantallas:
     tipo: cierre
     texto:
       - "La CNMC indica que el comparador se basa en **más de 300 ofertas** y que revisa las que envían las comercializadoras antes de publicarlas. También incluye herramientas para entender la factura y consultar los precios por hora del PVPC."
-      - "El consumo cambia con las estaciones y las ofertas pueden tener condiciones distintas. Por eso, antes de cambiar, merece la pena **mirar más allá de la primera cifra**. Como al elegir [un móvil con menos distracciones](/nebula/actualidad/2026-12-09/commodore-callback-movil-sin-redes/), la opción que encaja depende de lo que necesita cada persona."
+      - "El consumo cambia con las estaciones y las ofertas pueden tener condiciones distintas. Por eso, antes de cambiar, merece la pena **mirar más allá de la primera cifra**. Como al elegir [un móvil con menos distracciones](/actualidad/2026-12-09/commodore-callback-movil-sin-redes/), la opción que encaja depende de lo que necesita cada persona."
 fuentes:
   - nombre: "CNMC | Lanzamiento de la aplicación"
     url: "https://www.cnmc.es/prensa/app-energia-20261215"

@@ -50,7 +50,7 @@ pantallas:
     tipo: cierre
     texto:
       - "La **taquilla** mide dinero gastado en entradas, no cuánto gustó una película ni cuánto beneficio deja al estudio. Las **opiniones** recogen a quienes han decidido escribir o puntuar y pueden cambiar a medida que llegan más."
-      - "La ventaja comercial de *Vengadores: Doomsday* ya era enorme en sus primeros días, aunque [sus primeras críticas](/nebula/actualidad/2026-12-16/vengadores-doomsday-criticas/) anticipaban una recepción dividida. *Dune: Parte 3* tiene mejores valoraciones en esta muestra. Qué película merece más la pena sigue siendo una **decisión de cada espectador**."
+      - "La ventaja comercial de *Vengadores: Doomsday* ya era enorme en sus primeros días, aunque [sus primeras críticas](/actualidad/2026-12-16/vengadores-doomsday-criticas/) anticipaban una recepción dividida. *Dune: Parte 3* tiene mejores valoraciones en esta muestra. Qué película merece más la pena sigue siendo una **decisión de cada espectador**."
 fuentes:
   - nombre: "The Numbers | Taquilla diaria del 22 de diciembre"
     url: "https://www.the-numbers.com/box-office-chart/daily/2026/12/22"

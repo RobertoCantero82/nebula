@@ -28,7 +28,7 @@ pasos:
   - titulo: "No dejes tus cuentas sin una segunda barrera"
     texto:
       - "Activa la **verificación en dos pasos** cuando esté disponible. Además de la contraseña, pide otra comprobación al entrar y dificulta el acceso si alguien consigue tu clave. Usa contraseñas distintas para cada cuenta y mantén el dispositivo actualizado."
-      - "Si ya has compartido una clave o sospechas que una página era falsa, consulta [qué hacer después de caer en una estafa](/nebula/actualidad/2026-12-10/fraude-internet-que-hacer/)."
+      - "Si ya has compartido una clave o sospechas que una página era falsa, consulta [qué hacer después de caer en una estafa](/actualidad/2026-12-10/fraude-internet-que-hacer/)."
 resultado: "Con estas comprobaciones **reduces riesgos** sin tener que renunciar siempre a la Wi-Fi pública. Ninguna medida elimina todos los peligros, así que detente si una red, una página o una petición no te inspira confianza."
 consejo: "Una **VPN** puede añadir una capa de privacidad en la conexión, pero **no convierte una web falsa en legítima**, ni sustituye las demás precauciones."
 fuentes:

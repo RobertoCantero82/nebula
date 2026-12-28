@@ -49,7 +49,7 @@ pantallas:
     titulo: "Una imagen que él mismo puso en cuestión"
     tipo: cierre
     texto:
-      - "Su carrera también pasó por el drama de *Mystic River*, la guerra en *Cartas desde Iwo Jima* y el suspense judicial de *Jurado n.º 2*. **Siguió dirigiendo hasta bien entrada la noventena**. En otra noticia recuerdo [la carrera de Lance Henriksen](/nebula/actualidad/2026-12-21/lance-henriksen/), otro rostro conocido del cine estadounidense."
+      - "Su carrera también pasó por el drama de *Mystic River*, la guerra en *Cartas desde Iwo Jima* y el suspense judicial de *Jurado n.º 2*. **Siguió dirigiendo hasta bien entrada la noventena**. En otra noticia recuerdo [la carrera de Lance Henriksen](/actualidad/2026-12-21/lance-henriksen/), otro rostro conocido del cine estadounidense."
       - "Eastwood deja mucho más que una colección de frases o duelos. Ayudó a construir una imagen del héroe y después regresó a ella para preguntarse **qué precio podía tener la violencia**."
 fuentes:
   - nombre: "Comunicado de la familia de Clint Eastwood"

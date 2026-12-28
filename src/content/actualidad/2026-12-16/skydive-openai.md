@@ -50,7 +50,7 @@ pantallas:
     tipo: cierre
     texto:
       - "El despliegue comienza en macOS para Business Premium en todo el mundo y para Pro fuera del Espacio Económico Europeo, Reino Unido y Suiza. Por tanto, las **cuentas Pro en España quedan fuera** por ahora. OpenAI dice que trabaja para ampliar el acceso y llevarlo a Windows, sin dar una fecha concreta."
-      - "**Skydive consume parte de los límites de uso de ChatGPT y Codex**, y también debe esperar si una web o aplicación tarda en responder. Como con [otras herramientas de IA](/nebula/actualidad/2026-12-15/ia-compras-navidad/), conviene revisar el resultado antes de darlo por bueno."
+      - "**Skydive consume parte de los límites de uso de ChatGPT y Codex**, y también debe esperar si una web o aplicación tarda en responder. Como con [otras herramientas de IA](/actualidad/2026-12-15/ia-compras-navidad/), conviene revisar el resultado antes de darlo por bueno."
 fuentes:
   - nombre: "OpenAI | Presentación de Skydive"
     url: "https://openai.com/es-ES/index/meet-skydive/"
