@@ -43,3 +43,15 @@ La URL del post de LinkedIn corresponde a la ruta prevista tras tu publicación;
 ## Validación web
 
 Compilación correcta en una copia aislada del sitio (69 páginas). Interacción comprobada en Chromium sin errores JavaScript, cambio de fecha por teclado, foco visible y sin desbordamiento horizontal en 320 y 390 píxeles. Los resultados de la comprobación se conservan en resultados/verificacion_web.json. No se modifica ni publica la web original.
+
+## Descargar los archivos conservados en Cloudflare
+
+Si trabajas con una copia del repositorio o descargas el cuaderno por separado, guarda estos archivos en sus rutas originales relativas a esta carpeta antes de ejecutar el análisis. Son copias byte a byte de los archivos que se publicaron; no es una nueva consulta a las fuentes.
+
+- [`datos/comparacion_diaria.csv`](https://media.diarionebula.es/analisis/voyager-acercamiento/datos/1ba34c28bab6330afc7bca8474fc6367974b46557e80f3b7a87aa9d55d96183a/comparacion_diaria.csv) (2.130.694 bytes, SHA-256 `1ba34c28bab6330afc7bca8474fc6367974b46557e80f3b7a87aa9d55d96183a`).
+- [`datos/voyager_sol_diario.csv`](https://media.diarionebula.es/analisis/voyager-acercamiento/datos/543017733f3fd594c75a717e0790a73de55ce6f03cd1db6813275f8584dfe030/voyager_sol_diario.csv) (3.699.798 bytes, SHA-256 `543017733f3fd594c75a717e0790a73de55ce6f03cd1db6813275f8584dfe030`).
+- [`datos/voyager_tierra_2026_horario.csv`](https://media.diarionebula.es/analisis/voyager-acercamiento/datos/de7bca950e06ed894f1d6d33cfdb37fb0c5d6047d0d590a1de5101540a0d8607/voyager_tierra_2026_horario.csv) (1.652.916 bytes, SHA-256 `de7bca950e06ed894f1d6d33cfdb37fb0c5d6047d0d590a1de5101540a0d8607`).
+- [`datos/voyager_tierra_diario.csv`](https://media.diarionebula.es/analisis/voyager-acercamiento/datos/f10be50f74d290ca90c56758a8c45079155298f077505f9f33a943286a85be43/voyager_tierra_diario.csv) (3.691.687 bytes, SHA-256 `f10be50f74d290ca90c56758a8c45079155298f077505f9f33a943286a85be43`).
+- [`fuentes/horizons_sol.json`](https://media.diarionebula.es/analisis/voyager-acercamiento/fuentes/052a653aeeb990451f760b586fa712bcda26ca82fe294fc432a1550f6a206022/horizons_sol.json) (6.208.307 bytes, SHA-256 `052a653aeeb990451f760b586fa712bcda26ca82fe294fc432a1550f6a206022`).
+- [`fuentes/horizons_tierra_2026_horario.json`](https://media.diarionebula.es/analisis/voyager-acercamiento/fuentes/0e12f3821a618a2ad29c478c3982aa73ae57ce20a333fda5c6a5848f757f5fd6/horizons_tierra_2026_horario.json) (2.650.665 bytes, SHA-256 `0e12f3821a618a2ad29c478c3982aa73ae57ce20a333fda5c6a5848f757f5fd6`).
+- [`fuentes/horizons_tierra.json`](https://media.diarionebula.es/analisis/voyager-acercamiento/fuentes/7f5c2c48d7e17ae7469ddf86affd896ea53fb064c03c0e840b10111b7023ad80/horizons_tierra.json) (6.208.307 bytes, SHA-256 `7f5c2c48d7e17ae7469ddf86affd896ea53fb064c03c0e840b10111b7023ad80`).

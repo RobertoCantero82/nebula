@@ -10,7 +10,7 @@ function validate(f) {
  const name = parts.at(-1);
  if (parts[0] !== 'analisis' || parts.length < 3 || parts.some(p => !/^[a-zA-Z0-9._-]+$/.test(p) || p === '.' || p === '..') ||
      !/^[0-9a-f]{64}$/.test(f.sha256) || !Number.isSafeInteger(f.bytes) || f.bytes <= 0 ||
-     !['application/zip', 'application/octet-stream'].includes(f.mime) ||
+     !['application/zip', 'application/octet-stream', 'application/json', 'text/csv'].includes(f.mime) ||
      f.old !== 'https://diarionebula.es/' + f.path || f.url !== 'https://media.diarionebula.es/' + parts.slice(0,-1).join('/') + '/' + f.sha256 + '/' + name)
   throw Error('Entrada de descarga inválida: ' + f.path);
  return name;

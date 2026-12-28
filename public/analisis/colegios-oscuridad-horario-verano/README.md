@@ -32,3 +32,10 @@ El calendario común va del 7 de septiembre de 2026 al 18 de junio de 2027 y exc
 ## Limitaciones
 
 La población de 5 a 17 años no equivale exactamente al alumnado matriculado. No existen datos nacionales homogéneos sobre hora de entrada, duración del trayecto o medio de transporte de cada menor. Por eso se publican tres salidas, a las 8:00, 8:30 y 9:00, y los resultados se presentan como escenarios. Usansolo, con 623 residentes de esas edades, queda fuera porque el código municipal nuevo todavía no aparece en la capa del IGN utilizada.
+
+## Descargar los archivos conservados en Cloudflare
+
+Si trabajas con una copia del repositorio o descargas el cuaderno por separado, guarda estos archivos en sus rutas originales relativas a esta carpeta antes de ejecutar el análisis. Son copias byte a byte de los archivos que se publicaron; no es una nueva consulta a las fuentes.
+
+- [`municipios_poblacion_5_17.csv`](https://media.diarionebula.es/analisis/colegios-oscuridad-horario-verano/dd6430a02c8fd028d046222d3eda367c79e8babddff1b68adad9be4f29b48324/municipios_poblacion_5_17.csv) (764.908 bytes, SHA-256 `dd6430a02c8fd028d046222d3eda367c79e8babddff1b68adad9be4f29b48324`).
+- [`resultados_municipios.csv`](https://media.diarionebula.es/analisis/colegios-oscuridad-horario-verano/ae470d80d9090bbe0a82e09cd884c0e7bc02804e1b3bb768839a9efbfd3ae6b5/resultados_municipios.csv) (7.493.354 bytes, SHA-256 `ae470d80d9090bbe0a82e09cd884c0e7bc02804e1b3bb768839a9efbfd3ae6b5`).
