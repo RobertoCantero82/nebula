@@ -81,4 +81,4 @@ Seguiré corrigiendo y ampliando el comparador, indicando cuándo lo actualizo. 
 - [EH Bildu: programa consultado](https://ehbildu.eus/media/dokumentuak/posibleegin-programa-cas.pdf).
 - [Compromís: programa consultado](https://frontvalencia.org/programa-compromis-front-valencia.pdf).
 
-[Preparación de datos](/nebula/analisis/lo-que-te-preocupa/01_preparacion.ipynb) · [EDA ejecutado](/nebula/analisis/lo-que-te-preocupa/02_eda.ipynb) · [Datos del catálogo](/nebula/analisis/lo-que-te-preocupa/catalogo.json) · [Fichas CSV](/nebula/analisis/lo-que-te-preocupa/propuestas.csv) · [Fuentes CSV](/nebula/analisis/lo-que-te-preocupa/fuentes.csv)
+[Preparación de datos](/analisis/lo-que-te-preocupa/01_preparacion.ipynb) · [EDA ejecutado](/analisis/lo-que-te-preocupa/02_eda.ipynb) · [Datos del catálogo](/analisis/lo-que-te-preocupa/catalogo.json) · [Fichas CSV](/analisis/lo-que-te-preocupa/propuestas.csv) · [Fuentes CSV](/analisis/lo-que-te-preocupa/fuentes.csv)

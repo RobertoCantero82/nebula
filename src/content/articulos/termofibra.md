@@ -100,7 +100,7 @@ La cifra de la CNMC es real y las cuentas también, aunque el consumo, la recupe
 
 ## Fuentes y cuaderno
 
-He utilizado la [nota de la CNMC sobre septiembre de 2026](https://cnmc.es/prensa/datos-septiembre-telecomunicaciones-20261113). Los diez vatios, los 120 días, el 60 % y los 4.000 kWh son supuestos, no datos de la CNMC. El [cuaderno](/nebula/analisis/termofibra/analisis_termofibra.ipynb), los [escenarios](/nebula/analisis/termofibra/escenarios.csv) y el [README](/nebula/analisis/termofibra/README.md) recogen las operaciones y sus límites.
+He utilizado la [nota de la CNMC sobre septiembre de 2026](https://cnmc.es/prensa/datos-septiembre-telecomunicaciones-20261113). Los diez vatios, los 120 días, el 60 % y los 4.000 kWh son supuestos, no datos de la CNMC. El [cuaderno](/analisis/termofibra/analisis_termofibra.ipynb), los [escenarios](/analisis/termofibra/escenarios.csv) y el [README](/analisis/termofibra/README.md) recogen las operaciones y sus límites.
 
 Fotografía de portada: [Jakub Żerdzicki / Unsplash](https://unsplash.com/es/fotos/un-grupo-de-palos-que-sobresalen-de-un-cuadrado-blanco-Wx6zqk5eUng).
 

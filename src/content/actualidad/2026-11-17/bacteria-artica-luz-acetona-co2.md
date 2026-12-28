@@ -18,7 +18,7 @@ pantallas:
   - etiqueta: "02 | El entorno"
     titulo: "El hallazgo viene del mar de Beaufort, al norte del Yukón, un territorio silvestre, montañoso y escasamente poblado en el noroeste de Canadá."
     tipo: imagen-cine
-    imagen: "/imagenes/actualidad/bacteria-artica-luz-acetona.png"
+    imagen: "https://media.diarionebula.es/imagenes/bacteria-artica-luz-acetona-q90-v3-1faefc450b527d83876abbf36310337f77ddec503cfcb9f101afa17bbaa11bdb-d717662079d05ba8.webp"
     altImagen: "Recreación conceptual de una bacteria ampliada en agua azul del Ártico, con luz solar que entra entre el hielo"
     pieImagen: "Ilustración conceptual generada con IA para Nebula. Combina escalas microscópicas y ambientales; no es una micrografía ni reproduce la anatomía comprobada de *Porticoccus arcticus*."
     texto:

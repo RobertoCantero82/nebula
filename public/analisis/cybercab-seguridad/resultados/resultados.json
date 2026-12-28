@@ -1,0 +1,79 @@
+{
+  "categoria": "EDA",
+  "descarga": "2026-11-17",
+  "publicacion_fuente": "2026-11-16",
+  "corte_recepcion": "2026-10-15",
+  "sha256": {
+    "SGO-2021-01_Incident_Reports_ADS.csv": "326809a7d3753dfd573c3a1ae4084eb3b18587970d083d589fa6fb0b5e9181f7",
+    "SGO-2021-01_Incident_Reports_ADAS.csv": "427fa7a0a4f62d8b8f6859589e0eb8172b8cac69086566f70b83a9d40cc817bb"
+  },
+  "auditoria": [
+    {
+      "sistema": "ADS",
+      "filas_originales": 1792,
+      "informes_ultima_version": 1745,
+      "tesla_activacion_verificada": 43,
+      "casos_vehiculo_incidente": 43
+    },
+    {
+      "sistema": "ADAS",
+      "filas_originales": 2866,
+      "informes_ultima_version": 2708,
+      "tesla_activacion_verificada": 2412,
+      "casos_vehiculo_incidente": 2407
+    }
+  ],
+  "resumen": [
+    {
+      "grupo": "Cybercab autónomo",
+      "casos": 4,
+      "velocidad_conocida": 4,
+      "mediana_kmh": 2.414016,
+      "maxima_kmh": 8.04672,
+      "parados": 2,
+      "autopista": 0,
+      "lesiones_declaradas": 0,
+      "sin_lesiones_declaradas": 4,
+      "lesiones_desconocidas": 0
+    },
+    {
+      "grupo": "Cybercab con asistencia",
+      "casos": 4,
+      "velocidad_conocida": 4,
+      "mediana_kmh": 12.874752,
+      "maxima_kmh": 85.295232,
+      "parados": 1,
+      "autopista": 3,
+      "lesiones_declaradas": 2,
+      "sin_lesiones_declaradas": 1,
+      "lesiones_desconocidas": 1
+    },
+    {
+      "grupo": "Tesla autónomo: todos los modelos",
+      "casos": 43,
+      "velocidad_conocida": 43,
+      "mediana_kmh": 1.609344,
+      "maxima_kmh": 46.670976,
+      "parados": 17,
+      "autopista": 0,
+      "lesiones_declaradas": 3,
+      "sin_lesiones_declaradas": 40,
+      "lesiones_desconocidas": 0
+    },
+    {
+      "grupo": "Tesla con asistencia: todos los modelos",
+      "casos": 2407,
+      "velocidad_conocida": 2131,
+      "mediana_kmh": 56.32704,
+      "maxima_kmh": 199.558656,
+      "parados": 40,
+      "autopista": 788,
+      "lesiones_declaradas": 61,
+      "sin_lesiones_declaradas": 27,
+      "lesiones_desconocidas": 2319
+    }
+  ],
+  "celdas_contexto_comunes": 6,
+  "cybercab_casos_comparables": 0,
+  "conclusion": "Observo contextos distintos y ausencia de solapamiento en los ocho Cybercab. No puedo separar habilidad y dificultad ni medir seguridad: faltan exposición, comparabilidad de notificación y gravedad en gran parte del grupo de asistencia."
+}

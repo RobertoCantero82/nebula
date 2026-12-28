@@ -28,7 +28,7 @@ Consult these guides before working on related tasks:
 - Un artículo de machine learning necesita un modelo reproducible, una referencia sencilla o *baseline*, separación entre entrenamiento y prueba y métricas de evaluación. Si los datos no permiten validar el modelo, el trabajo se convierte en EDA.
 - El texto debe rondar las 700 palabras, salvo que el encargo indique otra extensión, y usar lenguaje sencillo: frases cortas, tecnicismos explicados y una idea principal fácil de identificar.
 - Hay que separar con claridad hechos observados, previsiones de terceros y afirmaciones de empresas. Las limitaciones del análisis deben quedar visibles.
-- Si el análisis parte de un cuaderno, el artículo debe enlazarlo desde `/nebula/analisis/`. El cuaderno y los datos locales necesarios para reproducirlo deben copiarse a `public/analisis/`.
+- Si el análisis parte de un cuaderno, el artículo debe enlazarlo desde `/analisis/`, sin el antiguo prefijo `/nebula/`. Usa `public/analisis/` para los recursos locales; no dupliques archivos en `public/nebula/analisis/`.
 - Cada artículo tendrá una portada original coherente con las portadas habituales de Nebula y sin texto, logotipos ni marcas de agua. Se optimizará y subirá a Cloudflare R2 antes de añadirse al repositorio; declara la URL pública verificada mediante `imagenPortada`. Sigue el flujo de imágenes descrito abajo.
 - Antes de entregar, ejecutar la compilación del sitio y comprobar que el artículo, la portada y los enlaces locales están incluidos.
 
