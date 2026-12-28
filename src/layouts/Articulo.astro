@@ -54,7 +54,7 @@ const puntosPausa = secciones.length > 1
       {imagenPortada && <div class="articulo-portada-fondo"><img src={imagenPortada} alt="" /></div>}
       <div class="articulo-portada-contenido">
         {serie !== 'a-prueba' && <p class="articulo-ceja">{serie === 'trama' ? 'CINE | TRAMA' : tema}</p>}
-        <h1>{serie === 'a-prueba' ? <>{titular.antes}<span class="a-prueba-destacado">{titular.palabra}</span>{titular.despues}</> : palabraDestacada ? <>{titular.antes}<span class="articulo-titular-destacado">{titular.palabra}</span>{titular.despues}</> : titulo}</h1>
+        <h1>{serie === 'a-prueba' ? <>{titular.antes}<span class="a-prueba-destacado">{titular.palabra}</span>{titular.despues}</> : palabraDestacada ? <>{titular.antes}<span class="articulo-titular-destacado" style="color:#446ddf">{titular.palabra}</span>{titular.despues}</> : titulo}</h1>
         {descripcion && <p class="descripcion-articulo">{descripcion}</p>}
         <FirmaAutor />
         <p><time datetime={fecha.toISOString()}>{new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/Madrid', day: 'numeric', month: 'long', year: 'numeric' }).format(fecha)}</time></p>
