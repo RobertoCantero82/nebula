@@ -1,0 +1,290 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cybercab: cuaderno ejecutado</title><style>body{max-width:960px;margin:40px auto;padding:0 20px;background:#faf8f2;color:#172342;font:18px/1.6 system-ui}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eef0f6;padding:16px;font-size:14px}svg{width:100%;height:auto}a{color:#294da7}</style><main>
+<h1>¿El taxi de Tesla conduce mejor o se enfrenta a menos dificultades?</h1>
+<p><strong>Categoría: EDA (análisis exploratorio de datos).</strong></p>
+<p>Me pregunto si la menor gravedad observada en los incidentes del taxi autónomo de Tesla puede confundirse con el hecho de circular a velocidades bajas y por vías distintas. No parto de que la hipótesis sea cierta. Comparo circunstancias registradas y compruebo si dispongo de información para separar ambas explicaciones.</p>
+<h2>Ruta de lectura y glosario</h2>
+<p>Primero conservo los originales y elimino versiones repetidas. Después separo Cybercab y otros modelos, comparo velocidades y vías, examino los datos ausentes e intento comparar contextos comunes. Finalmente compruebo otros cortes de velocidad y documento lo que no puedo concluir.</p>
+<p><strong>Sistema autónomo (ADS):</strong> categoría de conducción automatizada; no implica que no haya supervisor en el vehículo. <strong>Asistencia al conductor (ADAS):</strong> ayuda con dirección y velocidad, mientras una persona mantiene la responsabilidad de conducir. <strong>Gravedad declarada:</strong> lesión confirmada o alegada de cualquiera de las personas implicadas, sin atribuir responsabilidad. <strong>Exposición:</strong> cuánto se conduce en cada situación. <strong>Solapamiento:</strong> presencia de casos de ambos grupos en una misma clase de vía y velocidad.</p>
+<h2>Fuentes y reproducción</h2>
+<p>Trabajo con los CSV oficiales publicados por NHTSA el 16 de noviembre de 2026 y descargados el 17. Incluyen informes recibidos hasta el 15 de octubre de 2026. Cada fila original representa una versión de un informe; mi unidad final es un vehículo en un incidente. Analizo la tercera versión de la orden, vigente desde junio de 2025, sin mezclarla con archivos antiguos sujetos a otras reglas.</p>
+<p>Conservo los CSV originales, el diccionario oficial y las huellas SHA-256. Uso <code>Model</code>, <code>Automation System Engaged?</code>, <code>Engagement Status</code>, <code>Report ID</code>, <code>Report Version</code>, <code>Same Incident ID</code>, <code>Same Vehicle ID</code>, <code>Roadway Type</code>, <code>SV Precrash Speed (MPH)</code> y <code>Highest Injury Severity Alleged</code>. Mantengo el relato, el tipo de operador y los identificadores para auditar cada selección.</p>
+<p>Para repetirlo abro este cuaderno desde su carpeta y ejecuto todas las celdas. También puedo ejecutar <code>python analisis.py</code> sin paquetes adicionales. No necesito red para repetir los cálculos; para actualizar los originales uso <code>descargar_datos.py</code> y creo un nuevo corte antes de comparar resultados. La actualización puede cambiar las cifras.</p>
+<p>Fuentes: <a href="https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting">NHTSA y sus limitaciones</a>, <a href="https://static.nhtsa.gov/odi/ffdd/sgo-2021-01/SGO-2021-01_Data_Element_Definitions.pdf">diccionario</a>, <a href="https://www.tesla.com/robotaxi/safety">metodología de Tesla</a>. Electrek es el punto de partida editorial, no mi fuente de las cifras calculadas.<br></p>
+<h2>1. Preparación de datos</h2>
+<p>Leo los dos archivos oficiales. Mantengo los datos brutos separados de mis resultados y calculo sus huellas para detectar cambios. No interpreto la fecha límite de recepción como el día del último accidente.</p>
+<details><summary>Consultar código ejecutado</summary><pre># importo herramientas estándar para que pueda repetir el análisis sin instalar paquetes
+from pathlib import Path
+from collections import Counter, defaultdict
+import csv
+import json
+import hashlib
+import statistics
+import html
+
+raiz = Path.cwd()
+originales = raiz / &#x27;datos&#x27; / &#x27;originales&#x27;
+resultados = raiz / &#x27;resultados&#x27;
+resultados.mkdir(exist_ok=True)
+
+def guardar_csv(nombre, filas):
+    # conservo tablas derivadas con los nombres de campo que utilizo en el análisis
+    filas = list(filas)
+    if filas:
+        with (resultados / nombre).open(&#x27;w&#x27;, encoding=&#x27;utf-8&#x27;, newline=&#x27;&#x27;) as salida:
+            escritor = csv.DictWriter(salida, fieldnames=list(filas[0]))
+            escritor.writeheader()
+            escritor.writerows(filas)
+
+def leer_original(nombre):
+    # leo los originales sin modificar sus bytes ni sustituir los valores desconocidos
+    with (originales / nombre).open(encoding=&#x27;utf-8-sig&#x27;, newline=&#x27;&#x27;) as entrada:
+        return list(csv.DictReader(entrada))
+
+archivos = {&#x27;ADS&#x27;:&#x27;SGO-2021-01_Incident_Reports_ADS.csv&#x27;, &#x27;ADAS&#x27;:&#x27;SGO-2021-01_Incident_Reports_ADAS.csv&#x27;}
+brutos = {sistema:leer_original(nombre) for sistema,nombre in archivos.items()}
+huellas = {nombre:hashlib.sha256((originales/nombre).read_bytes()).hexdigest() for nombre in archivos.values()}
+print(&#x27;Categoría: EDA. Descarga: 17 de noviembre de 2026. Publicación de la fuente: 16 de noviembre de 2026.&#x27;)
+print(&#x27;Registros recibidos por NHTSA hasta el 15 de octubre de 2026; no es una ventana de accidentes completa.&#x27;)
+print(&#x27;Filas originales:&#x27;, {s:len(f) for s,f in brutos.items()})
+
+</pre></details>
+<pre>Categoría: EDA. Descarga: 17 de noviembre de 2026. Publicación de la fuente: 16 de noviembre de 2026.
+Registros recibidos por NHTSA hasta el 15 de octubre de 2026; no es una ventana de accidentes completa.
+Filas originales: {&#x27;ADS&#x27;: 1792, &#x27;ADAS&#x27;: 2866}
+</pre>
+<p><strong>Mi lectura:</strong> He conservado los archivos completos. Sus filas incluyen otros fabricantes y revisiones, por lo que todavía no equivalen al número de accidentes de Tesla.</p>
+<h2>2. Limpieza</h2>
+<p>Conservo la versión más reciente de cada informe de todas las entidades antes de seleccionar Tesla y activación verificada. Agrupo informes distintos que señalan el mismo incidente y vehículo. Compruebo que sus campos analíticos coincidan; si discrepan, detengo la ejecución para revisarlos. No supongo que un relato reservado esté vacío de hechos.</p>
+<details><summary>Consultar código ejecutado</summary><pre># selecciono la última versión de cada informe antes de filtrar el estado del sistema
+auditoria = []
+conflictos = []
+informes_consolidados = []
+campos_comparados = [&#x27;Model&#x27;,&#x27;Incident Date&#x27;,&#x27;Roadway Type&#x27;,&#x27;Highest Injury Severity Alleged&#x27;,&#x27;SV Precrash Speed (MPH)&#x27;,&#x27;SV Pre-Crash Movement&#x27;,&#x27;Crash With&#x27;,&#x27;Engagement Status&#x27;]
+for sistema,filas in brutos.items():
+    ultimos = {}
+    for fila in filas:
+        clave = (fila[&#x27;Reporting Entity&#x27;],fila[&#x27;Report ID&#x27;])
+        if clave not in ultimos or int(fila[&#x27;Report Version&#x27;]) &gt; int(ultimos[clave][&#x27;Report Version&#x27;]):
+            ultimos[clave] = fila
+    tesla = [f for f in ultimos.values() if f[&#x27;Reporting Entity&#x27;] == &#x27;Tesla, Inc.&#x27; and f[&#x27;Engagement Status&#x27;] == &#x27;Verified Engaged&#x27;]
+    grupos = defaultdict(list)
+    for fila in tesla:
+        # distingo vehículos de un mismo siniestro y uso el informe si falta un identificador común
+        clave = (fila[&#x27;Same Incident ID&#x27;] or fila[&#x27;Report ID&#x27;],fila[&#x27;Same Vehicle ID&#x27;] or fila[&#x27;Report ID&#x27;])
+        grupos[clave].append(fila)
+    for clave,grupo in grupos.items():
+        diferencias = [c for c in campos_comparados if len({f[c] for f in grupo}) &gt; 1]
+        if diferencias:
+            conflictos.append({&#x27;sistema&#x27;:sistema,&#x27;incidente&#x27;:clave[0],&#x27;campos&#x27;:&#x27;,&#x27;.join(diferencias)})
+        # conservo un representante determinista y todos los identificadores para poder auditarlo
+        representante = dict(sorted(grupo,key=lambda f:(int(f[&#x27;Report Version&#x27;]),f[&#x27;Report ID&#x27;]))[-1])
+        representante[&#x27;sistema_archivo&#x27;] = sistema
+        representante[&#x27;informes_agrupados&#x27;] = &#x27;|&#x27;.join(sorted(f[&#x27;Report ID&#x27;] for f in grupo))
+        informes_consolidados.append(representante)
+    auditoria.append({&#x27;sistema&#x27;:sistema,&#x27;filas_originales&#x27;:len(filas),&#x27;informes_ultima_version&#x27;:len(ultimos),&#x27;tesla_activacion_verificada&#x27;:len(tesla),&#x27;casos_vehiculo_incidente&#x27;:len(grupos)})
+assert not conflictos, &#x27;reviso manualmente las discrepancias antes de continuar&#x27;
+guardar_csv(&#x27;auditoria_limpieza.csv&#x27;,auditoria)
+print(&#x27;Limpieza:&#x27;,json.dumps(auditoria,ensure_ascii=False))
+print(&#x27;Conflictos entre informes agrupados:&#x27;,len(conflictos))
+
+</pre></details>
+<pre>Limpieza: [{&quot;sistema&quot;: &quot;ADS&quot;, &quot;filas_originales&quot;: 1792, &quot;informes_ultima_version&quot;: 1745, &quot;tesla_activacion_verificada&quot;: 43, &quot;casos_vehiculo_incidente&quot;: 43}, {&quot;sistema&quot;: &quot;ADAS&quot;, &quot;filas_originales&quot;: 2866, &quot;informes_ultima_version&quot;: 2708, &quot;tesla_activacion_verificada&quot;: 2412, &quot;casos_vehiculo_incidente&quot;: 2407}]
+Conflictos entre informes agrupados: 0
+</pre>
+<p><strong>Mi lectura:</strong> He pasado de 65 filas Tesla autónomas a 43 casos. En asistencia he conservado 2.412 informes con activación verificada y agrupado cinco repeticiones adicionales para obtener 2.407 casos vehículo-incidente. No he encontrado diferencias en los campos analíticos de esos grupos repetidos.</p>
+<h2>3. Variables</h2>
+<p>Convierto millas por hora a kilómetros por hora multiplicando por 1,609344. Mantengo tres estados de lesiones: declaradas, ninguna declarada y desconocidas. No convierto desconocido en ausencia de lesiones. Utilizo los códigos de vía como contexto, sin afirmar que una calle sea siempre más fácil que una autopista.</p>
+<details><summary>Consultar código ejecutado</summary><pre>def numero(texto):
+    # mantengo los datos ausentes como ausentes, sin convertirlos en cero
+    try:
+        valor = float(texto)
+        return valor if valor &gt;= 0 else None
+    except (ValueError,TypeError):
+        return None
+
+def banda_velocidad(mph):
+    # fijo bandas antes de comparar: parado, hasta 10 mph, hasta 30 mph y por encima
+    if mph is None:
+        return &#x27;Desconocida&#x27;
+    if mph == 0:
+        return &#x27;Parado (0 km/h)&#x27;
+    if mph &lt;= 10:
+        return &#x27;Más de 0 y hasta 16,1 km/h&#x27;
+    if mph &lt;= 30:
+        return &#x27;Más de 16,1 y hasta 48,3 km/h&#x27;
+    return &#x27;Más de 48,3 km/h&#x27;
+
+vias = {&#x27;Parking Lot&#x27;:&#x27;Aparcamiento&#x27;,&#x27;Street&#x27;:&#x27;Calle&#x27;,&#x27;Intersection&#x27;:&#x27;Intersección&#x27;,&#x27;Highway / Freeway&#x27;:&#x27;Autopista o autovía&#x27;,&#x27;Unknown&#x27;:&#x27;Desconocida&#x27;}
+sin_lesiones = {&#x27;Property Damage. No Injured Reported&#x27;,&#x27;No Injured Reported&#x27;}
+datos = []
+for fila in informes_consolidados:
+    velocidad = numero(fila[&#x27;SV Precrash Speed (MPH)&#x27;])
+    gravedad = fila[&#x27;Highest Injury Severity Alleged&#x27;]
+    estado = &#x27;Desconocidas&#x27; if gravedad in {&#x27;&#x27;,&#x27;Unknown&#x27;} else (&#x27;Sin lesiones declaradas&#x27; if gravedad in sin_lesiones else &#x27;Lesiones declaradas&#x27;)
+    datos.append({&#x27;informe&#x27;:fila[&#x27;Report ID&#x27;],&#x27;version&#x27;:int(fila[&#x27;Report Version&#x27;]),&#x27;incidente&#x27;:fila[&#x27;Same Incident ID&#x27;],&#x27;vehiculo&#x27;:fila[&#x27;Same Vehicle ID&#x27;],
+        &#x27;informes_agrupados&#x27;:fila[&#x27;informes_agrupados&#x27;],&#x27;sistema&#x27;:fila[&#x27;sistema_archivo&#x27;],&#x27;modelo&#x27;:fila[&#x27;Model&#x27;],&#x27;fecha_incidente&#x27;:fila[&#x27;Incident Date&#x27;],
+        &#x27;velocidad_mph&#x27;:velocidad,&#x27;velocidad_kmh&#x27;:round(velocidad*1.609344,6) if velocidad is not None else None,&#x27;banda_velocidad&#x27;:banda_velocidad(velocidad),
+        &#x27;via&#x27;:vias.get(fila[&#x27;Roadway Type&#x27;],fila[&#x27;Roadway Type&#x27;]),&#x27;via_original&#x27;:fila[&#x27;Roadway Type&#x27;],&#x27;lesiones&#x27;:estado,&#x27;gravedad_original&#x27;:gravedad,
+        &#x27;movimiento&#x27;:fila[&#x27;SV Pre-Crash Movement&#x27;],&#x27;operador&#x27;:fila[&#x27;Driver / Operator Type&#x27;],&#x27;choque_con&#x27;:fila[&#x27;Crash With&#x27;],
+        &#x27;relato_reservado&#x27;:fila[&#x27;Narrative - CBI?&#x27;]==&#x27;Y&#x27;,&#x27;relato&#x27;:fila[&#x27;Narrative&#x27;]})
+guardar_csv(&#x27;tesla_casos.csv&#x27;,datos)
+ads = [f for f in datos if f[&#x27;sistema&#x27;]==&#x27;ADS&#x27;]
+adas = [f for f in datos if f[&#x27;sistema&#x27;]==&#x27;ADAS&#x27;]
+cybercab = [f for f in datos if f[&#x27;modelo&#x27;].lower()==&#x27;cybercab&#x27;]
+guardar_csv(&#x27;cybercab_ocho_casos.csv&#x27;,cybercab)
+print(&#x27;Casos del Cybercab:&#x27;,len(cybercab),&#x27;| Casos Tesla autónomos:&#x27;,len(ads),&#x27;| Casos Tesla asistencia:&#x27;,len(adas))
+print(&#x27;Un caso representa un vehículo en un incidente; no cuento versiones repetidas como nuevos accidentes.&#x27;)
+
+</pre></details>
+<pre>Casos del Cybercab: 8 | Casos Tesla autónomos: 43 | Casos Tesla asistencia: 2407
+Un caso representa un vehículo en un incidente; no cuento versiones repetidas como nuevos accidentes.
+</pre>
+<p><strong>Mi lectura:</strong> He identificado ocho Cybercab: cuatro autónomos y cuatro con asistencia. Uno de los casos autónomos declara supervisor a bordo. No confundo esta selección con la flota completa, ni con los recorridos sin supervisor del informe comercial.</p>
+<h2>4. Análisis de circunstancias comparables</h2>
+<p>Comparo recuentos y velocidades declaradas entre casos, no probabilidades de chocar. Después agrupo por tipo de vía y bandas fijadas en 0, 10 y 30 millas por hora. Uso estos grupos como comprobación descriptiva de solapamiento: no equivalen a recorridos idénticos ni controlan tráfico, software, clima o maniobras. Los requisitos de notificación distintos siguen impidiendo interpretar porcentajes de lesiones como una prueba de superioridad.</p>
+<details><summary>Consultar código ejecutado</summary><pre># comparo contextos observados sin convertir los porcentajes de registros en probabilidades de accidente
+resumen = []
+for etiqueta,filas in [(&#x27;Cybercab autónomo&#x27;,[f for f in cybercab if f[&#x27;sistema&#x27;]==&#x27;ADS&#x27;]),(&#x27;Cybercab con asistencia&#x27;,[f for f in cybercab if f[&#x27;sistema&#x27;]==&#x27;ADAS&#x27;]),(&#x27;Tesla autónomo: todos los modelos&#x27;,ads),(&#x27;Tesla con asistencia: todos los modelos&#x27;,adas)]:
+    velocidades = [f[&#x27;velocidad_kmh&#x27;] for f in filas if f[&#x27;velocidad_kmh&#x27;] is not None]
+    resumen.append({&#x27;grupo&#x27;:etiqueta,&#x27;casos&#x27;:len(filas),&#x27;velocidad_conocida&#x27;:len(velocidades),&#x27;mediana_kmh&#x27;:statistics.median(velocidades) if velocidades else None,
+        &#x27;maxima_kmh&#x27;:max(velocidades) if velocidades else None,&#x27;parados&#x27;:sum(f[&#x27;velocidad_mph&#x27;]==0 for f in filas),&#x27;autopista&#x27;:sum(f[&#x27;via_original&#x27;]==&#x27;Highway / Freeway&#x27; for f in filas),
+        &#x27;lesiones_declaradas&#x27;:sum(f[&#x27;lesiones&#x27;]==&#x27;Lesiones declaradas&#x27; for f in filas),&#x27;sin_lesiones_declaradas&#x27;:sum(f[&#x27;lesiones&#x27;]==&#x27;Sin lesiones declaradas&#x27; for f in filas),
+        &#x27;lesiones_desconocidas&#x27;:sum(f[&#x27;lesiones&#x27;]==&#x27;Desconocidas&#x27; for f in filas)})
+guardar_csv(&#x27;resumen_grupos.csv&#x27;,resumen)
+for fila in resumen:
+    print(json.dumps(fila,ensure_ascii=False))
+
+# construyo estratos comunes para comprobar si las circunstancias se pueden igualar de verdad
+estratos = []
+for sistema,filas in [(&#x27;ADS&#x27;,ads),(&#x27;ADAS&#x27;,adas)]:
+    grupos = defaultdict(list)
+    for fila in filas:
+        grupos[(fila[&#x27;via&#x27;],fila[&#x27;banda_velocidad&#x27;])].append(fila)
+    for (via,banda),grupo in sorted(grupos.items()):
+        estratos.append({&#x27;sistema&#x27;:sistema,&#x27;via&#x27;:via,&#x27;banda_velocidad&#x27;:banda,&#x27;casos&#x27;:len(grupo),
+            &#x27;lesiones_declaradas&#x27;:sum(f[&#x27;lesiones&#x27;]==&#x27;Lesiones declaradas&#x27; for f in grupo),
+            &#x27;sin_lesiones_declaradas&#x27;:sum(f[&#x27;lesiones&#x27;]==&#x27;Sin lesiones declaradas&#x27; for f in grupo),
+            &#x27;lesiones_desconocidas&#x27;:sum(f[&#x27;lesiones&#x27;]==&#x27;Desconocidas&#x27; for f in grupo)})
+guardar_csv(&#x27;comparacion_por_via_velocidad.csv&#x27;,estratos)
+contextos_ads = {(f[&#x27;via&#x27;],f[&#x27;banda_velocidad&#x27;]) for f in ads}
+contextos_adas = {(f[&#x27;via&#x27;],f[&#x27;banda_velocidad&#x27;]) for f in adas}
+comunes = contextos_ads &amp; contextos_adas
+comparables = [f for f in datos if (f[&#x27;via&#x27;],f[&#x27;banda_velocidad&#x27;]) in comunes]
+print(&#x27;Celdas de vía y velocidad presentes en ambos grupos:&#x27;,len(comunes))
+print(&#x27;Solo describo coincidencias. No estimo un efecto causal ni una tasa de seguridad ajustada.&#x27;)
+for sistema in [&#x27;ADS&#x27;,&#x27;ADAS&#x27;]:
+    sub = [f for f in comparables if f[&#x27;sistema&#x27;]==sistema]
+    print(&#x27;En contextos comunes:&#x27;,sistema,len(sub),&#x27;| gravedad desconocida:&#x27;,sum(f[&#x27;lesiones&#x27;]==&#x27;Desconocidas&#x27; for f in sub))
+
+</pre></details>
+<pre>{&quot;grupo&quot;: &quot;Cybercab autónomo&quot;, &quot;casos&quot;: 4, &quot;velocidad_conocida&quot;: 4, &quot;mediana_kmh&quot;: 2.414016, &quot;maxima_kmh&quot;: 8.04672, &quot;parados&quot;: 2, &quot;autopista&quot;: 0, &quot;lesiones_declaradas&quot;: 0, &quot;sin_lesiones_declaradas&quot;: 4, &quot;lesiones_desconocidas&quot;: 0}
+{&quot;grupo&quot;: &quot;Cybercab con asistencia&quot;, &quot;casos&quot;: 4, &quot;velocidad_conocida&quot;: 4, &quot;mediana_kmh&quot;: 12.874752, &quot;maxima_kmh&quot;: 85.295232, &quot;parados&quot;: 1, &quot;autopista&quot;: 3, &quot;lesiones_declaradas&quot;: 2, &quot;sin_lesiones_declaradas&quot;: 1, &quot;lesiones_desconocidas&quot;: 1}
+{&quot;grupo&quot;: &quot;Tesla autónomo: todos los modelos&quot;, &quot;casos&quot;: 43, &quot;velocidad_conocida&quot;: 43, &quot;mediana_kmh&quot;: 1.609344, &quot;maxima_kmh&quot;: 46.670976, &quot;parados&quot;: 17, &quot;autopista&quot;: 0, &quot;lesiones_declaradas&quot;: 3, &quot;sin_lesiones_declaradas&quot;: 40, &quot;lesiones_desconocidas&quot;: 0}
+{&quot;grupo&quot;: &quot;Tesla con asistencia: todos los modelos&quot;, &quot;casos&quot;: 2407, &quot;velocidad_conocida&quot;: 2131, &quot;mediana_kmh&quot;: 56.32704, &quot;maxima_kmh&quot;: 199.558656, &quot;parados&quot;: 40, &quot;autopista&quot;: 788, &quot;lesiones_declaradas&quot;: 61, &quot;sin_lesiones_declaradas&quot;: 27, &quot;lesiones_desconocidas&quot;: 2319}
+Celdas de vía y velocidad presentes en ambos grupos: 6
+Solo describo coincidencias. No estimo un efecto causal ni una tasa de seguridad ajustada.
+En contextos comunes: ADS 28 | gravedad desconocida: 0
+En contextos comunes: ADAS 355 | gravedad desconocida: 330
+</pre>
+<p><strong>Mi lectura:</strong> He observado cuatro Cybercab autónomos a 0, 0, 4,8 y 8,0 km/h, frente a cuatro con asistencia a 0, 8,0, 17,7 y 85,3 km/h. Al ampliar a Tesla, encuentro 43 casos autónomos sin autopistas, con una mediana de 1,6 km/h. En asistencia encuentro gravedad desconocida en 2.319 de 2.407 casos, el 96,3 %. Incluso dentro de seis contextos comunes, desconozco la gravedad de 330 de 355 casos con asistencia. No puedo comparar porcentajes de lesiones de forma válida.</p>
+<h2>5. Sensibilidad</h2>
+<p>Repito cortes de 5, 10, 20 y 30 millas por hora para comprobar que los datos desconocidos no desaparecen al limitar la velocidad. Examino también el solapamiento específico de los ocho Cybercab. No ajusto una regresión con ocho casos ni intento rellenar miles de gravedades desconocidas.</p>
+<details><summary>Consultar código ejecutado</summary><pre># repito cortes de velocidad y separo los datos desconocidos para no fabricar una relación con lesiones
+sensibilidad = []
+for limite in [5,10,20,30]:
+    for sistema,filas in [(&#x27;ADS&#x27;,ads),(&#x27;ADAS&#x27;,adas)]:
+        sub = [f for f in filas if f[&#x27;velocidad_mph&#x27;] is not None and f[&#x27;velocidad_mph&#x27;]&lt;=limite]
+        sensibilidad.append({&#x27;sistema&#x27;:sistema,&#x27;limite_mph&#x27;:limite,&#x27;limite_kmh&#x27;:limite*1.609344,&#x27;casos&#x27;:len(sub),
+            &#x27;lesiones_declaradas&#x27;:sum(f[&#x27;lesiones&#x27;]==&#x27;Lesiones declaradas&#x27; for f in sub),
+            &#x27;lesiones_desconocidas&#x27;:sum(f[&#x27;lesiones&#x27;]==&#x27;Desconocidas&#x27; for f in sub)})
+guardar_csv(&#x27;sensibilidad_velocidad.csv&#x27;,sensibilidad)
+# compruebo si la proximidad temporal cambia los contextos que observo en el cybercab
+cybercab_contextos = []
+for fila in cybercab:
+    contexto = (fila[&#x27;via&#x27;],fila[&#x27;banda_velocidad&#x27;])
+    otros = [f for f in cybercab if f[&#x27;sistema&#x27;]!=fila[&#x27;sistema&#x27;] and (f[&#x27;via&#x27;],f[&#x27;banda_velocidad&#x27;])==contexto]
+    cybercab_contextos.append({&#x27;informe&#x27;:fila[&#x27;informe&#x27;],&#x27;sistema&#x27;:fila[&#x27;sistema&#x27;],&#x27;via&#x27;:fila[&#x27;via&#x27;],&#x27;banda_velocidad&#x27;:fila[&#x27;banda_velocidad&#x27;],&#x27;casos_otro_grupo_mismo_contexto&#x27;:len(otros)})
+guardar_csv(&#x27;solapamiento_cybercab.csv&#x27;,cybercab_contextos)
+print(&#x27;Cybercab: casos que comparten vía y banda de velocidad con el otro grupo:&#x27;,sum(f[&#x27;casos_otro_grupo_mismo_contexto&#x27;]&gt;0 for f in cybercab_contextos))
+print(&#x27;Lesiones en Cybercab con asistencia:&#x27;,[(f[&#x27;informe&#x27;],round(f[&#x27;velocidad_kmh&#x27;],1),f[&#x27;gravedad_original&#x27;]) for f in cybercab if f[&#x27;lesiones&#x27;]==&#x27;Lesiones declaradas&#x27;])
+print(&#x27;Cortes alternativos:&#x27;,json.dumps(sensibilidad,ensure_ascii=False))
+
+</pre></details>
+<pre>Cybercab: casos que comparten vía y banda de velocidad con el otro grupo: 0
+Lesiones en Cybercab con asistencia: [(&#x27;13781-16964&#x27;, 8.0, &#x27;Minor W/ Hospitalization&#x27;), (&#x27;13781-16524&#x27;, 17.7, &#x27;Minor W/O Hospitalization&#x27;)]
+Cortes alternativos: [{&quot;sistema&quot;: &quot;ADS&quot;, &quot;limite_mph&quot;: 5, &quot;limite_kmh&quot;: 8.04672, &quot;casos&quot;: 35, &quot;lesiones_declaradas&quot;: 1, &quot;lesiones_desconocidas&quot;: 0}, {&quot;sistema&quot;: &quot;ADAS&quot;, &quot;limite_mph&quot;: 5, &quot;limite_kmh&quot;: 8.04672, &quot;casos&quot;: 108, &quot;lesiones_declaradas&quot;: 10, &quot;lesiones_desconocidas&quot;: 87}, {&quot;sistema&quot;: &quot;ADS&quot;, &quot;limite_mph&quot;: 10, &quot;limite_kmh&quot;: 16.09344, &quot;casos&quot;: 39, &quot;lesiones_declaradas&quot;: 2, &quot;lesiones_desconocidas&quot;: 0}, {&quot;sistema&quot;: &quot;ADAS&quot;, &quot;limite_mph&quot;: 10, &quot;limite_kmh&quot;: 16.09344, &quot;casos&quot;: 198, &quot;lesiones_declaradas&quot;: 11, &quot;lesiones_desconocidas&quot;: 176}, {&quot;sistema&quot;: &quot;ADS&quot;, &quot;limite_mph&quot;: 20, &quot;limite_kmh&quot;: 32.18688, &quot;casos&quot;: 41, &quot;lesiones_declaradas&quot;: 2, &quot;lesiones_desconocidas&quot;: 0}, {&quot;sistema&quot;: &quot;ADAS&quot;, &quot;limite_mph&quot;: 20, &quot;limite_kmh&quot;: 32.18688, &quot;casos&quot;: 527, &quot;lesiones_declaradas&quot;: 20, &quot;lesiones_desconocidas&quot;: 491}, {&quot;sistema&quot;: &quot;ADS&quot;, &quot;limite_mph&quot;: 30, &quot;limite_kmh&quot;: 48.28032, &quot;casos&quot;: 43, &quot;lesiones_declaradas&quot;: 3, &quot;lesiones_desconocidas&quot;: 0}, {&quot;sistema&quot;: &quot;ADAS&quot;, &quot;limite_mph&quot;: 30, &quot;limite_kmh&quot;: 48.28032, &quot;casos&quot;: 948, &quot;lesiones_declaradas&quot;: 25, &quot;lesiones_desconocidas&quot;: 902}]
+</pre>
+<p><strong>Mi lectura:</strong> No encuentro ningún Cybercab que comparta a la vez tipo de vía y banda de velocidad con el grupo contrario. Esta ausencia depende de las bandas elegidas; no demuestra que operen en mundos sin solapamiento. Los dos Cybercab con lesiones declaradas iban a 8,0 y 17,7 km/h; en el de 85,3 km/h la gravedad es desconocida. La máxima velocidad no identifica por sí sola el caso con lesiones.</p>
+<h2>6. Visualización</h2>
+<p>Represento los ocho Cybercab en la misma escala. El color distingue el funcionamiento, no la responsabilidad. En el segundo gráfico separo los tres estados de lesiones: desconocido no significa cero. Los gráficos son SVG, con títulos y descripciones accesibles.</p>
+<details><summary>Consultar código ejecutado</summary><pre>def svg_inicio(titulo,descripcion,alto):
+    # genero gráficos vectoriales con títulos accesibles y una escala explícita
+    return f&#x27;&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 880 {alto}&quot; role=&quot;img&quot; aria-labelledby=&quot;titulo descripcion&quot;&gt;&lt;title id=&quot;titulo&quot;&gt;{html.escape(titulo)}&lt;/title&gt;&lt;desc id=&quot;descripcion&quot;&gt;{html.escape(descripcion)}&lt;/desc&gt;&lt;rect width=&quot;880&quot; height=&quot;{alto}&quot; fill=&quot;#faf8f2&quot;/&gt;&#x27;
+
+def texto(x,y,contenido,tamano=17,color=&#x27;#172342&#x27;):
+    # escapo las etiquetas antes de incorporarlas al gráfico
+    return f&#x27;&lt;text x=&quot;{x}&quot; y=&quot;{y}&quot; font-family=&quot;Arial,sans-serif&quot; font-size=&quot;{tamano}&quot; fill=&quot;{color}&quot;&gt;{html.escape(str(contenido))}&lt;/text&gt;&#x27;
+
+grafico = svg_inicio(&#x27;Ocho Cybercab, circunstancias distintas&#x27;,&#x27;Velocidad declarada en km/h. Cuatro casos autónomos: 0, 0, 4,8 y 8,0. Cuatro con asistencia: 0, 8,0, 17,7 y 85,3. No representa riesgo.&#x27;,590)
+grafico += texto(24,33,&#x27;Ocho Cybercab, circunstancias distintas&#x27;,24)
+grafico += texto(24,60,&#x27;Velocidad declarada en cada incidente (km/h)&#x27;,17)
+for valor in [0,20,40,60,80,100]:
+    x=380+valor*4.4
+    grafico += f&#x27;&lt;path d=&quot;M{x} 82V510&quot; stroke=&quot;#d6d9e2&quot;/&gt;&#x27;+texto(x-7,535,valor,15)
+for i,fila in enumerate(sorted(cybercab,key=lambda f:(f[&#x27;sistema&#x27;]!=&#x27;ADS&#x27;,f[&#x27;velocidad_mph&#x27;]))):
+    y=105+i*53
+    grupo=&#x27;Autónomo&#x27; if fila[&#x27;sistema&#x27;]==&#x27;ADS&#x27; else &#x27;Con asistencia&#x27;
+    grafico += texto(24,y,grupo+&#x27; · &#x27;+fila[&#x27;via&#x27;],15)
+    x=380+fila[&#x27;velocidad_kmh&#x27;]*4.4
+    color=&#x27;#446ddf&#x27; if fila[&#x27;sistema&#x27;]==&#x27;ADS&#x27; else &#x27;#785c34&#x27;
+    grafico += f&#x27;&lt;circle cx=&quot;{x}&quot; cy=&quot;{y-5}&quot; r=&quot;7&quot; fill=&quot;{color}&quot;/&gt;&#x27;+texto(x+11,y,round(fila[&#x27;velocidad_kmh&#x27;],1),15,color)
+grafico += texto(24,575,&#x27;Un punto por caso. La velocidad no atribuye la causa del choque.&#x27;,15)+&#x27;&lt;/svg&gt;&#x27;
+(resultados/&#x27;cybercab_velocidades.svg&#x27;).write_text(grafico,encoding=&#x27;utf-8&#x27;)
+
+grafico = svg_inicio(&#x27;Faltan datos para comparar las lesiones&#x27;,&#x27;Porcentajes de casos Tesla por gravedad declarada. Se muestran lesiones, ausencia declarada y desconocidos por separado. No son tasas de accidente.&#x27;,330)
+grafico += texto(24,34,&#x27;Faltan datos para comparar las lesiones&#x27;,24)
+colores={&#x27;Lesiones declaradas&#x27;:&#x27;#446ddf&#x27;,&#x27;Sin lesiones declaradas&#x27;:&#x27;#657654&#x27;,&#x27;Desconocidas&#x27;:&#x27;#785c34&#x27;}
+for i,(nombre,filas) in enumerate([(&#x27;Autónomos&#x27;,ads),(&#x27;Con asistencia&#x27;,adas)]):
+    y=85+i*82
+    grafico+=texto(24,y+24,f&#x27;{nombre} (n={len(filas)})&#x27;,16)
+    x=245
+    for estado,color in colores.items():
+        cantidad=sum(f[&#x27;lesiones&#x27;]==estado for f in filas)
+        ancho=600*cantidad/len(filas)
+        grafico+=f&#x27;&lt;rect x=&quot;{x}&quot; y=&quot;{y}&quot; width=&quot;{ancho}&quot; height=&quot;36&quot; fill=&quot;{color}&quot;/&gt;&#x27;
+        x+=ancho
+    desconocidos=sum(f[&#x27;lesiones&#x27;]==&#x27;Desconocidas&#x27; for f in filas)
+    grafico+=texto(245,y+59,f&#x27;Gravedad desconocida: {desconocidos}/{len(filas)} ({100*desconocidos/len(filas):.1f} %)&#x27;,16)
+for i,(estado,color) in enumerate(colores.items()):
+    grafico+=f&#x27;&lt;rect x=&quot;24&quot; y=&quot;{258+i*22}&quot; width=&quot;12&quot; height=&quot;12&quot; fill=&quot;{color}&quot;/&gt;&#x27;+texto(43,269+i*22,estado,15)
+grafico+=&#x27;&lt;/svg&gt;&#x27;
+(resultados/&#x27;lesiones_desconocidas.svg&#x27;).write_text(grafico,encoding=&#x27;utf-8&#x27;)
+print(&#x27;Gráficos guardados: cybercab_velocidades.svg y lesiones_desconocidas.svg.&#x27;)
+
+</pre></details>
+<pre>Gráficos guardados: cybercab_velocidades.svg y lesiones_desconocidas.svg.
+</pre>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 590" role="img" aria-labelledby="titulo descripcion"><title id="titulo">Ocho Cybercab, circunstancias distintas</title><desc id="descripcion">Velocidad declarada en km/h. Cuatro casos autónomos: 0, 0, 4,8 y 8,0. Cuatro con asistencia: 0, 8,0, 17,7 y 85,3. No representa riesgo.</desc><rect width="880" height="590" fill="#faf8f2"/><text x="24" y="33" font-family="Arial,sans-serif" font-size="24" fill="#172342">Ocho Cybercab, circunstancias distintas</text><text x="24" y="60" font-family="Arial,sans-serif" font-size="17" fill="#172342">Velocidad declarada en cada incidente (km/h)</text><path d="M380.0 82V510" stroke="#d6d9e2"/><text x="373.0" y="535" font-family="Arial,sans-serif" font-size="15" fill="#172342">0</text><path d="M468.0 82V510" stroke="#d6d9e2"/><text x="461.0" y="535" font-family="Arial,sans-serif" font-size="15" fill="#172342">20</text><path d="M556.0 82V510" stroke="#d6d9e2"/><text x="549.0" y="535" font-family="Arial,sans-serif" font-size="15" fill="#172342">40</text><path d="M644.0 82V510" stroke="#d6d9e2"/><text x="637.0" y="535" font-family="Arial,sans-serif" font-size="15" fill="#172342">60</text><path d="M732.0 82V510" stroke="#d6d9e2"/><text x="725.0" y="535" font-family="Arial,sans-serif" font-size="15" fill="#172342">80</text><path d="M820.0 82V510" stroke="#d6d9e2"/><text x="813.0" y="535" font-family="Arial,sans-serif" font-size="15" fill="#172342">100</text><text x="24" y="105" font-family="Arial,sans-serif" font-size="15" fill="#172342">Autónomo · Calle</text><circle cx="380.0" cy="100" r="7" fill="#446ddf"/><text x="391.0" y="105" font-family="Arial,sans-serif" font-size="15" fill="#446ddf">0.0</text><text x="24" y="158" font-family="Arial,sans-serif" font-size="15" fill="#172342">Autónomo · Aparcamiento</text><circle cx="380.0" cy="153" r="7" fill="#446ddf"/><text x="391.0" y="158" font-family="Arial,sans-serif" font-size="15" fill="#446ddf">0.0</text><text x="24" y="211" font-family="Arial,sans-serif" font-size="15" fill="#172342">Autónomo · Aparcamiento</text><circle cx="401.2433408" cy="206" r="7" fill="#446ddf"/><text x="412.2433408" y="211" font-family="Arial,sans-serif" font-size="15" fill="#446ddf">4.8</text><text x="24" y="264" font-family="Arial,sans-serif" font-size="15" fill="#172342">Autónomo · Aparcamiento</text><circle cx="415.405568" cy="259" r="7" fill="#446ddf"/><text x="426.405568" y="264" font-family="Arial,sans-serif" font-size="15" fill="#446ddf">8.0</text><text x="24" y="317" font-family="Arial,sans-serif" font-size="15" fill="#172342">Con asistencia · Autopista o autovía</text><circle cx="380.0" cy="312" r="7" fill="#785c34"/><text x="391.0" y="317" font-family="Arial,sans-serif" font-size="15" fill="#785c34">0.0</text><text x="24" y="370" font-family="Arial,sans-serif" font-size="15" fill="#172342">Con asistencia · Autopista o autovía</text><circle cx="415.405568" cy="365" r="7" fill="#785c34"/><text x="426.405568" y="370" font-family="Arial,sans-serif" font-size="15" fill="#785c34">8.0</text><text x="24" y="423" font-family="Arial,sans-serif" font-size="15" fill="#172342">Con asistencia · Intersección</text><circle cx="457.8922496" cy="418" r="7" fill="#785c34"/><text x="468.8922496" y="423" font-family="Arial,sans-serif" font-size="15" fill="#785c34">17.7</text><text x="24" y="476" font-family="Arial,sans-serif" font-size="15" fill="#172342">Con asistencia · Autopista o autovía</text><circle cx="755.2990208000001" cy="471" r="7" fill="#785c34"/><text x="766.2990208000001" y="476" font-family="Arial,sans-serif" font-size="15" fill="#785c34">85.3</text><text x="24" y="575" font-family="Arial,sans-serif" font-size="15" fill="#172342">Un punto por caso. La velocidad no atribuye la causa del choque.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" role="img" aria-labelledby="titulo descripcion"><title id="titulo">Faltan datos para comparar las lesiones</title><desc id="descripcion">Porcentajes de casos Tesla por gravedad declarada. Se muestran lesiones, ausencia declarada y desconocidos por separado. No son tasas de accidente.</desc><rect width="880" height="330" fill="#faf8f2"/><text x="24" y="34" font-family="Arial,sans-serif" font-size="24" fill="#172342">Faltan datos para comparar las lesiones</text><text x="24" y="109" font-family="Arial,sans-serif" font-size="16" fill="#172342">Autónomos (n=43)</text><rect x="245" y="85" width="41.86046511627907" height="36" fill="#446ddf"/><rect x="286.8604651162791" y="85" width="558.1395348837209" height="36" fill="#657654"/><rect x="845.0" y="85" width="0.0" height="36" fill="#785c34"/><text x="245" y="144" font-family="Arial,sans-serif" font-size="16" fill="#172342">Gravedad desconocida: 0/43 (0.0 %)</text><text x="24" y="191" font-family="Arial,sans-serif" font-size="16" fill="#172342">Con asistencia (n=2407)</text><rect x="245" y="167" width="15.205650186954715" height="36" fill="#446ddf"/><rect x="260.2056501869547" y="167" width="6.730369754881595" height="36" fill="#657654"/><rect x="266.9360199418363" y="167" width="578.0639800581637" height="36" fill="#785c34"/><text x="245" y="226" font-family="Arial,sans-serif" font-size="16" fill="#172342">Gravedad desconocida: 2319/2407 (96.3 %)</text><rect x="24" y="258" width="12" height="12" fill="#446ddf"/><text x="43" y="269" font-family="Arial,sans-serif" font-size="15" fill="#172342">Lesiones declaradas</text><rect x="24" y="280" width="12" height="12" fill="#657654"/><text x="43" y="291" font-family="Arial,sans-serif" font-size="15" fill="#172342">Sin lesiones declaradas</text><rect x="24" y="302" width="12" height="12" fill="#785c34"/><text x="43" y="313" font-family="Arial,sans-serif" font-size="15" fill="#172342">Desconocidas</text></svg>
+<p><strong>Mi lectura:</strong> He guardado dos gráficos y las tablas completas para comprobar cada cifra. La primera figura describe circunstancias de incidentes; la segunda muestra información ausente. Ninguna representa riesgo por kilómetro.</p>
+<h2>7. Calidad y conclusión</h2>
+<p>Compruebo identificadores, conversión de unidades y sumas de categorías. Documento el resultado sin decidir de antemano que el sistema conduce bien o mal.</p>
+<details><summary>Consultar código ejecutado</summary><pre># verifico cifras, identificadores y datos ausentes antes de redactar una conclusión
+assert len(cybercab)==8
+assert len(ads)==43
+assert len({(f[&#x27;sistema&#x27;],f[&#x27;incidente&#x27;],f[&#x27;vehiculo&#x27;]) for f in datos})==len(datos)
+assert all(f[&#x27;velocidad_kmh&#x27;] is None or abs(f[&#x27;velocidad_kmh&#x27;]-f[&#x27;velocidad_mph&#x27;]*1.609344)&lt;0.000001 for f in datos)
+assert all(sum(f[clave] for clave in [&#x27;lesiones_declaradas&#x27;,&#x27;sin_lesiones_declaradas&#x27;,&#x27;lesiones_desconocidas&#x27;])==f[&#x27;casos&#x27;] for f in resumen)
+assert all(f[&#x27;lesiones&#x27;]!=&#x27;Desconocidas&#x27; or f[&#x27;gravedad_original&#x27;] in {&#x27;&#x27;,&#x27;Unknown&#x27;} for f in datos)
+manifiesto={&#x27;categoria&#x27;:&#x27;EDA&#x27;,&#x27;descarga&#x27;:&#x27;2026-11-17&#x27;,&#x27;publicacion_fuente&#x27;:&#x27;2026-11-16&#x27;,&#x27;corte_recepcion&#x27;:&#x27;2026-10-15&#x27;,&#x27;sha256&#x27;:huellas,&#x27;auditoria&#x27;:auditoria,&#x27;resumen&#x27;:resumen,
+    &#x27;celdas_contexto_comunes&#x27;:len(comunes),&#x27;cybercab_casos_comparables&#x27;:sum(f[&#x27;casos_otro_grupo_mismo_contexto&#x27;]&gt;0 for f in cybercab_contextos),
+    &#x27;conclusion&#x27;:&#x27;Observo contextos distintos y ausencia de solapamiento en los ocho Cybercab. No puedo separar habilidad y dificultad ni medir seguridad: faltan exposición, comparabilidad de notificación y gravedad en gran parte del grupo de asistencia.&#x27;}
+(resultados/&#x27;resultados.json&#x27;).write_text(json.dumps(manifiesto,ensure_ascii=False,indent=2),encoding=&#x27;utf-8&#x27;)
+print(&#x27;Comprobaciones superadas.&#x27;)
+print(manifiesto[&#x27;conclusion&#x27;])
+</pre></details>
+<pre>Comprobaciones superadas.
+Observo contextos distintos y ausencia de solapamiento en los ocho Cybercab. No puedo separar habilidad y dificultad ni medir seguridad: faltan exposición, comparabilidad de notificación y gravedad en gran parte del grupo de asistencia.
+</pre>
+<p><strong>Mi lectura:</strong> Mi hipótesis queda <strong>sin validar</strong>. He encontrado contextos distintos compatibles con la explicación, pero no he separado habilidad del sistema y dificultad de circulación. No puedo llamar más seguro a un grupo: faltan kilómetros por condición, los umbrales de notificación difieren y hay muchos resultados desconocidos. Tampoco atribuyo causas ni culpabilidad. Necesitaría recorridos y resultados comparables, suficiente tamaño muestral y otras condiciones de tráfico antes de intentar esa comparación.</p>
+</main></html>

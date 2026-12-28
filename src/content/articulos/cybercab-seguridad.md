@@ -109,5 +109,6 @@ La respuesta, por tanto, sigue abierta. Los registros muestran circunstancias di
 - [Diccionario oficial de los campos](https://static.nhtsa.gov/odi/ffdd/sgo-2021-01/SGO-2021-01_Data_Element_Definitions.pdf).
 - [Metodología del informe de seguridad de Tesla](https://www.tesla.com/robotaxi/safety). Tiene una selección distinta; sus kilómetros no se utilizan para calcular tasas con estos incidentes.
 - [Noticia de Electrek que motivó la pregunta](https://electrek.co/2026/11/16/tesla-cybercab-crashes-speed-problem/).
+- [Descargar paquete reproducible completo (ZIP)](https://media.diarionebula.es/analisis/cybercab-seguridad/f894270d67b9ef34c425cfa5bb35b72636244e7db36cf1ffb1cfef00ccc5a00d/Cybercab-analisis-reproducible.zip). Incluye los datos originales utilizados en el análisis.
 - [Descargar notebook reproducible](/analisis/cybercab-seguridad/analisis_cybercab_seguridad.ipynb) · [Leer cuaderno ejecutado](/analisis/cybercab-seguridad/analisis_cybercab_seguridad.html).
 - [Los ocho casos del Cybercab en CSV](/analisis/cybercab-seguridad/resultados/cybercab_ocho_casos.csv) · [Resultados y auditoría](/analisis/cybercab-seguridad/resultados/resultados.json).
