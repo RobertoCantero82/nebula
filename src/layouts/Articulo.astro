@@ -52,6 +52,7 @@ const puntosPausa = secciones.length > 1
 
     <header class="articulo-portada">
       {imagenPortada && <div class="articulo-portada-fondo"><img src={imagenPortada} alt="" /></div>}
+      {actual?.data.creditoImagenPortada && <a class="articulo-credito-portada" href={actual.data.enlaceImagenPortada} target="_blank" rel="noopener noreferrer">{actual.data.creditoImagenPortada}</a>}
       <div class="articulo-portada-contenido">
         {serie !== 'a-prueba' && <p class="articulo-ceja">{serie === 'trama' ? 'CINE | TRAMA' : tema}</p>}
         <h1>{serie === 'a-prueba' ? <>{titular.antes}<span class="a-prueba-destacado">{titular.palabra}</span>{titular.despues}</> : palabraDestacada ? <>{titular.antes}<span class="articulo-titular-destacado" style="color:#446ddf">{titular.palabra}</span>{titular.despues}</> : titulo}</h1>
@@ -63,6 +64,7 @@ const puntosPausa = secciones.length > 1
           {etiquetaCifra && <p class="articulo-cifra-etiqueta">{etiquetaCifra}</p>}
         </div>}
       </div>
+      {serie === 'a-prueba' && <a class="a-prueba-seguir" href="#pantalla-1">Desplegar la historia <span aria-hidden="true">↓</span></a>}
     </header>
     <main class="articulo-principal">
       <div class="contenido-articulo">
@@ -76,17 +78,26 @@ const puntosPausa = secciones.length > 1
 
         <article class="cuerpo-articulo">
           {secciones.map((seccion, indice) => <>
-            <section class:list={['articulo-seccion', { 'articulo-seccion-calida': indice % 2 === 1 }]}>
+            <section id={serie === 'a-prueba' ? `pantalla-${indice + 1}` : undefined} class:list={['articulo-seccion', { 'articulo-seccion-calida': indice % 2 === 1 }]}>
               <div class="articulo-seccion-interior">
                 <p class="articulo-ceja">{String(indice + 1).padStart(2, '0')} | {actual?.data.etiquetasSecciones?.[indice] ?? (serie === 'a-prueba' ? 'A PRUEBA' : serie === 'trama' ? 'TRAMA' : 'HISTORIAS CON DATOS')}</p>
                 {seccion.titulo && <h2>{seccion.titulo}</h2>}
-                <Fragment set:html={seccion.contenido} />
+                <Fragment set:html={seccion.contenido.split('<!-- NOTA_A_PRUEBA -->')[0]} />
                 {serie === 'a-prueba' && indice === secciones.length - 1 && cifraDestacada && <div class="a-prueba-nota"><strong>{cifraDestacada}<span>/100</span></strong><p>{etiquetaCifra}</p></div>}
+                {seccion.contenido.includes('<!-- NOTA_A_PRUEBA -->') && <Fragment set:html={seccion.contenido.split('<!-- NOTA_A_PRUEBA -->').slice(1).join('<!-- NOTA_A_PRUEBA -->')} />}
               </div>
+              {serie === 'a-prueba' && indice < secciones.length - 1 && <a class="a-prueba-seguir" href={puntosPausa.includes(indice) ? `#pausa-articulo-${indice}` : `#pantalla-${indice + 2}`}>Continuar <span aria-hidden="true">↓</span></a>}
             </section>
-            {puntosPausa[0] === indice && <PausaNebula tipo="club" actual={actual} />}
-            {puntosPausa[1] === indice && <PausaNebula tipo="recomendaciones" actual={actual} />}
-            {puntosPausa[2] === indice && <PausaNebula tipo="lofi" actual={actual} />}
+            {serie === 'a-prueba' ? puntosPausa.includes(indice) && <div id={`pausa-articulo-${indice}`} class="a-prueba-pausa">
+              {puntosPausa[0] === indice && <PausaNebula tipo="club" actual={actual} />}
+              {puntosPausa[1] === indice && <PausaNebula tipo="recomendaciones" actual={actual} />}
+              {puntosPausa[2] === indice && <PausaNebula tipo="lofi" actual={actual} />}
+              {indice < secciones.length - 1 && <a class="a-prueba-pausa-seguir" href={`#pantalla-${indice + 2}`}>Continuar <span aria-hidden="true">↓</span></a>}
+            </div> : <>
+              {puntosPausa[0] === indice && <PausaNebula tipo="club" actual={actual} />}
+              {puntosPausa[1] === indice && <PausaNebula tipo="recomendaciones" actual={actual} />}
+              {puntosPausa[2] === indice && <PausaNebula tipo="lofi" actual={actual} />}
+            </>}
           </>)}
         </article>
 
@@ -117,6 +128,25 @@ const puntosPausa = secciones.length > 1
 
 <style>
   .articulo-seccion-interior :global(.twitter-tweet), .articulo-seccion-interior :global(.twitter-tweet-rendered) { margin-left:auto!important; margin-right:auto!important; max-width:100%!important; }
+  .articulo-credito-portada { position:absolute; left:clamp(1.75rem,9vw,8.75rem); bottom:1.5rem; z-index:2; color:#37334a; font:10px/1.5 var(--font-mono); }
+  body.articulo-a-prueba .articulo-seccion { position:relative; padding-bottom:6rem; scroll-margin-top:1rem; }
+  .a-prueba-seguir { position:absolute; right:clamp(1.5rem,8vw,8rem); bottom:1.5rem; color:#28765b; font:600 9px var(--font-mono); letter-spacing:.08em; text-decoration:none; text-transform:uppercase; }
+  .a-prueba-seguir span, .a-prueba-pausa-seguir span { margin-left:.5rem; }
+  .a-prueba-pausa { padding:1px 1.5rem 1.5rem; text-align:right; }
+  .a-prueba-pausa-seguir { color:#28765b; display:inline-block; font:600 9px var(--font-mono); letter-spacing:.08em; margin-right:clamp(0rem,6vw,6rem); text-decoration:none; text-transform:uppercase; }
+  .a-prueba-seguir:focus-visible, .a-prueba-pausa-seguir:focus-visible { outline:2px solid #28765b; outline-offset:4px; }
+  .articulo-seccion-interior :global(.plex-esquema) { display:flex; align-items:stretch; gap:.6rem; width:100%; margin:2rem auto; }
+  .articulo-seccion-interior :global(.plex-esquema > div) { flex:1; padding:1rem; border:1px solid #cadbd1; border-radius:12px; background:#edf5ef; }
+  .articulo-seccion-interior :global(.plex-esquema > div strong), .articulo-seccion-interior :global(.plex-esquema > div span) { display:block; }
+  .articulo-seccion-interior :global(.plex-esquema > div strong) { color:#28765b; font-size:.9rem; }
+  .articulo-seccion-interior :global(.plex-esquema > div span) { margin-top:.4rem; font-size:.8rem; line-height:1.4; }
+  .articulo-seccion-interior :global(.plex-esquema > span) { align-self:center; color:#28765b; font-weight:700; }
+  @media(max-width:720px) { .articulo-seccion-interior :global(.plex-esquema) { flex-direction:column; } .articulo-seccion-interior :global(.plex-esquema > span) { transform:rotate(90deg); } }
+  .articulo-seccion-interior :global(.plex-puntuacion) { display:grid; gap:1.2rem; margin:2rem auto; padding:1.4rem; border:1px solid #cadbd1; border-radius:14px; background:#edf5ef; }
+  .articulo-seccion-interior :global(.plex-puntuacion > div) { display:grid; grid-template-columns:1fr auto; gap:.3rem 1rem; }
+  .articulo-seccion-interior :global(.plex-puntuacion strong) { color:#28765b; }
+  .articulo-seccion-interior :global(.plex-puntuacion i) { grid-column:1/-1; height:.55rem; background:#d2e3d7; border-radius:1rem; overflow:hidden; }
+  .articulo-seccion-interior :global(.plex-puntuacion b) { display:block; height:100%; background:#28765b; border-radius:inherit; }
   .a-prueba-destacado { color:#28765b; }
   .articulo-titular-destacado { color:#446ddf; }
   .a-prueba-nota {text-align:center;margin:3rem auto}.a-prueba-nota strong{color:#28765b;font:700 clamp(6rem,15vw,13rem)/1 var(--font-heading)}.a-prueba-nota strong span{font-size:.25em}.a-prueba-nota p{font:700 .8rem var(--font-mono);text-transform:uppercase;letter-spacing:.1em}

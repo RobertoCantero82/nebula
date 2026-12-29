@@ -2,7 +2,7 @@ import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
 const articulos = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/articulos' }),
+  loader: glob({ pattern: process.argv.includes('dev') ? '**/*.md' : ['**/*.md', '!**/*-borrador.md'], base: './src/content/articulos' }),
   schema: z.object({
     titulo: z.string(),
     descripcion: z.string(),
@@ -18,6 +18,8 @@ const articulos = defineCollection({
     etiquetaCifra: z.string().optional(),
     metodologia: z.string().optional(),
     imagenPortada: z.string().optional(),
+    creditoImagenPortada: z.string().optional(),
+    enlaceImagenPortada: z.string().url().optional(),
     reconocimiento: z.object({
       etiqueta: z.string(),
       detalle: z.string(),
@@ -42,6 +44,8 @@ const actualidad = defineCollection({
     etiquetaCifra: z.string().optional(),
     fondoPortada: z.string().optional(),
     imagenPortada: z.string().optional(),
+    creditoImagenPortada: z.string().optional(),
+    enlaceImagenPortada: z.string().url().optional(),
     imagenApertura: z.string().optional(),
     altImagenApertura: z.string().optional(),
     creditoImagenApertura: z.string().optional(),
