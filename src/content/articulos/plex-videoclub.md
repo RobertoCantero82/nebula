@@ -6,6 +6,7 @@ subtitulo: "La nostalgia del videoclub cabe en un disco duro. La pregunta es qu�
 tema: "TECNOLOGÍA"
 categoriaClub: tecnologia
 fecha: 2026-12-29
+hora: "17:54"
 serie: a-prueba
 etiquetasSecciones: ["EL VIDEOCLUB", "CÓMO FUNCIONA", "MI CATÁLOGO", "EN LA TELE", "VEREDICTO"]
 imagenPortada: "https://media.diarionebula.es/portadas/plex-videoclub-q90-v3-6f1b09718c13675adeba39ea55c4855aaa4cc2286dda59f1bbe6bd6a20c18bd1-1fc58bffaadd2b54.webp"
