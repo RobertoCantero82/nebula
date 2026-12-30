@@ -7,6 +7,14 @@ description: Valorar noticias o ideas para análisis de datos de Nebula y crear,
 
 Convierte una idea, unas fuentes o un análisis en un artículo largo listo para publicar en Nebula. Conserva el enfoque periodístico: una idea central, evidencia comprobable, relato ágil y límites visibles.
 
+## Acceso al repositorio y continuidad del trabajo
+
+En el PC de Roberto, el repositorio de trabajo de Nebula es `C:\Users\rober\OneDrive\Documentos\proyectos_datos\nebula`. La carpeta de un proyecto de ChatGPT puede ser distinta: no es otra copia de la web. Al comenzar una tarea que implique archivos de Nebula, comprueba el directorio real con `git -C "<ruta>" rev-parse --show-toplevel` y `git -C "<ruta>" status --short` antes de editar. Lee los AGENTS.md aplicables y utiliza la ruta real como directorio de trabajo en cada comando (workdir o equivalente). Si se trabaja en otro ordenador o checkout, verifica que corresponda a RobertoCantero82/nebula y utiliza ese checkout autorizado; no crees uno nuevo por defecto.
+
+Si la sesión inicia fuera del repositorio o un comando está limitado por permisos, no des por imposible el trabajo: utiliza las herramientas de autorización puntual disponibles para la escritura o la red que precise el encargo. No desactives protecciones ni intentes eludir una denegación. Mientras se resuelve el permiso, continúa con las comprobaciones y prepara el contenido en una zona permitida si es necesario. Si una URL pública no abre en una herramienta, prueba otra vía permitida y verifica su procedencia; no pidas otra vez material que ya aparece en la ficha de Notion o en el encargo. Solo informa de un bloqueo cuando las alternativas permitidas no funcionen, explicando qué falta exactamente.
+
+Cuando el encargo sea crear o editar una pieza, no des por terminada la tarea hasta comprobar que el archivo quedó en el repositorio real y que las validaciones pertinentes han pasado. No hagas commits, pushes ni despliegues sin autorización expresa; conserva los cambios del usuario y no manipules archivos ajenos al encargo. Si la hora editorial aún no ha llegado, distingue una compilación correcta de una ruta que todavía no debe generarse.
+
 ## Primera fase: decidir el análisis con el usuario
 
 Ante una noticia, idea o propuesta de análisis nueva, comienza por una valoración editorial y conversa con el usuario antes de ejecutar el análisis o crear el artículo. Lee la noticia o los materiales disponibles y comprueba de forma preliminar las fuentes y la existencia y accesibilidad de datos relevantes; distingue lo comprobado de lo que aún habría que verificar. La consulta de fuentes y archivos necesaria para esta valoración es parte de esta fase.

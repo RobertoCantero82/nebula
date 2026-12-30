@@ -7,6 +7,14 @@ description: Crear o editar piezas de actualidad de Nebula en src/content/actual
 
 Produce una pieza breve, visual y comprobada para la colección `actualidad`. La historia debe entenderse deprisa, pero no sacrificar contexto ni atribución.
 
+## Acceso al repositorio y continuidad del trabajo
+
+En el PC de Roberto, el repositorio de trabajo de Nebula es `C:\Users\rober\OneDrive\Documentos\proyectos_datos\nebula`. La carpeta de un proyecto de ChatGPT puede ser distinta: no es otra copia de la web. Al comenzar una tarea que implique archivos de Nebula, comprueba el directorio real con `git -C "<ruta>" rev-parse --show-toplevel` y `git -C "<ruta>" status --short` antes de editar. Lee los AGENTS.md aplicables y utiliza la ruta real como directorio de trabajo en cada comando (workdir o equivalente). Si se trabaja en otro ordenador o checkout, verifica que corresponda a RobertoCantero82/nebula y utiliza ese checkout autorizado; no crees uno nuevo por defecto.
+
+Si la sesión inicia fuera del repositorio o un comando está limitado por permisos, no des por imposible el trabajo: utiliza las herramientas de autorización puntual disponibles para la escritura o la red que precise el encargo. No desactives protecciones ni intentes eludir una denegación. Mientras se resuelve el permiso, continúa con las comprobaciones y prepara el contenido en una zona permitida si es necesario. Si una URL pública no abre en una herramienta, prueba otra vía permitida y verifica su procedencia; no pidas otra vez material que ya aparece en la ficha de Notion o en el encargo. Solo informa de un bloqueo cuando las alternativas permitidas no funcionen, explicando qué falta exactamente.
+
+Cuando el encargo sea crear o editar una pieza, no des por terminada la tarea hasta comprobar que el archivo quedó en el repositorio real y que las validaciones pertinentes han pasado. No hagas commits, pushes ni despliegues sin autorización expresa; conserva los cambios del usuario y no manipules archivos ajenos al encargo. Si la hora editorial aún no ha llegado, distingue una compilación correcta de una ruta que todavía no debe generarse.
+
 ## Investiga y elige el formato
 
 1. Lee el `AGENTS.md` de la raíz y aplica su norma de lenguaje coloquial y rigor periodístico.
