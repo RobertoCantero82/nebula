@@ -125,7 +125,7 @@ alCargarPagina((escuchar, alSalir) => {
     if(atras)escuchar(atras,'click',()=>desplazar(-1)); if(adelante)escuchar(adelante,'click',()=>desplazar(1));
     let pausado=reducido.matches; const estado=()=>{if(!pausa)return;pausa.textContent=pausado?'▶':'❚❚';pausa.setAttribute('aria-label',pausado?'Reanudar carrusel':'Pausar carrusel');pausa.setAttribute('aria-pressed',String(pausado));}; estado();
     if(pausa)escuchar(pausa,'click',()=>{pausado=!pausado;estado();});
-    if(pausa){const temporizador=window.setInterval(()=>{if(pausado||document.hidden||seccion.matches(':hover')||seccion.contains(document.activeElement)||carril.scrollWidth<=carril.clientWidth+1)return; desplazar(1);},5000);alSalir(()=>window.clearInterval(temporizador));}
+    if(pausa){const temporizador=window.setInterval(()=>{if(pausado||document.hidden||seccion.matches(':hover')||seccion.contains(document.activeElement)||carril.scrollWidth<=carril.clientWidth+1)return; desplazar(1);},8000);alSalir(()=>window.clearInterval(temporizador));}
   });
 });
 </script>
