@@ -19,7 +19,7 @@ Cuando el encargo sea crear o editar una pieza, no des por terminada la tarea ha
 
 1. Lee el `AGENTS.md` de la raíz y aplica su norma de lenguaje coloquial y rigor periodístico.
 2. Lee `src/content.config.ts` antes de editar: sus campos, enumeraciones y validaciones son la fuente de verdad.
-3. Revisa las dos piezas más recientes del mismo formato y categoría. Observa cómo utilizan las negritas para aprender su estilo y aplica ese criterio a la nueva pieza.
+3. Revisa las dos piezas más recientes del mismo formato y categoría. Observa expresamente cómo distribuyen las negritas en cada pantalla, párrafo y respuesta interactiva, y reproduce ese criterio visual y editorial en la nueva pieza.
 4. Verifica los hechos actuales en la web. Busca y consulta la fuente original de cada dato o afirmación, como el estudio, documento, registro, declaración o anuncio original. Puedes consultar otras fuentes independientes para contrastar y contextualizar, pero en las fuentes publicadas incluye solo las fuentes originales verificadas. No incluyas como fuente el enlace a la noticia facilitado por el usuario si existe una fuente original accesible que respalde la información. Si, tras buscarla, no encuentras otra fuente que respalde la información, puedes incluir el enlace facilitado por el usuario como fuente e indicar con claridad su procedencia y las limitaciones de la verificación.
 5. Distingue entre Modo fácil (categoría interna `hazlo-facil`), para trucos, consejos, ideas prácticas y tutoriales, y el formato narrativo, para explicar una noticia en exactamente cinco pantallas conforme al esquema vigente.
 
@@ -42,6 +42,8 @@ Para Modo fácil (categoría interna `hazlo-facil`), adapta los apartados al con
 En las pantallas 03 ('Ya lo tienes') y 04 ('Un detalle útil') de Modo fácil, desarrolla el resultado y el consejo con suficiente contexto y utilidad práctica. Evita dejarlas en una sola frase escueta: añade varias frases claras y pertinentes, sin repetir lo anterior ni introducir relleno. Adapta la extensión al tema y conserva el rigor.
 
 ## Redacta e integra
+
+- Revisa las negritas antes de entregar: siguiendo las referencias recientes, destaca en cada párrafo editorial y en cada respuesta interactiva una idea relevante, con fragmentos breves que tengan sentido por sí solos. Distribúyelas de forma equilibrada por todas las pantallas, también en la apertura, el contexto y el cierre. Evita párrafos enteros en negrita, fragmentos demasiado largos y énfasis que cambien el sentido o separen un matiz necesario. No fuerces negritas en instrucciones breves, pies, títulos o fuentes. Comprueba visualmente el resultado.
 
 - Escribe siempre en cursiva los títulos de películas, series, libros y otras obras en todas sus apariciones, incluidos titulares, textos, listas y pies; combina cursiva y negrita cuando corresponda.
 
